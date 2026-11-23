@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-11-20T19:13:21Z",
+ "generated_at": "2026-11-23T22:50:50Z",
  "transactions": [
+  {
+   "id": "C-9163acfd1fa4",
+   "source": "congress",
+   "person": "Ed Case",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Appropriations"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AAPL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-21",
+   "lag_days": 5,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
+  },
+  {
+   "id": "C-53af72392415",
+   "source": "congress",
+   "person": "Jennifer McClellan",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Energy and Commerce"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "VZ",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 50001,
+   "amount_high": 100000,
+   "tx_date": "2026-11-19",
+   "filed_date": "2026-11-20",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf"
+  },
   {
    "id": "C-f3a126f02994",
    "source": "congress",
@@ -46346,444 +46394,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034379.pdf"
-  },
-  {
-   "id": "C-6fef6a2bf0d9",
-   "source": "congress",
-   "person": "Jennifer McClellan",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "VZ",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-16",
-   "lag_days": 9,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034311.pdf"
-  },
-  {
-   "id": "C-7e94db28f258",
-   "source": "congress",
-   "person": "Sheri Biggs",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Foreign Affairs",
-     "House Committee on Homeland Security",
-     "House Committee on Science, Space, and Technology"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "IBIT",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "tx_date": "2026-03-04",
-   "filed_date": "2026-04-16",
-   "lag_days": 43,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034346.pdf"
-  },
-  {
-   "id": "C-e995d5844e0b",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "WAB",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-e5fb7a2d71c2",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "PAYX",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-a023659a998c",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "SNDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-982e8276ea5c",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "AXP",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-9733062613ce",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "CASY",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-8d2843d51513",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "CARR",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-71919da8d9a4",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "BR",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-55e3d6456bf4",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "NEE",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-0f3e6bfcd21c",
-   "source": "congress",
-   "person": "Rick Larsen",
-   "role": {
-    "chamber": "house",
-    "party": "Democrat",
-    "committees": [
-     "House Committee on Transportation and Infrastructure"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "AWK",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-04-07",
-   "filed_date": "2026-04-15",
-   "lag_days": 8,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf"
-  },
-  {
-   "id": "C-d1032acf722a",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "VNOM",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-c52104a7be08",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "KRP",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-8e573440e5f2",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "DMLP",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-88bced0c69fb",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "UHALB",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-6e8703a458b7",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "BRK.B",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-6456548648e3",
-   "source": "congress",
-   "person": "August Lee Pfluger",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on Homeland Security",
-     "House Committee on Energy and Commerce"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "EPD",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-03-13",
-   "filed_date": "2026-04-15",
-   "lag_days": 33,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf"
-  },
-  {
-   "id": "C-a1192a7bd71a",
-   "source": "congress",
-   "person": "Greg Steube",
-   "role": {
-    "chamber": "house",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "",
-   "ticker": "IONQ",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-03-18",
-   "filed_date": "2026-04-14",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034345.pdf"
   }
  ]
 }

@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-11-20T19:13:21Z",
+ "generated_at": "2026-11-23T22:50:48Z",
  "mode": "efd",
  "transactions": [
+  {
+   "id": "C-275d6a452d40",
+   "source": "congress",
+   "person": "Rafael E Cruz",
+   "role": {
+    "chamber": "senate",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "",
+   "ticker": "GS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 250001,
+   "amount_high": 500000,
+   "tx_date": "2026-11-11",
+   "filed_date": "2026-11-20",
+   "lag_days": 9,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
+  },
   {
    "id": "C-e861e0cbbe35",
    "source": "congress",
