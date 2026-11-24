@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-11-23T22:50:48Z",
+ "generated_at": "2026-11-24T21:28:25Z",
  "mode": "efd",
  "transactions": [
+  {
+   "id": "C-41936a245266",
+   "source": "congress",
+   "person": "Richard Blumenthal",
+   "role": {
+    "chamber": "senate",
+    "party": "Democrat",
+    "committees": [
+     "United States Senate Caucus on International Narcotics Control",
+     "Senate Committee on Armed Services",
+     "Senate Committee on Homeland Security and Governmental Affairs",
+     "Senate Committee on the Judiciary",
+     "Senate Committee on Veterans' Affairs"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "STLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-24",
+   "lag_days": 20,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/"
+  },
   {
    "id": "C-275d6a452d40",
    "source": "congress",
@@ -726,93 +754,6 @@
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
   },
   {
-   "id": "C-200737c8d5d0",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "O",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-24",
-   "filed_date": "2026-10-21",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
-   "id": "C-1ce7bae036b2",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "CSCO",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-24",
-   "filed_date": "2026-10-21",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
-   "id": "C-6a82ee117189",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "XTWO",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-21",
-   "filed_date": "2026-10-21",
-   "lag_days": 30,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
    "id": "C-44bfc7481b6b",
    "source": "congress",
    "person": "John Boozman",
@@ -840,64 +781,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-  },
-  {
-   "id": "C-d730f2ffb88e",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "JMBS",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
-   "id": "C-8e8b9e0e17a1",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "TLH",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
   },
   {
    "id": "C-88f833efd0b5",
@@ -929,35 +812,6 @@
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
   },
   {
-   "id": "C-83d5e40e7e65",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "CMBS",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
    "id": "C-77775254941c",
    "source": "congress",
    "person": "John Boozman",
@@ -985,93 +839,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-  },
-  {
-   "id": "C-6cb18d2f95eb",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "GIGB",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
-   "id": "C-64b129510dfa",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "IEF",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
-   "id": "C-6318f7c235d9",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "MBB",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
   },
   {
    "id": "C-57275723bb57",
@@ -1103,35 +870,6 @@
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
   },
   {
-   "id": "C-3306fd806739",
-   "source": "congress",
-   "person": "John Boozman",
-   "role": {
-    "chamber": "senate",
-    "party": "Republican",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "Senate Committee on Agriculture, Nutrition, and Forestry",
-     "Senate Committee on Appropriations",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Rules and Administration",
-     "Senate Committee on Veterans' Affairs"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "XFIV",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-09",
-   "filed_date": "2026-10-21",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-  },
-  {
    "id": "C-18638b175656",
    "source": "congress",
    "person": "John Boozman",
@@ -1159,151 +897,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-  },
-  {
-   "id": "C-eb2f0aade854",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "V",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-10-01",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-  },
-  {
-   "id": "C-c93212731536",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "JPM",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-10-01",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-  },
-  {
-   "id": "C-851335cf2ddb",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "V",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-10-01",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-  },
-  {
-   "id": "C-56f87fbf6fb6",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "ADI",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1001,
-   "amount_high": 15000,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-10-01",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
-  },
-  {
-   "id": "C-1d3ecf4b64f5",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "JPM",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-10-01",
-   "lag_days": 27,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/"
   },
   {
    "id": "C-f06df6e1d5c3",
