@@ -1,6 +1,4425 @@
 {
- "generated_at": "2026-11-24T21:28:26Z",
+ "generated_at": "2026-11-25T20:35:56Z",
  "transactions": [
+  {
+   "id": "C-1bcf9dc65db7",
+   "source": "congress",
+   "person": "Daniel Meuser",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Financial Services",
+     "House Committee on Small Business"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NVDA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-27",
+   "filed_date": "2026-11-24",
+   "lag_days": 28,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf"
+  },
+  {
+   "id": "C-79f9b9fb2877",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NOW",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-20",
+   "filed_date": "2026-11-23",
+   "lag_days": 34,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-67c37825e81e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "FLEX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-20",
+   "filed_date": "2026-11-23",
+   "lag_days": 34,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-fed1dc222fc4",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "KO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e8b6e3ba7c87",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UNP",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e63bf0e280a7",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "APD",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e2fc6a8ebf6d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AMD",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-dddbfebb82e5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MRK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-d8884ece111e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TXN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c493d373530d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CRWD",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-bc7e1532f78b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PANW",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-baff59563be7",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TXN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-ad212a23f841",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TGT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a463f846754c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NVDA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-63e3a258d1fa",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SNOW",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5c2de1cade40",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MSFT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-56b28a851287",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AAPL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5285bc52d12a",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-390d5a33ec1f",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AMGN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2cf20f022032",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LYB",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1d057c2e1781",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CSCO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-19b8b742f9da",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LLY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-0cc033402d58",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "XOM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-10-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 40,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c76364ec35ff",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ORCL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-bae72d811acb",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MRVL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a5aafa017823",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SHOP",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2d57340ed892",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ISRG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-16d1e70a3f6c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AZN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-0b3964459009",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AVGO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-16",
+   "filed_date": "2026-11-23",
+   "lag_days": 68,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-eae6072da1d8",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ABT",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-08",
+   "filed_date": "2026-11-23",
+   "lag_days": 76,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-96e654189f69",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "HONA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-09-08",
+   "filed_date": "2026-11-23",
+   "lag_days": 76,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f402f60afb76",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MCD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-caa0dc944bba",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b85125e32d5b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "JPM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-ac288671c589",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MRSH",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-aa6d7acd5974",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MCD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a164d707befb",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9b9b5bec7a26",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BAC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5c3b09e7ca10",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-341ee262015d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "VZ",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2e1f3f782989",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GIS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-27",
+   "filed_date": "2026-11-23",
+   "lag_days": 88,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f1ff968cd7ef",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GIS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f12062189853",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-df240103a5cf",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MRSH",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c6223e8251f4",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BAC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b609586854b5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "JPM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a5c348fabba5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "JPM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-6c4338247ed5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-69a2fdfde6c8",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "VZ",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-466e50d4919d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-412cd54e3d4f",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BAC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2f06bb3b0f7d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "VZ",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1f7a96045dca",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MCD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-08-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 89,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e1a1013c3838",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TSM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-d81b9befe836",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GOOG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c21ba4ec3598",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AVGO",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-bd223cc9fa2b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ABNB",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5c276ee5c84b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MSFT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4c46d70140d6",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "FANG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4007eb3b67fa",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AMZN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-32b34e8b2903",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MU",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-271956325906",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UBER",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-07-02",
+   "filed_date": "2026-11-23",
+   "lag_days": 144,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-bc87708d7bfd",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GNRC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7a372d217559",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AME",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-6ecf3369cacb",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "DG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-574ee27dccda",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "DG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-433fdc064839",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "XYL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2144125e7f09",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "R",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1f3c6df55875",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-06810539629e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "EME",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-06-01",
+   "filed_date": "2026-11-23",
+   "lag_days": 175,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e255699a62a5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-05-18",
+   "filed_date": "2026-11-23",
+   "lag_days": 189,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-001cb2262f7e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-05-18",
+   "filed_date": "2026-11-23",
+   "lag_days": 189,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f350f0867361",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GIS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-05-06",
+   "filed_date": "2026-11-23",
+   "lag_days": 201,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7052f850fcea",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CLX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-05-06",
+   "filed_date": "2026-11-23",
+   "lag_days": 201,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-6bc10f5c7019",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GIS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-05-06",
+   "filed_date": "2026-11-23",
+   "lag_days": 201,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5d4afa0d8108",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CLX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-05-06",
+   "filed_date": "2026-11-23",
+   "lag_days": 201,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-ff263aa246d7",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMB",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f8ab23cbdb85",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GOOGL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f0acdc8af49e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "APD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-ef9a7cfc5158",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TGT",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e6d07da90974",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "FLEX",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e5a8f4757845",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "HD",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-dede9d6b5ba5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PFE",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-caee31852aaf",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "C",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-caae32471da9",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UNP",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-be51fa000cf8",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BLK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b7feebb5318a",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b58a45002712",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ORCL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b2a257a27e91",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a8efca3956ae",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "USB",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a602a92b9b02",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ABNB",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9b8f7e61ce1f",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NKE",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9a19de336646",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NVDA",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-952e1ca5edc1",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GD",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-915440d99f01",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AEP",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-8d3a04dfd25e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LYB",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-89610e73af44",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MRK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-8579e1d34a82",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SO",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7ffd174020ee",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UPS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7c081610f76d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "QSR",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7a50543fdf42",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PSA",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-78c3d4014736",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CSCO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7808c618ea3e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "V",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-70a0df4f63fd",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BAC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-6b33fbe44789",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CCI",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-696efbad4094",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MSFT",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-545031f9e2aa",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PNC",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-521342b15642",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ADI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-508776a240a7",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AVGO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-487d77ef2422",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LOW",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-44bff3aa04c2",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GSK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-3f9f0e88bb49",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "T",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-3d7974dcdbce",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PEP",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-3aa69de4d468",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SCHW",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-3968979f2bd5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "VZ",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-31b165dbf3da",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MDT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2e6d2b4a25b1",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2d3c459fc46f",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CME",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1d611f3d4593",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVX",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1cf62217ca20",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "IBM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-0fe5a62ad490",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "DG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-29",
+   "filed_date": "2026-11-23",
+   "lag_days": 208,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-0f6408202d13",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SNOW",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-26",
+   "filed_date": "2026-11-23",
+   "lag_days": 211,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e5ba343eeeea",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "KLAC",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c30830efbd18",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "BSX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-964a932cb71b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NOW",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4ecf120736c4",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "FLEX",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4a81160fb837",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "INTU",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1bcece34367a",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "C",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-04-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 216,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e9cc53e8c473",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ASML",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-d59a0ecfdb39",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "DIS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a6ca725fdee8",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SBUX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a2846974e99b",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "KO",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9daea0bacfaa",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TSLA",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-8809224d3502",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AMZN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-80208e8379f8",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CRM",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-5182c8fcf66f",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PLTR",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4644cb761719",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NKE",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-45aec8db7fc2",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "AZN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-0e06ccf57a67",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ADBE",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-095ad2b4d1d5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TSM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-03-31",
+   "filed_date": "2026-11-23",
+   "lag_days": 237,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-6a112d3810d5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WDAY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-24",
+   "filed_date": "2026-11-23",
+   "lag_days": 272,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-68e70449b1be",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "HON",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-24",
+   "filed_date": "2026-11-23",
+   "lag_days": 272,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1fdbdaf96688",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ABNB",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-24",
+   "filed_date": "2026-11-23",
+   "lag_days": 272,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-d45746d2fdd2",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-17",
+   "filed_date": "2026-11-23",
+   "lag_days": 279,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-bf6849d4b1af",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-17",
+   "filed_date": "2026-11-23",
+   "lag_days": 279,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-812124f71843",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-17",
+   "filed_date": "2026-11-23",
+   "lag_days": 279,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-7a501fbddae5",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-17",
+   "filed_date": "2026-11-23",
+   "lag_days": 279,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-10f45dcbe162",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-17",
+   "filed_date": "2026-11-23",
+   "lag_days": 279,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-e06797238c4e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UPS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c080ff14b653",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "UPS",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-b31dc31c2178",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9c03c6d49577",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-9946f4d58dff",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-83690a345c1c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4bc3530ab30e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "PG",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-2a62a607ec5c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1f8ac259d88c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-18c884998d06",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-02-13",
+   "filed_date": "2026-11-23",
+   "lag_days": 283,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-1e4502a7973c",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-22",
+   "filed_date": "2026-11-23",
+   "lag_days": 305,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-f6569b13bb82",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-d105495aeb8d",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a8d76f07f92e",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a37024e5f8e0",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-8da5b979e26a",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-4f473b84b967",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WMT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-351d4fbdd0a1",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "ACN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-289236a9e9a0",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-19eff2a514e7",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "MS",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-21",
+   "filed_date": "2026-11-23",
+   "lag_days": 306,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-c2979379c329",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "NOW",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 313,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
+  {
+   "id": "C-a2ea03083c90",
+   "source": "congress",
+   "person": "Harriet Hageman",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Natural Resources",
+     "House Committee on the Judiciary",
+     "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "COST",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-01-14",
+   "filed_date": "2026-11-23",
+   "lag_days": 313,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf"
+  },
   {
    "id": "C-9163acfd1fa4",
    "source": "congress",
