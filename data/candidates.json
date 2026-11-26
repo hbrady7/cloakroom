@@ -518,6 +518,85 @@
  ],
  "caution": [
   {
+   "ticker": "HD",
+   "score": 38.8,
+   "signals": {
+    "sell_cluster": {
+     "fired": true,
+     "points": 2.8,
+     "distinct_sellers": 4
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 36.0,
+     "distinct_sellers": 6,
+     "weighted_sellers": 6.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "C-43bf2fac20f7",
+     "signal": "sell_cluster"
+    },
+    {
+     "id": "C-dc4e7e052cf2",
+     "signal": "sell_cluster"
+    },
+    {
+     "id": "C-8af4ba1ad4dc",
+     "signal": "sell_cluster"
+    },
+    {
+     "id": "C-b563489267c0",
+     "signal": "sell_cluster"
+    },
+    {
+     "id": "I-bc02c1fec297",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e6813d3f47b7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-188a474e6ff1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0275dc4ff3d3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-3a3e4da66731",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e54632d0a50e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-14f50718a1b0",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-64d1e9a99d52",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 17,
+    "insider_sells": 8
+   },
+   "name": "HOME DEPOT, INC.",
+   "sectors": [
+    "retail"
+   ]
+  },
+  {
    "ticker": "CME",
    "score": 34.3,
    "signals": {
@@ -587,6 +666,133 @@
    "sectors": [
     "fintech",
     "banks"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "score": 34.3,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 34.3,
+     "distinct_sellers": 9,
+     "weighted_sellers": 7.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-fc12cda5040c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f7e03d1cfdc7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a47ef5600213",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-72cd7708eea2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-3f13b22b023a",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2d370da0b208",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-25b70457f557",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-fbeb33ddfaee",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ea401dee7fb9",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d85f5a6fbc72",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c141231bebb3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-afb1972323bd",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a6f38ad3933f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9414f1b88bb6",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6b21bd4cab41",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5e6861acb9cd",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-59afcff30a3f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-49a8cf141565",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0973120c9b36",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ddead042c66d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d33d4fdfbb6d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-85b86981d9ba",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4358e524a327",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-282a00bce47a",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 2,
+    "insider_sells": 875
+   },
+   "name": "CrowdStrike Holdings, Inc.",
+   "sectors": [
+    "tech"
    ]
   },
   {
@@ -717,134 +923,7 @@
    ]
   },
   {
-   "ticker": "DDOG",
-   "score": 32.6,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 32.6,
-     "distinct_sellers": 8,
-     "weighted_sellers": 6.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-a5e5ad5bc216",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-a3e8325148fb",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-2b4768b84def",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-259b9ef56eb0",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-24f6c926a580",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-1c21e8753661",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9e5bc71fdd59",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-876a4f0e37f2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-47b2f9d00546",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-395dba89f117",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-200eb47aa92b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f3c3bc260218",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f27427a69780",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-6e303afd9c30",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-58c4f04ff23f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4c3616e3a101",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4a16f81371f7",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3a373558ff6a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-31ddc82e20f2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-27cd5ce5ddcb",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e079666d3363",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-dd7bc1729463",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ccb97b3380e6",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-bc56474b1299",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 1,
-    "insider_sells": 122
-   },
-   "name": "Datadog, Inc.",
-   "sectors": [
-    "tech"
-   ]
-  },
-  {
-   "ticker": "STX",
+   "ticker": "CVX",
    "score": 32.6,
    "signals": {
     "sell_cluster": {
@@ -855,8 +934,8 @@
     "insider_distribution": {
      "fired": true,
      "points": 32.6,
-     "distinct_sellers": 5,
-     "weighted_sellers": 5.0
+     "distinct_sellers": 6,
+     "weighted_sellers": 6.0
     },
     "committee_sell": {
      "fired": false,
@@ -865,239 +944,64 @@
    },
    "evidence": [
     {
-     "id": "I-db434c5cabe4",
+     "id": "I-76844d00f39e",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-a18b4fae0cc7",
+     "id": "I-423528beb569",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-83053eab7bfc",
+     "id": "I-9395413a5bfb",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-6a3d0fbd0ae6",
+     "id": "I-314c6e875745",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-15bd566009af",
+     "id": "I-ee8b7363d932",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f919d68e1ccd",
+     "id": "I-4ffa08f2597b",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f8e9b2faec5c",
+     "id": "I-30a69112a676",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f7a7f13b2d80",
+     "id": "I-13d6fbaba7e2",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f71d7501ac41",
+     "id": "I-99a41f00b8bf",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ed6d9336bb41",
+     "id": "I-c47dadfb4a57",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-def12cb1ad4d",
+     "id": "I-951aa02ade16",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-dc5b21b72ba6",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d979c67b7b27",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cf88162bbdcb",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ce6602c81f7a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cab78be60372",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c4e172b8a223",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c34b9a11cd60",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-bbab55d52142",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b903bb590082",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-aa99e368e099",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-a6544100334a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9f6bb4c72448",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8f32e906a762",
+     "id": "I-d957820f8721",
      "signal": "insider_distribution"
     }
    ],
    "stats": {
-    "congress_sells": 3,
-    "insider_sells": 217
+    "congress_sells": 4,
+    "insider_sells": 12
    },
-   "name": "Seagate Technology Holdings plc",
+   "name": "CHEVRON CORP",
    "sectors": [
-    "tech"
-   ]
-  },
-  {
-   "ticker": "AMZN",
-   "score": 28.6,
-   "signals": {
-    "sell_cluster": {
-     "fired": true,
-     "points": 0.0,
-     "distinct_sellers": 4
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 28.6,
-     "distinct_sellers": 7,
-     "weighted_sellers": 3.5
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "C-c6d6c3dcb3aa",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-af122aefabca",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-f2c91d01018d",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-488286d626d9",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "I-0a42787cf366",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fc011575fb8d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fa8dbedca313",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f68a9b666849",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f3f420253484",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f27e932ca4ac",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ea5778f24126",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e8853ee413df",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e640c79dfbd2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e5e713febaf4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-daaeb931befc",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cba16f5afe91",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c4c52f3d535f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-a8f25331322d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9ac1b9e9d9cc",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-99aa65be6b9c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8de0b338c423",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8ce35163ba56",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-842049bb10ab",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-833a4c86e227",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 10,
-    "insider_sells": 78
-   },
-   "name": "AMAZON COM INC",
-   "sectors": [
-    "retail"
+    "energy"
    ]
   }
  ],
- "universe": 713,
- "generated_at": "2026-11-25T20:39:08Z"
+ "universe": 715,
+ "generated_at": "2026-11-26T20:26:55Z"
 }
