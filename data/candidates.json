@@ -307,93 +307,6 @@
    ]
   },
   {
-   "ticker": "BRK.B",
-   "score": 9.1,
-   "signals": {
-    "cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_buyers": 2
-    },
-    "committee": {
-     "fired": true,
-     "points": 0.1,
-     "aligned_buyers": [
-      "Maria Elvira Salazar"
-     ],
-     "sectors": [
-      "insurance"
-     ]
-    },
-    "convergence": {
-     "fired": true,
-     "points": 9.1,
-     "insider_buyers": [
-      "BERKSHIRE HATHAWAY INC et al.",
-      "O'Sullivan Michael J."
-     ]
-    },
-    "options": {
-     "fired": false,
-     "points": 0.0,
-     "count": 0
-    },
-    "size": {
-     "fired": false,
-     "points": 0.0,
-     "max_band_mid": 75000
-    }
-   },
-   "evidence": [
-    {
-     "id": "C-6305da21ee23",
-     "signal": "committee"
-    },
-    {
-     "id": "C-905c2619c5c4",
-     "signal": "committee"
-    },
-    {
-     "id": "C-4e01f0c69a18",
-     "signal": "committee"
-    },
-    {
-     "id": "I-69edd7c5e550",
-     "signal": "convergence"
-    },
-    {
-     "id": "I-e5a6cc32c7a4",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-b65605ab6d36",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-6305da21ee23",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-a74fdbf9658e",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-905c2619c5c4",
-     "signal": "convergence"
-    }
-   ],
-   "stats": {
-    "congress_buys": 11,
-    "distinct_buyers": 4,
-    "insider_open_market_buys": 53,
-    "options_positions": 0
-   },
-   "name": "BERKSHIRE HATHAWAY INC",
-   "sectors": [
-    "insurance"
-   ]
-  },
-  {
    "ticker": "LRCX",
    "score": 5.3,
    "signals": {
@@ -986,15 +899,11 @@
     {
      "id": "I-951aa02ade16",
      "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d957820f8721",
-     "signal": "insider_distribution"
     }
    ],
    "stats": {
     "congress_sells": 4,
-    "insider_sells": 12
+    "insider_sells": 11
    },
    "name": "CHEVRON CORP",
    "sectors": [
@@ -1003,5 +912,5 @@
   }
  ],
  "universe": 715,
- "generated_at": "2026-11-26T20:26:55Z"
+ "generated_at": "2026-11-27T20:12:09Z"
 }
