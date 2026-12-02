@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:13:35Z",
+ "generated_at": "2026-12-02T09:17:33Z",
  "members": [
   {
    "bioguide": "A000370",
@@ -4950,30 +4950,6 @@
     "ag",
     "food",
     "commodities"
-   ]
-  },
-  {
-   "bioguide": "H001082",
-   "former": false,
-   "name": "Kevin Hern",
-   "first": "Kevin",
-   "last": "Hern",
-   "nickname": "",
-   "chamber": "house",
-   "party": "Republican",
-   "state": "OK",
-   "district": 1,
-   "committees": [
-    {
-     "id": "HSWM",
-     "name": "House Committee on Ways and Means"
-    }
-   ],
-   "sectors": [
-    "healthcare",
-    "pharma",
-    "banks",
-    "insurance"
    ]
   },
   {
@@ -11193,6 +11169,20 @@
    ]
   },
   {
+   "bioguide": "T000493",
+   "former": false,
+   "name": "Kevin Hern",
+   "first": "Mark",
+   "last": "Tedford",
+   "nickname": "",
+   "chamber": "house",
+   "party": "Republican",
+   "state": "OK",
+   "district": 1,
+   "committees": [],
+   "sectors": []
+  },
+  {
    "bioguide": "T000478",
    "former": false,
    "name": "Claudia Tenney",
@@ -12544,7 +12534,7 @@
   },
   {
    "bioguide": "A000383",
-   "former": false,
+   "former": true,
    "name": "Alan Armstrong",
    "first": "Alan",
    "last": "Armstrong",
@@ -12553,21 +12543,8 @@
    "party": "Republican",
    "state": "OK",
    "district": null,
-   "committees": [
-    {
-     "id": "SLIA",
-     "name": "Senate Committee on Indian Affairs"
-    },
-    {
-     "id": "SSHR",
-     "name": "Senate Committee on Health, Education, Labor, and Pensions"
-    }
-   ],
-   "sectors": [
-    "healthcare",
-    "pharma",
-    "biotech"
-   ]
+   "committees": [],
+   "sectors": []
   },
   {
    "bioguide": "B001230",
@@ -14124,6 +14101,30 @@
     "energy",
     "utilities",
     "mining"
+   ]
+  },
+  {
+   "bioguide": "H001082",
+   "former": false,
+   "name": "Kevin Hern",
+   "first": "Kevin",
+   "last": "Hern",
+   "nickname": "",
+   "chamber": "senate",
+   "party": "Republican",
+   "state": "OK",
+   "district": null,
+   "committees": [
+    {
+     "id": "HSWM",
+     "name": "House Committee on Ways and Means"
+    }
+   ],
+   "sectors": [
+    "healthcare",
+    "pharma",
+    "banks",
+    "insurance"
    ]
   },
   {

@@ -1,7 +1,88 @@
 {
- "generated_at": "2026-11-27T20:10:20Z",
+ "generated_at": "2026-12-02T09:19:16Z",
  "mode": "efd",
  "transactions": [
+  {
+   "id": "C-4c871020decb",
+   "source": "congress",
+   "person": "John W Hickenlooper",
+   "role": {
+    "chamber": "senate",
+    "party": "Democrat",
+    "committees": [
+     "Senate Committee on Commerce, Science, and Transportation",
+     "Senate Committee on Energy and Natural Resources",
+     "Senate Committee on Health, Education, Labor, and Pensions",
+     "Senate Committee on Small Business and Entrepreneurship"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "FWONK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 100001,
+   "amount_high": 250000,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-29",
+   "lag_days": 20,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+  },
+  {
+   "id": "C-f61393f626a7",
+   "source": "congress",
+   "person": "John W Hickenlooper",
+   "role": {
+    "chamber": "senate",
+    "party": "Democrat",
+    "committees": [
+     "Senate Committee on Commerce, Science, and Transportation",
+     "Senate Committee on Energy and Natural Resources",
+     "Senate Committee on Health, Education, Labor, and Pensions",
+     "Senate Committee on Small Business and Entrepreneurship"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SIRI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 50001,
+   "amount_high": 100000,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-29",
+   "lag_days": 25,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+  },
+  {
+   "id": "C-2193c0e66582",
+   "source": "congress",
+   "person": "John W Hickenlooper",
+   "role": {
+    "chamber": "senate",
+    "party": "Democrat",
+    "committees": [
+     "Senate Committee on Commerce, Science, and Transportation",
+     "Senate Committee on Energy and Natural Resources",
+     "Senate Committee on Health, Education, Labor, and Pensions",
+     "Senate Committee on Small Business and Entrepreneurship"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SIRI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 100001,
+   "amount_high": 250000,
+   "tx_date": "2026-10-29",
+   "filed_date": "2026-11-29",
+   "lag_days": 31,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
+  },
   {
    "id": "C-fcbacb806de7",
    "source": "congress",
@@ -758,10 +839,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMB",
@@ -1449,10 +1527,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMB",
@@ -1474,10 +1549,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMB",
@@ -7951,10 +8023,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMB",
@@ -8034,10 +8103,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMB",
@@ -8059,10 +8125,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SAN",
@@ -8084,10 +8147,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ASML",
@@ -8109,10 +8169,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NVS",
@@ -8134,10 +8191,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AZN",
@@ -8159,10 +8213,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GOOG",
@@ -8184,10 +8235,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SCHW",
@@ -8209,10 +8257,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ARGX",
@@ -8234,10 +8279,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LOGI",
@@ -8259,10 +8301,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RIO",
@@ -8284,10 +8323,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SAP",
@@ -8309,10 +8345,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MNDY",
@@ -8334,10 +8367,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CCEP",
@@ -8359,10 +8389,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NBIS",
@@ -8384,10 +8411,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GS",
@@ -8409,10 +8433,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "STLA",
@@ -8434,10 +8455,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CHKP",
@@ -8459,10 +8477,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MFG",
@@ -8484,10 +8499,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AAPL",
@@ -8509,10 +8521,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ICL",
@@ -8534,10 +8543,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "JNJ",
@@ -8559,10 +8565,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TM",
@@ -8584,10 +8587,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LYG",
@@ -8609,10 +8609,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SAN",
@@ -8634,10 +8631,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SMFG",
@@ -8659,10 +8653,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NVS",
@@ -8684,10 +8675,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ING",
@@ -8709,10 +8697,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BTI",
@@ -8734,10 +8719,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NVDA",
@@ -8759,10 +8741,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DEO",
@@ -8784,10 +8763,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WELL",
@@ -8809,10 +8785,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MSFT",
@@ -8834,10 +8807,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SONY",
@@ -8859,10 +8829,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NOK",
@@ -8884,10 +8851,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "IX",
@@ -8909,10 +8873,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AZN",
@@ -8934,10 +8895,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GMAB",
@@ -8959,10 +8917,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KMB",
@@ -8984,10 +8939,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SPOT",
@@ -9009,10 +8961,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ASML",
@@ -9034,10 +8983,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NMR",
@@ -9059,10 +9005,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MT",
@@ -9084,10 +9027,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HSBC",
@@ -9109,10 +9049,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ESLT",
@@ -9134,10 +9071,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UBER",
@@ -9159,10 +9093,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "STM",
@@ -9184,10 +9115,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HMC",
@@ -9209,10 +9137,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DB",
@@ -9234,10 +9159,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CIEN",
@@ -9259,10 +9181,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PSO",
@@ -9284,10 +9203,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ORLY",
@@ -9309,10 +9225,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BBVA",
@@ -9334,10 +9247,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UBS",
@@ -9359,10 +9269,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NVO",
@@ -9384,10 +9291,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DGX",
@@ -9409,10 +9313,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VRSN",
@@ -9434,10 +9335,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AER",
@@ -9459,10 +9357,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TEVA",
@@ -9484,10 +9379,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RACE",
@@ -9509,10 +9401,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ALC",
@@ -9534,10 +9423,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EA",
@@ -9559,10 +9445,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SNY",
@@ -9584,10 +9467,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BUD",
@@ -9609,10 +9489,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SNN",
@@ -9634,10 +9511,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TSLA",
@@ -9659,10 +9533,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VRT",
@@ -9684,10 +9555,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LOW",
@@ -9709,10 +9577,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HBAN",
@@ -9734,10 +9599,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BRK.B",
@@ -9759,10 +9621,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "COST",
@@ -9784,10 +9643,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NSC",
@@ -9809,10 +9665,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CPT",
@@ -9834,10 +9687,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TAP",
@@ -9859,10 +9709,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GPN",
@@ -9884,10 +9731,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PGR",
@@ -9909,10 +9753,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WBD",
@@ -9934,10 +9775,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BEN",
@@ -9959,10 +9797,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PAYX",
@@ -9984,10 +9819,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BA",
@@ -10009,10 +9841,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MCD",
@@ -10034,10 +9863,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KKR",
@@ -10059,10 +9885,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EXPE",
@@ -10084,10 +9907,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BR",
@@ -10109,10 +9929,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CMCSA",
@@ -10134,10 +9951,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HWM",
@@ -10159,10 +9973,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMT",
@@ -10184,10 +9995,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LITE",
@@ -10209,10 +10017,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GE",
@@ -10234,10 +10039,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TDG",
@@ -10259,10 +10061,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MU",
@@ -10284,10 +10083,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AME",
@@ -10309,10 +10105,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HAS",
@@ -10334,10 +10127,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DASH",
@@ -10359,10 +10149,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SYK",
@@ -10384,10 +10171,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SNDK",
@@ -10409,10 +10193,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UNP",
@@ -10434,10 +10215,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ADI",
@@ -10459,10 +10237,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "POOL",
@@ -10484,10 +10259,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UNH",
@@ -10509,10 +10281,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SOLV",
@@ -10534,10 +10303,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "F",
@@ -10559,10 +10325,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MCHP",
@@ -10584,10 +10347,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ACGL",
@@ -10609,10 +10369,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HPE",
@@ -10634,10 +10391,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "INVH",
@@ -10659,10 +10413,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "Q",
@@ -10684,10 +10435,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EW",
@@ -10709,10 +10457,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MAR",
@@ -10734,10 +10479,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GOOG",
@@ -10759,10 +10501,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CF",
@@ -10784,10 +10523,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MAA",
@@ -10809,10 +10545,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CRM",
@@ -10834,10 +10567,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AIG",
@@ -10859,10 +10589,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AJG",
@@ -10884,10 +10611,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "YUM",
@@ -10909,10 +10633,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PYPL",
@@ -10934,10 +10655,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FSLR",
@@ -10959,10 +10677,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FTNT",
@@ -10984,10 +10699,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CPRT",
@@ -11009,10 +10721,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MOS",
@@ -11034,10 +10743,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DLR",
@@ -11059,10 +10765,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ADBE",
@@ -11084,10 +10787,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "APD",
@@ -11109,10 +10809,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TT",
@@ -11134,10 +10831,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CHTR",
@@ -11159,10 +10853,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NEM",
@@ -11184,10 +10875,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CCL",
@@ -11209,10 +10897,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SNPS",
@@ -11234,10 +10919,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "O",
@@ -11259,10 +10941,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SCHW",
@@ -11284,10 +10963,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BKNG",
@@ -11309,10 +10985,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SPGI",
@@ -11334,10 +11007,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ABT",
@@ -11359,10 +11029,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMGN",
@@ -11384,10 +11051,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LH",
@@ -11409,10 +11073,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GIS",
@@ -11434,10 +11095,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MDT",
@@ -11459,10 +11117,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HUBB",
@@ -11484,10 +11139,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LLY",
@@ -11509,10 +11161,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MMM",
@@ -11534,10 +11183,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GEN",
@@ -11559,10 +11205,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GEHC",
@@ -11584,10 +11227,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "XOM",
@@ -11609,10 +11249,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PNC",
@@ -11634,10 +11271,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MRK",
@@ -11659,10 +11293,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EMR",
@@ -11684,10 +11315,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TXN",
@@ -11709,10 +11337,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "OTIS",
@@ -11734,10 +11359,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ADP",
@@ -11759,10 +11381,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FTV",
@@ -11784,10 +11403,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CRWD",
@@ -11809,10 +11425,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MSI",
@@ -11834,10 +11447,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LRCX",
@@ -11859,10 +11469,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ELV",
@@ -11884,10 +11491,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DOV",
@@ -11909,10 +11513,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ANET",
@@ -11934,10 +11535,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BG",
@@ -11959,10 +11557,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NVDA",
@@ -11984,10 +11579,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EME",
@@ -12009,10 +11601,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VTR",
@@ -12034,10 +11623,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PSA",
@@ -12059,10 +11645,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BX",
@@ -12084,10 +11667,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "JNJ",
@@ -12109,10 +11689,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RMD",
@@ -12134,10 +11711,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NOC",
@@ -12159,10 +11733,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AXP",
@@ -12184,10 +11755,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CAH",
@@ -12209,10 +11777,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CTSH",
@@ -12234,10 +11799,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HOOD",
@@ -12259,10 +11821,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CBOE",
@@ -12284,10 +11843,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LMT",
@@ -12309,10 +11865,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CAG",
@@ -12334,10 +11887,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CVS",
@@ -12359,10 +11909,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BMY",
@@ -12384,10 +11931,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SYF",
@@ -12409,10 +11953,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BRO",
@@ -12434,10 +11975,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HCA",
@@ -12459,10 +11997,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PRU",
@@ -12484,10 +12019,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "APP",
@@ -12509,10 +12041,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PWR",
@@ -12534,10 +12063,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RCL",
@@ -12559,10 +12085,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GDDY",
@@ -12584,10 +12107,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TER",
@@ -12609,10 +12129,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ABNB",
@@ -12634,10 +12151,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KVUE",
@@ -12659,10 +12173,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UPS",
@@ -12684,10 +12195,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CSX",
@@ -12709,10 +12217,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "INTC",
@@ -12734,10 +12239,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ETN",
@@ -12759,10 +12261,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AON",
@@ -12784,10 +12283,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FCX",
@@ -12809,10 +12305,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TDY",
@@ -12834,10 +12327,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MSCI",
@@ -12859,10 +12349,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NKE",
@@ -12884,10 +12371,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LYB",
@@ -12909,10 +12393,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "IBM",
@@ -12934,10 +12415,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FRT",
@@ -12959,10 +12437,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AVB",
@@ -12984,10 +12459,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PEP",
@@ -13009,10 +12481,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NOW",
@@ -13034,10 +12503,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "REGN",
@@ -13059,10 +12525,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "APO",
@@ -13084,10 +12547,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FIX",
@@ -13109,10 +12569,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "COF",
@@ -13134,10 +12591,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WDC",
@@ -13159,10 +12613,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LEN",
@@ -13184,10 +12635,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMP",
@@ -13209,10 +12657,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "JPM",
@@ -13234,10 +12679,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ALL",
@@ -13259,10 +12701,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SJM",
@@ -13284,10 +12723,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HD",
@@ -13309,10 +12745,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KO",
@@ -13334,10 +12767,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DELL",
@@ -13359,10 +12789,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TMUS",
@@ -13384,10 +12811,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ORCL",
@@ -13409,10 +12833,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CDNS",
@@ -13434,10 +12855,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PLTR",
@@ -13459,10 +12877,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PTC",
@@ -13484,10 +12899,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AAPL",
@@ -13509,10 +12921,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KLAC",
@@ -13534,10 +12943,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DOW",
@@ -13559,10 +12965,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CSCO",
@@ -13584,10 +12987,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WYNN",
@@ -13609,10 +13009,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ISRG",
@@ -13634,10 +13031,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PG",
@@ -13659,10 +13053,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ACN",
@@ -13684,10 +13075,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FDX",
@@ -13709,10 +13097,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DE",
@@ -13734,10 +13119,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "INTU",
@@ -13759,10 +13141,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BAC",
@@ -13784,10 +13163,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CCI",
@@ -13809,10 +13185,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VRSK",
@@ -13834,10 +13207,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ACM",
@@ -13859,10 +13229,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KDP",
@@ -13884,10 +13251,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "META",
@@ -13909,10 +13273,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WDAY",
@@ -13934,10 +13295,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BXP",
@@ -13959,10 +13317,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MGM",
@@ -13984,10 +13339,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CVX",
@@ -14009,10 +13361,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VICI",
@@ -14034,10 +13383,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VZ",
@@ -14059,10 +13405,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CTVA",
@@ -14084,10 +13427,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BSX",
@@ -14109,10 +13449,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NFLX",
@@ -14134,10 +13471,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GS",
@@ -14159,10 +13493,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMZN",
@@ -14184,10 +13515,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GILD",
@@ -14209,10 +13537,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "URI",
@@ -14234,10 +13559,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GD",
@@ -14259,10 +13581,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "STX",
@@ -14284,10 +13603,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GEV",
@@ -14309,10 +13625,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HPQ",
@@ -14334,10 +13647,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MSFT",
@@ -14359,10 +13669,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DOC",
@@ -14384,10 +13691,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "COO",
@@ -14409,10 +13713,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ABBV",
@@ -14434,10 +13735,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PFG",
@@ -14459,10 +13757,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FOXA",
@@ -14484,10 +13779,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "STZ",
@@ -14509,10 +13801,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LIN",
@@ -14534,10 +13823,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FIS",
@@ -14559,10 +13845,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "COR",
@@ -14584,10 +13867,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TMO",
@@ -14609,10 +13889,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ESS",
@@ -14634,10 +13911,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TRV",
@@ -14659,10 +13933,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KMI",
@@ -14684,10 +13955,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FFIV",
@@ -14709,10 +13977,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EA",
@@ -14734,10 +13999,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TXT",
@@ -14759,10 +14021,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LYV",
@@ -14784,10 +14043,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CB",
@@ -14809,10 +14065,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CPB",
@@ -14834,10 +14087,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EBAY",
@@ -14859,10 +14109,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TPR",
@@ -14884,10 +14131,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "QCOM",
@@ -14909,10 +14153,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CME",
@@ -14934,10 +14175,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PCAR",
@@ -14959,10 +14197,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GLW",
@@ -14984,10 +14219,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ICE",
@@ -15009,10 +14241,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PSX",
@@ -15034,10 +14263,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NDAQ",
@@ -15059,10 +14285,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RSG",
@@ -15084,10 +14307,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EXPD",
@@ -15109,10 +14329,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DRI",
@@ -15134,10 +14351,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PANW",
@@ -15159,10 +14373,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HSY",
@@ -15184,10 +14395,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MS",
@@ -15209,10 +14417,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HLT",
@@ -15234,10 +14439,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GM",
@@ -15259,10 +14461,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DPZ",
@@ -15284,10 +14483,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AZO",
@@ -15309,10 +14505,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AVGO",
@@ -15334,10 +14527,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NEE",
@@ -15359,10 +14549,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMD",
@@ -15384,10 +14571,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MDLZ",
@@ -15409,10 +14593,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WMT",
@@ -15434,10 +14615,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "OMC",
@@ -15459,10 +14637,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MO",
@@ -15484,10 +14659,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WFC",
@@ -15509,10 +14681,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LDOS",
@@ -15534,10 +14703,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DUK",
@@ -15559,10 +14725,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WELL",
@@ -15584,10 +14747,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "V",
@@ -15609,10 +14769,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMCR",
@@ -15634,10 +14791,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HUM",
@@ -15659,10 +14813,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "VRTX",
@@ -15684,10 +14835,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "APH",
@@ -15709,10 +14857,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HIG",
@@ -15734,10 +14879,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "T",
@@ -15759,10 +14901,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MET",
@@ -15784,10 +14923,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TFC",
@@ -15809,10 +14945,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BIIB",
@@ -15834,10 +14967,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NUE",
@@ -15859,10 +14989,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DHR",
@@ -15884,10 +15011,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ORLY",
@@ -15909,10 +15033,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PM",
@@ -15934,10 +15055,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RTX",
@@ -15959,10 +15077,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BBY",
@@ -15984,10 +15099,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MRSH",
@@ -16009,10 +15121,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AKAM",
@@ -16034,10 +15143,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MA",
@@ -16059,10 +15165,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ADSK",
@@ -16084,10 +15187,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "COIN",
@@ -16109,10 +15209,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UDR",
@@ -16134,10 +15231,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "EG",
@@ -16159,10 +15253,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "WAB",
@@ -16184,10 +15275,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AFL",
@@ -16209,10 +15297,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "ZBH",
@@ -16234,10 +15319,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "NXPI",
@@ -16259,10 +15341,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TSLA",
@@ -16284,10 +15363,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FISV",
@@ -16309,10 +15385,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "UHS",
@@ -16334,10 +15407,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HON",
@@ -16359,10 +15429,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "C",
@@ -16384,10 +15451,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KIM",
@@ -16409,10 +15473,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "TTWO",
@@ -16434,10 +15495,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "REG",
@@ -16459,10 +15517,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CI",
@@ -16484,10 +15539,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "STLD",
@@ -16509,10 +15561,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DDOG",
@@ -16534,10 +15583,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PH",
@@ -16559,10 +15605,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KEY",
@@ -16584,10 +15627,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "KHC",
@@ -16609,10 +15649,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DIS",
@@ -16634,10 +15671,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AXON",
@@ -16659,10 +15693,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GPC",
@@ -16684,10 +15715,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SBUX",
@@ -16709,10 +15737,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "BDX",
@@ -16734,10 +15759,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SNA",
@@ -16759,10 +15781,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SPG",
@@ -16784,10 +15803,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "AMAT",
@@ -16809,10 +15825,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DGX",
@@ -16834,10 +15847,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "CIEN",
@@ -16859,10 +15869,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DVA",
@@ -16884,10 +15891,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "GL",
@@ -16909,10 +15913,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "MCK",
@@ -16934,10 +15935,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SWKS",
@@ -16959,10 +15957,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FICO",
@@ -16984,10 +15979,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "LHX",
@@ -17009,10 +16001,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "PFE",
@@ -17034,10 +16023,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HD",
@@ -17059,10 +16045,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "DVN",
@@ -17084,10 +16067,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "FDX",
@@ -17109,10 +16089,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "SOLS",
@@ -17134,10 +16111,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "HON",
@@ -17159,10 +16133,7 @@
    "role": {
     "chamber": "senate",
     "party": "Republican",
-    "committees": [
-     "Senate Committee on Indian Affairs",
-     "Senate Committee on Health, Education, Labor, and Pensions"
-    ]
+    "committees": []
    },
    "insider_title": "",
    "ticker": "RACE",
@@ -19508,93 +18479,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://efdsearch.senate.gov/search/view/ptr/59c6f909-ad10-429d-8a8c-df81b00cf5fd/"
-  },
-  {
-   "id": "C-c0fd5d599fdc",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "tx_date": "2026-05-08",
-   "filed_date": "2026-06-02",
-   "lag_days": 25,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/"
-  },
-  {
-   "id": "C-3540793fac37",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "tx_date": "2026-05-08",
-   "filed_date": "2026-06-02",
-   "lag_days": 25,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/"
-  },
-  {
-   "id": "C-af5dca78287e",
-   "source": "congress",
-   "person": "Sheldon Whitehouse",
-   "role": {
-    "chamber": "senate",
-    "party": "Democrat",
-    "committees": [
-     "Commission on Security and Cooperation in Europe",
-     "United States Senate Caucus on International Narcotics Control",
-     "Senate Committee on the Budget",
-     "Senate Committee on Environment and Public Works",
-     "Senate Committee on Finance",
-     "Senate Committee on the Judiciary"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "ORCL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 15001,
-   "amount_high": 50000,
-   "tx_date": "2026-05-07",
-   "filed_date": "2026-06-02",
-   "lag_days": 26,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/"
   }
  ]
 }

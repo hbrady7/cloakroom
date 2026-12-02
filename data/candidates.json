@@ -1,9 +1,9 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "candidates": [
   {
    "ticker": "ETN",
-   "score": 26.5,
+   "score": 25.2,
    "signals": {
     "cluster": {
      "fired": false,
@@ -18,7 +18,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 26.4,
+     "points": 25.2,
      "insider_buyers": [
       "Foster David B",
       "Johnson Gerald",
@@ -82,7 +82,7 @@
   },
   {
    "ticker": "TSM",
-   "score": 20.7,
+   "score": 19.7,
    "signals": {
     "cluster": {
      "fired": false,
@@ -100,7 +100,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 20.7,
+     "points": 19.7,
      "insider_buyers": [
       "Burns Ursula M",
       "Fang Shu-Hua",
@@ -248,7 +248,7 @@
   },
   {
    "ticker": "CAT",
-   "score": 11.6,
+   "score": 11.0,
    "signals": {
     "cluster": {
      "fired": false,
@@ -265,7 +265,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 11.5,
+     "points": 10.9,
      "insider_buyers": [
       "Fish James C Jr",
       "MacLennan David"
@@ -309,7 +309,7 @@
   },
   {
    "ticker": "LRCX",
-   "score": 10.6,
+   "score": 10.1,
    "signals": {
     "cluster": {
      "fired": false,
@@ -318,7 +318,7 @@
     },
     "committee": {
      "fired": true,
-     "points": 8.9,
+     "points": 8.5,
      "aligned_buyers": [
       "David J. Taylor"
      ],
@@ -338,7 +338,7 @@
     },
     "size": {
      "fired": true,
-     "points": 1.7,
+     "points": 1.6,
      "max_band_mid": 8000
     }
    },
@@ -373,7 +373,7 @@
   },
   {
    "ticker": "IBP",
-   "score": 3.7,
+   "score": 3.6,
    "signals": {
     "cluster": {
      "fired": false,
@@ -382,7 +382,7 @@
     },
     "committee": {
      "fired": true,
-     "points": 3.2,
+     "points": 3.0,
      "aligned_buyers": [
       "David J. Taylor"
      ],
@@ -440,8 +440,365 @@
  ],
  "caution": [
   {
+   "ticker": "EL",
+   "score": 34.3,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 34.3,
+     "distinct_sellers": 7,
+     "weighted_sellers": 7.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-a6face853aa5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-839fbaf7b906",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-eae217010103",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c944bbd4848b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-91862133bd31",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-edefce729656",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-45986380ec18",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0b3ce47cebda",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5b9182fd9e2e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-fdc125e23668",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-cccbcf36bdde",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c1b1540b2352",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-70606e77dce5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-398fd25e0656",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-03f3cf9c331e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-414e71a80915",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ae7aef043121",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4bbbbe56210c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2c9d9a7b82af",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-54b5d75d5ad5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-799c3dc337ae",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f8e602584cbb",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-59a39eb68d13",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 1,
+    "insider_sells": 23
+   },
+   "name": "ESTEE LAUDER COMPANIES INC",
+   "sectors": []
+  },
+  {
+   "ticker": "ROK",
+   "score": 31.6,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 26.6,
+     "distinct_sellers": 5,
+     "weighted_sellers": 3.0
+    },
+    "committee_sell": {
+     "fired": true,
+     "points": 5.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-f7ce95401105",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e51c3e44f1b5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b716c0126a15",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b4d8933c3727",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-85c15246b1ed",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ff740a4d18e7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ac902cf74e38",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5d15cdd8209e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d0bc137b9c18",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9cb05d6ab452",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e517ce97824b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dab0defed313",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "C-9f481a987cb7",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-030f7a2d7876",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-16333fd6634a",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-ee42560bdd72",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-7c13f1b4b537",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-b25534240932",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-5712d2044b81",
+     "signal": "committee_sell"
+    }
+   ],
+   "stats": {
+    "congress_sells": 7,
+    "insider_sells": 12
+   },
+   "name": "ROCKWELL AUTOMATION, INC",
+   "sectors": [
+    "healthcare",
+    "tech"
+   ]
+  },
+  {
+   "ticker": "CYTK",
+   "score": 30.5,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 0
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 30.5,
+     "distinct_sellers": 7,
+     "weighted_sellers": 4.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-1f2e6ff0f919",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ec6dfcc6ccab",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-630b94aeed92",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-414841716aa4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ebbc4df2b491",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-74a62baea57b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4e45ad390efd",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-75758d9faa1c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2dddb1a79d78",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-349fbc9b70fa",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-58a80e1ca871",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-facab519593d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-444061fa00ea",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c52b393d8be7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7d3d0f0b8747",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d8ea05ef0d0d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-44eaa0cdeacc",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-22bce676a38f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d7b4c003232c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-973542cb3353",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-48d795fd2be4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9c82e3f27a7d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-fd5b26df8003",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-bc820f66b64d",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 0,
+    "insider_sells": 24
+   },
+   "name": "CYTOKINETICS INC",
+   "sectors": [
+    "pharma",
+    "biotech"
+   ]
+  },
+  {
    "ticker": "AAPL",
-   "score": 31.0,
+   "score": 29.5,
    "signals": {
     "sell_cluster": {
      "fired": true,
@@ -450,7 +807,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 31.0,
+     "points": 29.5,
      "distinct_sellers": 8,
      "weighted_sellers": 5.0
     },
@@ -567,87 +924,8 @@
    ]
   },
   {
-   "ticker": "HD",
-   "score": 30.3,
-   "signals": {
-    "sell_cluster": {
-     "fired": true,
-     "points": 2.2,
-     "distinct_sellers": 4
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 28.1,
-     "distinct_sellers": 6,
-     "weighted_sellers": 6.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "C-43bf2fac20f7",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-dc4e7e052cf2",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-8af4ba1ad4dc",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "C-b563489267c0",
-     "signal": "sell_cluster"
-    },
-    {
-     "id": "I-bc02c1fec297",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e6813d3f47b7",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-188a474e6ff1",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0275dc4ff3d3",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3a3e4da66731",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e54632d0a50e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-14f50718a1b0",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-64d1e9a99d52",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 18,
-    "insider_sells": 8
-   },
-   "name": "HOME DEPOT, INC.",
-   "sectors": [
-    "retail"
-   ]
-  },
-  {
-   "ticker": "EL",
-   "score": 28.1,
+   "ticker": "CRWD",
+   "score": 29.5,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -656,8 +934,8 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 28.1,
-     "distinct_sellers": 7,
+     "points": 29.5,
+     "distinct_sellers": 9,
      "weighted_sellers": 7.0
     },
     "committee_sell": {
@@ -667,255 +945,112 @@
    },
    "evidence": [
     {
-     "id": "I-eae217010103",
+     "id": "I-f9c81ccaeeb7",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-c944bbd4848b",
+     "id": "I-e125a3a52cb9",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-91862133bd31",
+     "id": "I-d94fa9f52eab",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-edefce729656",
+     "id": "I-acb24f2e9fe9",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-45986380ec18",
+     "id": "I-a48c01722160",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-0b3ce47cebda",
+     "id": "I-9e7030b7466c",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-5b9182fd9e2e",
+     "id": "I-656597be9a07",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-fdc125e23668",
+     "id": "I-4663fcdbd457",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-cccbcf36bdde",
+     "id": "I-2de3fb3cc7e1",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-c1b1540b2352",
+     "id": "I-cd55871c7112",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-70606e77dce5",
+     "id": "I-af25e1ad9bc1",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-398fd25e0656",
+     "id": "I-a9e3c4c90c51",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-03f3cf9c331e",
+     "id": "I-a5c386e0419d",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-414e71a80915",
+     "id": "I-97a36e88e891",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ae7aef043121",
+     "id": "I-94347beb0227",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-4bbbbe56210c",
+     "id": "I-61bc9a5e80ae",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-2c9d9a7b82af",
+     "id": "I-589c2aa8d896",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-54b5d75d5ad5",
+     "id": "I-33abfc795832",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-799c3dc337ae",
+     "id": "I-28539d23fa98",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f8e602584cbb",
+     "id": "I-2749f85c33d7",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-59a39eb68d13",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 1,
-    "insider_sells": 21
-   },
-   "name": "ESTEE LAUDER COMPANIES INC",
-   "sectors": []
-  },
-  {
-   "ticker": "DIS",
-   "score": 27.6,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 2
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 27.6,
-     "distinct_sellers": 5,
-     "weighted_sellers": 4.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-833c37719508",
+     "id": "I-24c45b2fc69d",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-50852e0dac41",
+     "id": "I-183eec4bae5b",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f3f0f64280b0",
+     "id": "I-1541d78144e0",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-8ec35411cd32",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-58cd4db88886",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4a82dc2c712d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-60a8b406cd14",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9e6676e5fb26",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-df8f8b5fe17d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-72a19b81cc90",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cf143d3a363b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ad2c903fb4f3",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9858a2570059",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-063e2df75f08",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 5,
-    "insider_sells": 14
-   },
-   "name": "Walt Disney Co",
-   "sectors": []
-  },
-  {
-   "ticker": "CME",
-   "score": 26.7,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 26.7,
-     "distinct_sellers": 9,
-     "weighted_sellers": 9.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-2879068c296f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-39be8c6487ad",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e5ae5c1f1a21",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8dcf5b6124af",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-7feec90b78a4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-2f12e23249bf",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ada2f41ba822",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3fef46b9d84e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f23005b83085",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-707dc6fa8ce6",
+     "id": "I-151547f8e233",
      "signal": "insider_distribution"
     }
    ],
    "stats": {
     "congress_sells": 2,
-    "insider_sells": 10
+    "insider_sells": 871
    },
-   "name": "CME GROUP INC.",
+   "name": "CrowdStrike Holdings, Inc.",
    "sectors": [
-    "fintech",
-    "banks"
+    "tech"
    ]
   }
  ],
- "universe": 710,
- "generated_at": "2026-12-01T00:15:27Z"
+ "universe": 711,
+ "generated_at": "2026-12-02T09:21:55Z"
 }

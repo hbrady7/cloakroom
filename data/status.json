@@ -3,56 +3,56 @@
   "members": {
    "ok": true,
    "detail": "congress-legislators",
-   "count": 548,
-   "at": "2026-12-01T00:13:35Z"
+   "count": 549,
+   "at": "2026-12-02T09:17:33Z"
   },
   "senate": {
-   "ok": false,
-   "detail": "HTTPError: 403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/",
-   "count": null,
-   "at": "2026-12-01T00:13:37Z"
+   "ok": true,
+   "detail": "mode=efd",
+   "count": 735,
+   "at": "2026-12-02T09:19:16Z"
   },
   "house": {
    "ok": true,
-   "detail": "parsed=2 no_text=0 errors=0",
+   "detail": "parsed=0 no_text=0 errors=0",
    "count": 2017,
-   "at": "2026-12-01T00:13:39Z"
+   "at": "2026-12-02T09:19:16Z"
   },
   "insider": {
    "ok": true,
-   "detail": "tickers=250 new_filings=23",
-   "count": 4981,
-   "at": "2026-12-01T00:14:42Z"
+   "detail": "tickers=250 new_filings=69",
+   "count": 4941,
+   "at": "2026-12-02T09:20:24Z"
   },
   "merge": {
    "ok": true,
-   "detail": "congress=2395 insider=4981",
-   "count": 7376,
-   "at": "2026-12-01T00:14:43Z"
+   "detail": "congress=2396 insider=4941",
+   "count": 7337,
+   "at": "2026-12-02T09:20:25Z"
   },
   "prices": {
-   "ok": true,
-   "detail": "stooq=0 yf=495 cached=1 missing=6",
-   "count": 495,
-   "at": "2026-12-01T00:15:26Z"
+   "ok": false,
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=spy.us&d1=20260516&d2=20261202&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7062550815b0>, 'Connection to stooq.com timed out. (connect timeout=10)'))",
+   "count": null,
+   "at": "2026-12-02T09:21:55Z"
   },
   "score": {
    "ok": true,
-   "detail": "as_of=2026-11-30 universe=710",
+   "detail": "as_of=2026-12-01 universe=711",
    "count": 5,
-   "at": "2026-12-01T00:15:27Z"
+   "at": "2026-12-02T09:21:55Z"
   },
   "leaderboard": {
    "ok": true,
    "detail": "min_trades=5",
    "count": 35,
-   "at": "2026-12-01T00:15:27Z"
+   "at": "2026-12-02T09:21:55Z"
   },
   "brief": {
    "ok": false,
    "detail": "engine_only fallback",
    "count": 0,
-   "at": "2026-12-01T00:15:39Z"
+   "at": "2026-12-02T09:22:05Z"
   }
  }
 }
