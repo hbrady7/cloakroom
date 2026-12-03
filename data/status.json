@@ -4,55 +4,55 @@
    "ok": true,
    "detail": "congress-legislators",
    "count": 549,
-   "at": "2026-12-02T09:17:33Z"
+   "at": "2026-12-03T13:41:16Z"
   },
   "senate": {
    "ok": true,
    "detail": "mode=efd",
    "count": 735,
-   "at": "2026-12-02T09:19:16Z"
+   "at": "2026-12-03T13:43:11Z"
   },
   "house": {
    "ok": true,
-   "detail": "parsed=0 no_text=0 errors=0",
-   "count": 2017,
-   "at": "2026-12-02T09:19:16Z"
+   "detail": "parsed=1 no_text=0 errors=0",
+   "count": 2060,
+   "at": "2026-12-03T13:43:13Z"
   },
   "insider": {
    "ok": true,
-   "detail": "tickers=250 new_filings=69",
-   "count": 4941,
-   "at": "2026-12-02T09:20:24Z"
+   "detail": "tickers=250 new_filings=184",
+   "count": 4994,
+   "at": "2026-12-03T13:45:06Z"
   },
   "merge": {
    "ok": true,
-   "detail": "congress=2396 insider=4941",
-   "count": 7337,
-   "at": "2026-12-02T09:20:25Z"
+   "detail": "congress=2378 insider=4994",
+   "count": 7372,
+   "at": "2026-12-03T13:45:07Z"
   },
   "prices": {
-   "ok": false,
-   "detail": "ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=spy.us&d1=20260516&d2=20261202&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7062550815b0>, 'Connection to stooq.com timed out. (connect timeout=10)'))",
-   "count": null,
-   "at": "2026-12-02T09:21:55Z"
+   "ok": true,
+   "detail": "stooq=0 yf=496 cached=2 missing=5",
+   "count": 496,
+   "at": "2026-12-03T13:45:40Z"
   },
   "score": {
    "ok": true,
-   "detail": "as_of=2026-12-01 universe=711",
+   "detail": "as_of=2026-12-02 universe=715",
    "count": 5,
-   "at": "2026-12-02T09:21:55Z"
+   "at": "2026-12-03T13:45:40Z"
   },
   "leaderboard": {
    "ok": true,
    "detail": "min_trades=5",
-   "count": 35,
-   "at": "2026-12-02T09:21:55Z"
+   "count": 36,
+   "at": "2026-12-03T13:45:40Z"
   },
   "brief": {
    "ok": false,
    "detail": "engine_only fallback",
    "count": 0,
-   "at": "2026-12-02T09:22:05Z"
+   "at": "2026-12-03T13:45:52Z"
   }
  }
 }

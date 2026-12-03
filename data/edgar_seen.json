@@ -1,405 +1,9 @@
 {
  "accessions": {
-  "0001936006-26-000020": {
-   "ticker": "AMZN",
-   "filed": "2026-08-19",
-   "n_tx": 3,
-   "status": "parsed"
-  },
-  "0001896086-26-000012": {
-   "ticker": "PYPL",
-   "filed": "2026-08-19",
-   "n_tx": 2,
-   "status": "parsed"
-  },
-  "0000093410-26-000177": {
-   "ticker": "CVX",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0000093410-26-000175": {
-   "ticker": "CVX",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001768266-26-000007": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001201872-26-000015": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002009110-26-000003": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002044259-26-000010": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001465733-26-000003": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0000006281-26-000075": {
-   "ticker": "ADI",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-357265": {
-   "ticker": "ABNB",
-   "filed": "2026-08-19",
-   "n_tx": 2,
-   "status": "parsed"
-  },
-  "0001823952-26-000020": {
-   "ticker": "PLTR",
-   "filed": "2026-08-19",
-   "n_tx": 4,
-   "status": "parsed"
-  },
-  "0001506293-26-000110": {
-   "ticker": "PINS",
-   "filed": "2026-08-19",
-   "n_tx": 2,
-   "status": "parsed"
-  },
-  "0001589043-26-000013": {
-   "ticker": "PINS",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001334944-26-000034": {
-   "ticker": "NOW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001649609-26-000032": {
-   "ticker": "NOW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001667422-26-000033": {
-   "ticker": "NOW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002111929-26-000016": {
-   "ticker": "NOW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001465391-26-000030": {
-   "ticker": "NOW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-356892": {
-   "ticker": "MPC",
-   "filed": "2026-08-19",
-   "n_tx": 3,
-   "status": "parsed"
-  },
-  "0001204816-26-000036": {
-   "ticker": "VRSN",
-   "filed": "2026-08-19",
-   "n_tx": 4,
-   "status": "parsed"
-  },
-  "0001214659-26-010630": {
-   "ticker": "MPWR",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001437749-26-028487": {
-   "ticker": "LSCC",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001193125-26-356847": {
-   "ticker": "HUMA",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0000950142-26-002386": {
-   "ticker": "HSY",
-   "filed": "2026-08-19",
-   "n_tx": 15,
-   "status": "parsed"
-  },
-  "0001014108-26-000046": {
-   "ticker": "GRMN",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001575965-26-000065": {
-   "ticker": "GLPI",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001628280-26-058007": {
-   "ticker": "GEN",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001593968-26-000174": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000173": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000172": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000171": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000170": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000169": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001593968-26-000168": {
-   "ticker": "DECK",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0000813672-26-000094": {
-   "ticker": "CDNS",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0000813672-26-000093": {
-   "ticker": "CDNS",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001225208-26-007209": {
-   "ticker": "BA",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007205": {
-   "ticker": "ADM",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001352573-26-000013": {
-   "ticker": "TDG",
-   "filed": "2026-08-19",
-   "n_tx": 14,
-   "status": "parsed"
-  },
-  "0001597133-26-000002": {
-   "ticker": "ENTG",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
   "0001046179-26-000543": {
    "ticker": "TSM",
    "filed": "2026-08-20",
    "n_tx": 3,
-   "status": "parsed"
-  },
-  "0001760581-26-000044": {
-   "ticker": "VZ",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001552781-26-000454": {
-   "ticker": "UBER",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001225208-26-007222": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007221": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007220": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007219": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007218": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001225208-26-007217": {
-   "ticker": "TPR",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-356853": {
-   "ticker": "TEVA",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001763554-26-000012": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002032277-26-000011": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002032280-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001013182-26-000011": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001674338-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001614719-26-000012": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001658732-26-000013": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001194409-26-000010": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001614725-26-000010": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001191210-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002032281-26-000011": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001614731-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001224983-26-000010": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001369850-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001415300-26-000009": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001839722-26-000013": {
-   "ticker": "SYF",
-   "filed": "2026-08-19",
-   "n_tx": 0,
    "status": "parsed"
   },
   "0000950103-26-012729": {
@@ -2448,12 +2052,6 @@
    "n_tx": 1,
    "status": "parsed"
   },
-  "0001991958-26-000006": {
-   "ticker": "VLTO",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
   "0001781335-26-000117": {
    "ticker": "OTIS",
    "filed": "2026-08-25",
@@ -3396,30 +2994,6 @@
    "n_tx": 2,
    "status": "parsed"
   },
-  "0001193125-26-357026": {
-   "ticker": "VSAT",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-357019": {
-   "ticker": "VSAT",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-357014": {
-   "ticker": "VSAT",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-357008": {
-   "ticker": "VSAT",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
   "0001197647-26-000009": {
    "ticker": "NVDA",
    "filed": "2026-09-04",
@@ -3630,12 +3204,6 @@
    "n_tx": 1,
    "status": "parsed"
   },
-  "0001514954-26-000031": {
-   "ticker": "SMTC",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
   "0001719121-26-000017": {
    "ticker": "SFM",
    "filed": "2026-09-03",
@@ -3694,12 +3262,6 @@
    "ticker": "MTSI",
    "filed": "2026-09-01",
    "n_tx": 1,
-   "status": "parsed"
-  },
-  "0000904454-26-000468": {
-   "ticker": "MTSI",
-   "filed": "2026-08-19",
-   "n_tx": 8,
    "status": "parsed"
   },
   "0001628280-26-060112": {
@@ -3870,18 +3432,6 @@
    "n_tx": 0,
    "status": "parsed"
   },
-  "0001628280-26-058089": {
-   "ticker": "DD",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001193125-26-357054": {
-   "ticker": "DCO",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
   "0001652531-26-000001": {
    "ticker": "CSW",
    "filed": "2026-08-31",
@@ -4044,24 +3594,6 @@
    "n_tx": 0,
    "status": "parsed"
   },
-  "0001482981-26-000180": {
-   "ticker": "COCO",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001482981-26-000178": {
-   "ticker": "COCO",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001482981-26-000176": {
-   "ticker": "COCO",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
   "0000882796-26-000065": {
    "ticker": "BCRX",
    "filed": "2026-09-02",
@@ -4107,12 +3639,6 @@
   "0001193125-26-361711": {
    "ticker": "BABA",
    "filed": "2026-08-24",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001184178-26-000022": {
-   "ticker": "AVAV",
-   "filed": "2026-08-19",
    "n_tx": 1,
    "status": "parsed"
   },
@@ -4168,18 +3694,6 @@
    "ticker": "ALKS",
    "filed": "2026-09-01",
    "n_tx": 1,
-   "status": "parsed"
-  },
-  "0000351569-26-000147": {
-   "ticker": "ABCB",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0000351569-26-000146": {
-   "ticker": "ABCB",
-   "filed": "2026-08-19",
-   "n_tx": 0,
    "status": "parsed"
   },
   "0000789019-26-000186": {
@@ -5016,12 +4530,6 @@
    "n_tx": 0,
    "status": "parsed"
   },
-  "0001193125-26-357255": {
-   "ticker": "MFP",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
   "0001884996-26-000020": {
    "ticker": "LTH",
    "filed": "2026-09-08",
@@ -5412,12 +4920,6 @@
    "n_tx": 0,
    "status": "parsed"
   },
-  "0001628280-26-057911": {
-   "ticker": "LIN",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
   "0001413007-26-000006": {
    "ticker": "AMCR",
    "filed": "2026-09-08",
@@ -5536,18 +5038,6 @@
    "ticker": "TXRH",
    "filed": "2026-08-21",
    "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001961065-26-000004": {
-   "ticker": "TXRH",
-   "filed": "2026-08-19",
-   "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001793102-26-000005": {
-   "ticker": "TXRH",
-   "filed": "2026-08-19",
-   "n_tx": 1,
    "status": "parsed"
   },
   "0001104659-26-106432": {
@@ -5706,24 +5196,6 @@
    "n_tx": 26,
    "status": "parsed"
   },
-  "0002128025-26-000013": {
-   "ticker": "NET",
-   "filed": "2026-08-19",
-   "n_tx": 8,
-   "status": "parsed"
-  },
-  "0001979391-26-000015": {
-   "ticker": "NET",
-   "filed": "2026-08-19",
-   "n_tx": 12,
-   "status": "parsed"
-  },
-  "0001473289-26-000025": {
-   "ticker": "NET",
-   "filed": "2026-08-19",
-   "n_tx": 7,
-   "status": "parsed"
-  },
   "0001628280-26-060499": {
    "ticker": "NEO",
    "filed": "2026-09-03",
@@ -5800,12 +5272,6 @@
    "ticker": "INTU",
    "filed": "2026-08-28",
    "n_tx": 2,
-   "status": "parsed"
-  },
-  "0001193125-26-357121": {
-   "ticker": "GMED",
-   "filed": "2026-08-19",
-   "n_tx": 1,
    "status": "parsed"
   },
   "0001609711-26-000108": {
@@ -6028,12 +5494,6 @@
    "ticker": "COHR",
    "filed": "2026-08-20",
    "n_tx": 1,
-   "status": "parsed"
-  },
-  "0001402057-26-000070": {
-   "ticker": "CDW",
-   "filed": "2026-08-19",
-   "n_tx": 0,
    "status": "parsed"
   },
   "0001225208-26-007620": {
@@ -12654,48 +12114,6 @@
    "n_tx": 1,
    "status": "parsed"
   },
-  "0001181945-26-000026": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001181928-26-000034": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001452681-26-000035": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002035754-26-000022": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0002035446-26-000024": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001181945-26-000024": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001181928-26-000032": {
-   "ticker": "MCHP",
-   "filed": "2026-08-19",
-   "n_tx": 0,
-   "status": "parsed"
-  },
   "0001326110-26-000085": {
    "ticker": "IBRX",
    "filed": "2026-10-06",
@@ -12742,12 +12160,6 @@
    "ticker": "HALO",
    "filed": "2026-09-02",
    "n_tx": 0,
-   "status": "parsed"
-  },
-  "0001159036-26-000108": {
-   "ticker": "HALO",
-   "filed": "2026-08-19",
-   "n_tx": 11,
    "status": "parsed"
   },
   "0001628280-26-063736": {
@@ -13030,12 +12442,6 @@
    "ticker": "AEIS",
    "filed": "2026-08-20",
    "n_tx": 18,
-   "status": "parsed"
-  },
-  "0001923149-26-000006": {
-   "ticker": "AEIS",
-   "filed": "2026-08-19",
-   "n_tx": 1,
    "status": "parsed"
   },
   "0001104659-26-113291": {
@@ -26206,6 +25612,1110 @@
    "ticker": "CYTK",
    "filed": "2026-12-01",
    "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000303": {
+   "ticker": "VRTX",
+   "filed": "2026-12-01",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000301": {
+   "ticker": "VRTX",
+   "filed": "2026-11-30",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000299": {
+   "ticker": "VRTX",
+   "filed": "2026-11-18",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000297": {
+   "ticker": "VRTX",
+   "filed": "2026-11-18",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000295": {
+   "ticker": "VRTX",
+   "filed": "2026-11-16",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000293": {
+   "ticker": "VRTX",
+   "filed": "2026-11-10",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000875320-26-000283": {
+   "ticker": "VRTX",
+   "filed": "2026-10-22",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-066333": {
+   "ticker": "VEEV",
+   "filed": "2026-10-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-066134": {
+   "ticker": "VEEV",
+   "filed": "2026-10-16",
+   "n_tx": 3,
+   "status": "parsed"
+  },
+  "0001628280-26-065022": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-065019": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-065015": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-065011": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0001628280-26-065005": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-065002": {
+   "ticker": "VEEV",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000097745-26-000184": {
+   "ticker": "TMO",
+   "filed": "2026-11-16",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0000097745-26-000183": {
+   "ticker": "TMO",
+   "filed": "2026-10-30",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000097745-26-000182": {
+   "ticker": "TMO",
+   "filed": "2026-10-30",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001580693-26-000002": {
+   "ticker": "TMO",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001214212-26-000002": {
+   "ticker": "TMO",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001333760-26-000003": {
+   "ticker": "TMO",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001710268-26-000003": {
+   "ticker": "TMO",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001010270-26-000002": {
+   "ticker": "TMO",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000804328-26-000141": {
+   "ticker": "QCOM",
+   "filed": "2026-11-30",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000804328-26-000140": {
+   "ticker": "QCOM",
+   "filed": "2026-11-24",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000804328-26-000139": {
+   "ticker": "QCOM",
+   "filed": "2026-11-24",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000804328-26-000135": {
+   "ticker": "QCOM",
+   "filed": "2026-11-23",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000804328-26-000133": {
+   "ticker": "QCOM",
+   "filed": "2026-11-19",
+   "n_tx": 9,
+   "status": "parsed"
+  },
+  "0001493152-26-055018": {
+   "ticker": "PANW",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001219231-26-000010": {
+   "ticker": "PANW",
+   "filed": "2026-12-02",
+   "n_tx": 13,
+   "status": "parsed"
+  },
+  "0001628280-26-070174": {
+   "ticker": "NOC",
+   "filed": "2026-11-04",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-069214": {
+   "ticker": "NOC",
+   "filed": "2026-11-03",
+   "n_tx": 5,
+   "status": "parsed"
+  },
+  "0001628280-26-064144": {
+   "ticker": "NOC",
+   "filed": "2026-10-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-064142": {
+   "ticker": "NOC",
+   "filed": "2026-10-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001481153-26-000022": {
+   "ticker": "MCO",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001481153-26-000020": {
+   "ticker": "MCO",
+   "filed": "2026-11-10",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0002062050-26-000013": {
+   "ticker": "MCO",
+   "filed": "2026-11-06",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001791243-26-000017": {
+   "ticker": "MCO",
+   "filed": "2026-11-05",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001791243-26-000014": {
+   "ticker": "MCO",
+   "filed": "2026-11-03",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0002062050-26-000011": {
+   "ticker": "MCO",
+   "filed": "2026-11-03",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001762769-26-000005": {
+   "ticker": "MCO",
+   "filed": "2026-11-03",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001791243-26-000012": {
+   "ticker": "MCO",
+   "filed": "2026-10-30",
+   "n_tx": 3,
+   "status": "parsed"
+  },
+  "0001950068-26-000014": {
+   "ticker": "MCO",
+   "filed": "2026-10-05",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002062050-26-000009": {
+   "ticker": "MCO",
+   "filed": "2026-10-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001481153-26-000018": {
+   "ticker": "MCO",
+   "filed": "2026-10-02",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0000927653-26-000288": {
+   "ticker": "MCK",
+   "filed": "2026-11-06",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000927653-26-000286": {
+   "ticker": "MCK",
+   "filed": "2026-11-05",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000927653-26-000255": {
+   "ticker": "MCK",
+   "filed": "2026-10-19",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001141391-26-000128": {
+   "ticker": "MA",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001140361-26-046623": {
+   "ticker": "KKR",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001140361-26-044509": {
+   "ticker": "KKR",
+   "filed": "2026-11-17",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001140361-26-043811": {
+   "ticker": "KKR",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001140361-26-041795": {
+   "ticker": "KKR",
+   "filed": "2026-11-03",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001140361-26-040789": {
+   "ticker": "KKR",
+   "filed": "2026-10-26",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001140361-26-038407": {
+   "ticker": "KKR",
+   "filed": "2026-10-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001725181-26-000005": {
+   "ticker": "J",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001456921-26-000006": {
+   "ticker": "J",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001924898-26-000013": {
+   "ticker": "J",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001271016-26-000005": {
+   "ticker": "J",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001271016-26-000004": {
+   "ticker": "J",
+   "filed": "2026-11-17",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001877747-26-000006": {
+   "ticker": "J",
+   "filed": "2026-11-17",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001456921-26-000005": {
+   "ticker": "J",
+   "filed": "2026-11-17",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001725181-26-000004": {
+   "ticker": "J",
+   "filed": "2026-11-17",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001924898-26-000012": {
+   "ticker": "J",
+   "filed": "2026-11-17",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001725181-26-000003": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001456921-26-000004": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001271016-26-000003": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001924898-26-000011": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001942478-26-000010": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002139084-26-000006": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001877747-26-000005": {
+   "ticker": "J",
+   "filed": "2026-11-13",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001193125-26-485289": {
+   "ticker": "ICE",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001193125-26-472424": {
+   "ticker": "ICE",
+   "filed": "2026-11-23",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001193125-26-468655": {
+   "ticker": "ICE",
+   "filed": "2026-11-19",
+   "n_tx": 12,
+   "status": "parsed"
+  },
+  "0001193125-26-460766": {
+   "ticker": "ICE",
+   "filed": "2026-11-13",
+   "n_tx": 4,
+   "status": "parsed"
+  },
+  "0001193125-26-458537": {
+   "ticker": "ICE",
+   "filed": "2026-11-12",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001193125-26-458546": {
+   "ticker": "ICE",
+   "filed": "2026-11-12",
+   "n_tx": 3,
+   "status": "parsed"
+  },
+  "0001193125-26-451923": {
+   "ticker": "ICE",
+   "filed": "2026-11-06",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001193125-26-451918": {
+   "ticker": "ICE",
+   "filed": "2026-11-06",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0001193125-26-451916": {
+   "ticker": "ICE",
+   "filed": "2026-11-06",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001193125-26-443743": {
+   "ticker": "ICE",
+   "filed": "2026-11-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001193125-26-485643": {
+   "ticker": "GOOGL",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001193125-26-485640": {
+   "ticker": "GOOGL",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001772738-26-000006": {
+   "ticker": "FISV",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001407947-26-000010": {
+   "ticker": "FISV",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002157375-26-000005": {
+   "ticker": "FISV",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001351689-26-000007": {
+   "ticker": "CSGP",
+   "filed": "2026-11-13",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000088": {
+   "ticker": "BJ",
+   "filed": "2026-11-30",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000079": {
+   "ticker": "BJ",
+   "filed": "2026-11-18",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0001531152-26-000077": {
+   "ticker": "BJ",
+   "filed": "2026-11-04",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000075": {
+   "ticker": "BJ",
+   "filed": "2026-10-16",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000073": {
+   "ticker": "BJ",
+   "filed": "2026-10-15",
+   "n_tx": 8,
+   "status": "parsed"
+  },
+  "0001531152-26-000071": {
+   "ticker": "BJ",
+   "filed": "2026-10-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000069": {
+   "ticker": "BJ",
+   "filed": "2026-10-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001531152-26-000067": {
+   "ticker": "BJ",
+   "filed": "2026-10-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001531152-26-000065": {
+   "ticker": "BJ",
+   "filed": "2026-09-29",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001959251-26-000013": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001769488-26-000014": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001738789-26-000014": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001689847-26-000014": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001188262-26-000021": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001875451-26-000014": {
+   "ticker": "ARMK",
+   "filed": "2026-12-01",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001875451-26-000012": {
+   "ticker": "ARMK",
+   "filed": "2026-11-25",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001875451-26-000010": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001959251-26-000011": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001769488-26-000012": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001738789-26-000012": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001689847-26-000012": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001188262-26-000019": {
+   "ticker": "ARMK",
+   "filed": "2026-11-19",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001689847-26-000010": {
+   "ticker": "ARMK",
+   "filed": "2026-11-12",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001188262-26-000017": {
+   "ticker": "ARMK",
+   "filed": "2026-11-12",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001875451-26-000008": {
+   "ticker": "ARMK",
+   "filed": "2026-11-12",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001227454-26-000018": {
+   "ticker": "AMH",
+   "filed": "2026-11-12",
+   "n_tx": 6,
+   "status": "parsed"
+  },
+  "0001275331-26-000017": {
+   "ticker": "AMH",
+   "filed": "2026-11-12",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001123292-26-001428": {
+   "ticker": "AMH",
+   "filed": "2026-10-27",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076804": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076803": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076802": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076801": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001628280-26-076800": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076799": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076798": {
+   "ticker": "DIS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002060774-26-000019": {
+   "ticker": "WDAY",
+   "filed": "2026-12-02",
+   "n_tx": 7,
+   "status": "parsed"
+  },
+  "0000938071-26-000069": {
+   "ticker": "WDAY",
+   "filed": "2026-12-02",
+   "n_tx": 6,
+   "status": "parsed"
+  },
+  "0001787944-26-000015": {
+   "ticker": "WDAY",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001403161-26-000168": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001403161-26-000167": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001403161-26-000166": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001403161-26-000165": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001403161-26-000164": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001403161-26-000163": {
+   "ticker": "V",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001288709-26-000021": {
+   "ticker": "TGT",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000732717-26-000422": {
+   "ticker": "T",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000732717-26-000421": {
+   "ticker": "T",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000732717-26-000420": {
+   "ticker": "T",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000732717-26-000419": {
+   "ticker": "T",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000732717-26-000418": {
+   "ticker": "T",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001193125-26-485050": {
+   "ticker": "SO",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001628280-26-076881": {
+   "ticker": "MRVL",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000062709-26-000282": {
+   "ticker": "MRSH",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001724605-26-000009": {
+   "ticker": "LLY",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001437749-26-038704": {
+   "ticker": "GNRC",
+   "filed": "2026-12-02",
+   "n_tx": 2,
+   "status": "parsed"
+  },
+  "0001437749-26-038700": {
+   "ticker": "GNRC",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0000093410-26-000210": {
+   "ticker": "CVX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000093410-26-000208": {
+   "ticker": "CVX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000064803-26-000145": {
+   "ticker": "CVS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000064803-26-000143": {
+   "ticker": "CVS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000064803-26-000141": {
+   "ticker": "CVS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001201326-26-000031": {
+   "ticker": "CRWD",
+   "filed": "2026-12-02",
+   "n_tx": 7,
+   "status": "parsed"
+  },
+  "0001778564-26-000219": {
+   "ticker": "CRWD",
+   "filed": "2026-12-02",
+   "n_tx": 17,
+   "status": "parsed"
+  },
+  "0000070858-26-000611": {
+   "ticker": "BAC",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002009110-26-000013": {
+   "ticker": "ADI",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001886518-26-000008": {
+   "ticker": "SYK",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001628280-26-076791": {
+   "ticker": "ZTS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001628280-26-076790": {
+   "ticker": "ZTS",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000340": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000338": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000336": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000334": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000332": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000330": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000328": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000326": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001065280-26-000324": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001104659-26-133806": {
+   "ticker": "NFLX",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001381197-26-000165": {
+   "ticker": "IBKR",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001628280-26-076772": {
+   "ticker": "EL",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001626845-26-000009": {
+   "ticker": "KR",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001660111-26-000008": {
+   "ticker": "KR",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001180656-26-000010": {
+   "ticker": "KR",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001402419-26-000009": {
+   "ticker": "KR",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000072971-26-000344": {
+   "ticker": "WFC",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001671728-26-000004": {
+   "ticker": "PTC",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001682852-26-000222": {
+   "ticker": "MRNA",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001682852-26-000220": {
+   "ticker": "MRNA",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001682852-26-000218": {
+   "ticker": "MRNA",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0000950103-26-018755": {
+   "ticker": "META",
+   "filed": "2026-12-02",
+   "n_tx": 5,
+   "status": "parsed"
+  },
+  "0002090312-26-000040": {
+   "ticker": "MBGL",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002090312-26-000039": {
+   "ticker": "MBGL",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0002090312-26-000038": {
+   "ticker": "MBGL",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001545076-26-000032": {
+   "ticker": "ARE",
+   "filed": "2026-12-02",
+   "n_tx": 0,
+   "status": "parsed"
+  },
+  "0001752968-26-000020": {
+   "ticker": "GH",
+   "filed": "2026-12-02",
+   "n_tx": 4,
+   "status": "parsed"
+  },
+  "0001193125-26-485183": {
+   "ticker": "CB",
+   "filed": "2026-12-02",
+   "n_tx": 1,
+   "status": "parsed"
+  },
+  "0001251987-26-000016": {
+   "ticker": "MOG.A",
+   "filed": "2026-12-02",
+   "n_tx": 0,
    "status": "parsed"
   }
  }
