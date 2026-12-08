@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:54:11Z",
+ "generated_at": "2026-12-08T00:43:52Z",
  "min_trades": 5,
  "members": [
   {
@@ -8,17 +8,17 @@
    "chamber": "senate",
    "state": "CT",
    "trades_scored": 13,
-   "avg_excess": 0.4135,
+   "avg_excess": 0.4187,
    "win_rate": 1.0,
    "best": {
     "ticker": "STLN",
     "side": "sell",
-    "excess": 0.4468
+    "excess": 0.451
    },
    "worst": {
     "ticker": "STLN",
     "side": "sell",
-    "excess": 0.0134
+    "excess": 0.0316
    }
   },
   {
@@ -27,17 +27,17 @@
    "chamber": "house",
    "state": "PA",
    "trades_scored": 5,
-   "avg_excess": 0.1524,
+   "avg_excess": 0.1768,
    "win_rate": 0.8,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.3181
+    "excess": 0.3447
    },
    "worst": {
     "ticker": "SPCX",
     "side": "buy",
-    "excess": -0.1677
+    "excess": -0.1793
    }
   },
   {
@@ -45,18 +45,18 @@
    "party": "Democrat",
    "chamber": "house",
    "state": "TX",
-   "trades_scored": 11,
-   "avg_excess": 0.1441,
-   "win_rate": 0.909,
+   "trades_scored": 12,
+   "avg_excess": 0.1378,
+   "win_rate": 0.917,
    "best": {
     "ticker": "HD",
     "side": "buy",
-    "excess": 0.3396
+    "excess": 0.3302
    },
    "worst": {
     "ticker": "IBM",
     "side": "buy",
-    "excess": -0.0483
+    "excess": -0.0546
    }
   },
   {
@@ -65,17 +65,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 11,
-   "avg_excess": 0.1312,
+   "avg_excess": 0.1234,
    "win_rate": 0.818,
    "best": {
     "ticker": "ACN",
     "side": "buy",
-    "excess": 0.4103
+    "excess": 0.3655
    },
    "worst": {
     "ticker": "AAPL",
     "side": "sell",
-    "excess": -0.0679
+    "excess": -0.0898
    }
   },
   {
@@ -84,17 +84,17 @@
    "chamber": "senate",
    "state": "",
    "trades_scored": 6,
-   "avg_excess": 0.0998,
-   "win_rate": 0.667,
+   "avg_excess": 0.0899,
+   "win_rate": 0.5,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.3354
+    "excess": 0.3615
    },
    "worst": {
     "ticker": "MCD",
     "side": "sell",
-    "excess": -0.17
+    "excess": -0.1803
    }
   },
   {
@@ -103,17 +103,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 12,
-   "avg_excess": 0.0463,
+   "avg_excess": 0.0439,
    "win_rate": 0.5,
    "best": {
     "ticker": "INTC",
     "side": "sell",
-    "excess": 0.4946
+    "excess": 0.5187
    },
    "worst": {
     "ticker": "MSFT",
     "side": "sell",
-    "excess": -0.2041
+    "excess": -0.2367
    }
   },
   {
@@ -121,37 +121,18 @@
    "party": "Democrat",
    "chamber": "house",
    "state": "",
-   "trades_scored": 327,
-   "avg_excess": 0.0406,
-   "win_rate": 0.566,
+   "trades_scored": 266,
+   "avg_excess": 0.0363,
+   "win_rate": 0.56,
    "best": {
     "ticker": "MICR",
     "side": "sell",
-    "excess": 0.9636
+    "excess": 0.9524
    },
    "worst": {
-    "ticker": "FN",
-    "side": "buy",
-    "excess": -0.4655
-   }
-  },
-  {
-   "person": "Thomas H. Kean",
-   "party": "Republican",
-   "chamber": "house",
-   "state": "",
-   "trades_scored": 36,
-   "avg_excess": 0.0305,
-   "win_rate": 0.611,
-   "best": {
-    "ticker": "WPM",
-    "side": "buy",
-    "excess": 0.3241
-   },
-   "worst": {
-    "ticker": "MSFT",
+    "ticker": "BBIO",
     "side": "sell",
-    "excess": -0.1743
+    "excess": -0.439
    }
   },
   {
@@ -160,36 +141,17 @@
    "chamber": "senate",
    "state": "OK",
    "trades_scored": 214,
-   "avg_excess": 0.0267,
-   "win_rate": 0.561,
+   "avg_excess": 0.0277,
+   "win_rate": 0.57,
    "best": {
     "ticker": "ACN",
     "side": "buy",
-    "excess": 0.8724
+    "excess": 0.8083
    },
    "worst": {
-    "ticker": "COIN",
-    "side": "buy",
-    "excess": -0.4524
-   }
-  },
-  {
-   "person": "Shelley M Capito",
-   "party": "Republican",
-   "chamber": "senate",
-   "state": "",
-   "trades_scored": 9,
-   "avg_excess": 0.0227,
-   "win_rate": 0.556,
-   "best": {
     "ticker": "INTC",
-    "side": "sell",
-    "excess": 0.3539
-   },
-   "worst": {
-    "ticker": "AAPL",
-    "side": "sell",
-    "excess": -0.1713
+    "side": "buy",
+    "excess": -0.4385
    }
   },
   {
@@ -198,55 +160,36 @@
    "chamber": "house",
    "state": "OH",
    "trades_scored": 74,
-   "avg_excess": 0.0205,
+   "avg_excess": 0.0187,
    "win_rate": 0.5,
    "best": {
     "ticker": "LRCX",
     "side": "sell",
-    "excess": 0.4422
+    "excess": 0.4563
    },
    "worst": {
     "ticker": "MPC",
     "side": "sell",
-    "excess": -0.3051
+    "excess": -0.3036
    }
   },
   {
-   "person": "Josh Gottheimer",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "NJ",
-   "trades_scored": 21,
-   "avg_excess": 0.0162,
-   "win_rate": 0.524,
-   "best": {
-    "ticker": "SAIL",
-    "side": "buy",
-    "excess": 0.4068
-   },
-   "worst": {
-    "ticker": "MCD",
-    "side": "sell",
-    "excess": -0.3012
-   }
-  },
-  {
-   "person": "Dan Newhouse",
+   "person": "Thomas H. Kean",
    "party": "Republican",
    "chamber": "house",
-   "state": "WA",
-   "trades_scored": 25,
-   "avg_excess": 0.0122,
-   "win_rate": 0.52,
+   "state": "",
+   "trades_scored": 36,
+   "avg_excess": 0.0159,
+   "win_rate": 0.5,
    "best": {
-    "ticker": "ACN",
+    "ticker": "WPM",
     "side": "buy",
-    "excess": 0.831
+    "excess": 0.3244
    },
    "worst": {
-    "ticker": "FIS",
-    "side": "buy",
-    "excess": -0.3493
+    "ticker": "MSFT",
+    "side": "sell",
+    "excess": -0.2057
    }
   },
   {
@@ -255,17 +198,17 @@
    "chamber": "senate",
    "state": "AR",
    "trades_scored": 108,
-   "avg_excess": 0.0111,
-   "win_rate": 0.556,
+   "avg_excess": 0.0136,
+   "win_rate": 0.583,
    "best": {
     "ticker": "EL",
     "side": "buy",
-    "excess": 0.4296
+    "excess": 0.4182
    },
    "worst": {
     "ticker": "ACN",
     "side": "sell",
-    "excess": -0.6159
+    "excess": -0.5622
    }
   },
   {
@@ -274,36 +217,74 @@
    "chamber": "house",
    "state": "FL",
    "trades_scored": 20,
-   "avg_excess": 0.0034,
-   "win_rate": 0.5,
+   "avg_excess": 0.0077,
+   "win_rate": 0.4,
    "best": {
     "ticker": "CDNS",
     "side": "sell",
-    "excess": 0.1755
+    "excess": 0.1768
    },
    "worst": {
     "ticker": "NFLX",
     "side": "buy",
-    "excess": -0.2124
+    "excess": -0.1974
    }
   },
   {
-   "person": "Robert For Onder",
+   "person": "Dan Newhouse",
    "party": "Republican",
    "chamber": "house",
-   "state": "",
-   "trades_scored": 10,
-   "avg_excess": -0.0027,
-   "win_rate": 0.6,
+   "state": "WA",
+   "trades_scored": 25,
+   "avg_excess": 0.0075,
+   "win_rate": 0.52,
    "best": {
-    "ticker": "PEP",
-    "side": "sell",
-    "excess": 0.0492
+    "ticker": "ACN",
+    "side": "buy",
+    "excess": 0.7683
    },
    "worst": {
-    "ticker": "HPQ",
+    "ticker": "TMO",
     "side": "sell",
-    "excess": -0.1305
+    "excess": -0.3606
+   }
+  },
+  {
+   "person": "Josh Gottheimer",
+   "party": "Democrat",
+   "chamber": "house",
+   "state": "NJ",
+   "trades_scored": 21,
+   "avg_excess": 0.0074,
+   "win_rate": 0.429,
+   "best": {
+    "ticker": "FN",
+    "side": "sell",
+    "excess": 0.3419
+   },
+   "worst": {
+    "ticker": "MCD",
+    "side": "sell",
+    "excess": -0.3111
+   }
+  },
+  {
+   "person": "Shelley M Capito",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "",
+   "trades_scored": 9,
+   "avg_excess": -0.0001,
+   "win_rate": 0.556,
+   "best": {
+    "ticker": "INTC",
+    "side": "sell",
+    "excess": 0.3856
+   },
+   "worst": {
+    "ticker": "AAPL",
+    "side": "sell",
+    "excess": -0.1941
    }
   },
   {
@@ -312,36 +293,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 179,
-   "avg_excess": -0.0055,
-   "win_rate": 0.553,
+   "avg_excess": -0.0059,
+   "win_rate": 0.536,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.1656
+    "excess": 0.2042
    },
    "worst": {
     "ticker": "PANW",
     "side": "sell",
-    "excess": -0.3002
-   }
-  },
-  {
-   "person": "Julie Johnson",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "TX",
-   "trades_scored": 68,
-   "avg_excess": -0.0118,
-   "win_rate": 0.485,
-   "best": {
-    "ticker": "PAYC",
-    "side": "buy",
-    "excess": 0.5244
-   },
-   "worst": {
-    "ticker": "ACN",
-    "side": "sell",
-    "excess": -0.5601
+    "excess": -0.2894
    }
   },
   {
@@ -350,17 +312,55 @@
    "chamber": "house",
    "state": "FL",
    "trades_scored": 16,
-   "avg_excess": -0.0128,
+   "avg_excess": -0.0063,
    "win_rate": 0.5,
    "best": {
     "ticker": "GILD",
     "side": "buy",
-    "excess": 0.4211
+    "excess": 0.4249
    },
    "worst": {
     "ticker": "AMAT",
     "side": "buy",
-    "excess": -0.3572
+    "excess": -0.3729
+   }
+  },
+  {
+   "person": "Julie Johnson",
+   "party": "Democrat",
+   "chamber": "house",
+   "state": "TX",
+   "trades_scored": 66,
+   "avg_excess": -0.0121,
+   "win_rate": 0.485,
+   "best": {
+    "ticker": "PAYC",
+    "side": "buy",
+    "excess": 0.545
+   },
+   "worst": {
+    "ticker": "PAYC",
+    "side": "sell",
+    "excess": -0.545
+   }
+  },
+  {
+   "person": "Robert For Onder",
+   "party": "Republican",
+   "chamber": "house",
+   "state": "",
+   "trades_scored": 10,
+   "avg_excess": -0.0163,
+   "win_rate": 0.5,
+   "best": {
+    "ticker": "PEP",
+    "side": "sell",
+    "excess": 0.0282
+   },
+   "worst": {
+    "ticker": "HPQ",
+    "side": "sell",
+    "excess": -0.1145
    }
   },
   {
@@ -369,17 +369,17 @@
    "chamber": "senate",
    "state": "RI",
    "trades_scored": 18,
-   "avg_excess": -0.0174,
+   "avg_excess": -0.02,
    "win_rate": 0.333,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.334
+    "excess": 0.3601
    },
    "worst": {
     "ticker": "V",
     "side": "sell",
-    "excess": -0.2464
+    "excess": -0.2632
    }
   },
   {
@@ -387,37 +387,18 @@
    "party": "Republican",
    "chamber": "house",
    "state": "FL",
-   "trades_scored": 82,
-   "avg_excess": -0.0192,
-   "win_rate": 0.512,
+   "trades_scored": 70,
+   "avg_excess": -0.0241,
+   "win_rate": 0.514,
    "best": {
     "ticker": "MRNA",
     "side": "buy",
-    "excess": 0.9396
+    "excess": 0.9572
    },
    "worst": {
     "ticker": "MRNA",
     "side": "sell",
-    "excess": -0.9396
-   }
-  },
-  {
-   "person": "William R. Keating",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "MA",
-   "trades_scored": 42,
-   "avg_excess": -0.0273,
-   "win_rate": 0.31,
-   "best": {
-    "ticker": "TMO",
-    "side": "buy",
-    "excess": 0.054
-   },
-   "worst": {
-    "ticker": "PANW",
-    "side": "sell",
-    "excess": -0.1776
+    "excess": -0.9572
    }
   },
   {
@@ -426,36 +407,36 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 46,
-   "avg_excess": -0.0284,
+   "avg_excess": -0.0311,
    "win_rate": 0.435,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.3228
+    "excess": 0.349
    },
    "worst": {
     "ticker": "NVDA",
     "side": "buy",
-    "excess": -0.3228
+    "excess": -0.349
    }
   },
   {
-   "person": "Richard Dean Dr McCormick",
-   "party": "Republican",
+   "person": "William R. Keating",
+   "party": "Democrat",
    "chamber": "house",
-   "state": "",
-   "trades_scored": 37,
-   "avg_excess": -0.0469,
-   "win_rate": 0.378,
+   "state": "MA",
+   "trades_scored": 42,
+   "avg_excess": -0.0321,
+   "win_rate": 0.286,
    "best": {
-    "ticker": "ICE",
+    "ticker": "TMO",
     "side": "buy",
-    "excess": 0.3337
+    "excess": 0.0721
    },
    "worst": {
-    "ticker": "PG",
+    "ticker": "PANW",
     "side": "sell",
-    "excess": -0.2841
+    "excess": -0.169
    }
   },
   {
@@ -464,17 +445,36 @@
    "chamber": "house",
    "state": "MD",
    "trades_scored": 158,
-   "avg_excess": -0.0485,
+   "avg_excess": -0.0479,
    "win_rate": 0.424,
    "best": {
     "ticker": "ENTG",
     "side": "buy",
-    "excess": 0.3299
+    "excess": 0.2666
    },
    "worst": {
     "ticker": "CPAY",
     "side": "sell",
-    "excess": -0.3219
+    "excess": -0.3342
+   }
+  },
+  {
+   "person": "Richard Dean Dr McCormick",
+   "party": "Republican",
+   "chamber": "house",
+   "state": "",
+   "trades_scored": 37,
+   "avg_excess": -0.0492,
+   "win_rate": 0.351,
+   "best": {
+    "ticker": "ICE",
+    "side": "buy",
+    "excess": 0.3602
+   },
+   "worst": {
+    "ticker": "PG",
+    "side": "sell",
+    "excess": -0.2998
    }
   },
   {
@@ -483,17 +483,17 @@
    "chamber": "senate",
    "state": "",
    "trades_scored": 130,
-   "avg_excess": -0.0585,
-   "win_rate": 0.338,
+   "avg_excess": -0.0603,
+   "win_rate": 0.315,
    "best": {
     "ticker": "PARA",
     "side": "sell",
-    "excess": 0.9484
+    "excess": 0.9375
    },
    "worst": {
     "ticker": "PARA",
     "side": "buy",
-    "excess": -0.9484
+    "excess": -0.9375
    }
   },
   {
@@ -502,17 +502,17 @@
    "chamber": "house",
    "state": "WA",
    "trades_scored": 7,
-   "avg_excess": -0.0627,
+   "avg_excess": -0.0679,
    "win_rate": 0.286,
    "best": {
     "ticker": "MCK",
     "side": "buy",
-    "excess": 0.3444
+    "excess": 0.3673
    },
    "worst": {
     "ticker": "HD",
     "side": "sell",
-    "excess": -0.3018
+    "excess": -0.2931
    }
   },
   {
@@ -521,17 +521,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 9,
-   "avg_excess": -0.0717,
+   "avg_excess": -0.072,
    "win_rate": 0.333,
    "best": {
-    "ticker": "OLN",
-    "side": "buy",
-    "excess": 0.2296
+    "ticker": "STX",
+    "side": "sell",
+    "excess": 0.2502
    },
    "worst": {
     "ticker": "IBRX",
     "side": "buy",
-    "excess": -0.4005
+    "excess": -0.4238
    }
   },
   {
@@ -540,17 +540,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 14,
-   "avg_excess": -0.0739,
-   "win_rate": 0.357,
+   "avg_excess": -0.0869,
+   "win_rate": 0.286,
    "best": {
     "ticker": "EL",
     "side": "buy",
-    "excess": 0.1417
+    "excess": 0.1349
    },
    "worst": {
     "ticker": "MCK",
     "side": "sell",
-    "excess": -0.3781
+    "excess": -0.4012
    }
   },
   {
@@ -559,36 +559,17 @@
    "chamber": "house",
    "state": "TX",
    "trades_scored": 33,
-   "avg_excess": -0.1004,
-   "win_rate": 0.182,
+   "avg_excess": -0.1056,
+   "win_rate": 0.212,
    "best": {
     "ticker": "NVDA",
     "side": "sell",
-    "excess": 0.3083
+    "excess": 0.3355
    },
    "worst": {
     "ticker": "CMG",
     "side": "sell",
-    "excess": -0.4343
-   }
-  },
-  {
-   "person": "Cleo Fields",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "LA",
-   "trades_scored": 17,
-   "avg_excess": -0.1095,
-   "win_rate": 0.235,
-   "best": {
-    "ticker": "MSFT",
-    "side": "buy",
-    "excess": 0.2094
-   },
-   "worst": {
-    "ticker": "NVDA",
-    "side": "buy",
-    "excess": -0.3014
+    "excess": -0.4376
    }
   },
   {
@@ -597,17 +578,36 @@
    "chamber": "house",
    "state": "OK",
    "trades_scored": 154,
-   "avg_excess": -0.1102,
-   "win_rate": 0.208,
+   "avg_excess": -0.1087,
+   "win_rate": 0.234,
    "best": {
     "ticker": "VUZI",
     "side": "sell",
-    "excess": 0.4696
+    "excess": 0.4723
    },
    "worst": {
     "ticker": "PTC",
     "side": "sell",
-    "excess": -0.4781
+    "excess": -0.485
+   }
+  },
+  {
+   "person": "Cleo Fields",
+   "party": "Democrat",
+   "chamber": "house",
+   "state": "LA",
+   "trades_scored": 17,
+   "avg_excess": -0.1113,
+   "win_rate": 0.235,
+   "best": {
+    "ticker": "MSFT",
+    "side": "buy",
+    "excess": 0.2425
+   },
+   "worst": {
+    "ticker": "NVDA",
+    "side": "buy",
+    "excess": -0.3303
    }
   },
   {
@@ -615,18 +615,18 @@
    "party": "Republican",
    "chamber": "house",
    "state": "PA",
-   "trades_scored": 5,
-   "avg_excess": -0.1169,
-   "win_rate": 0.2,
+   "trades_scored": 6,
+   "avg_excess": -0.1241,
+   "win_rate": 0.0,
    "best": {
-    "ticker": "ABT",
+    "ticker": "MCD",
     "side": "sell",
-    "excess": 0.0087
+    "excess": -0.0075
    },
    "worst": {
     "ticker": "DIS",
     "side": "sell",
-    "excess": -0.3123
+    "excess": -0.3521
    }
   },
   {
@@ -635,17 +635,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 12,
-   "avg_excess": -0.1407,
-   "win_rate": 0.083,
+   "avg_excess": -0.1561,
+   "win_rate": 0.0,
    "best": {
     "ticker": "ABT",
     "side": "sell",
-    "excess": 0.0297
+    "excess": -0.0087
    },
    "worst": {
     "ticker": "ACN",
     "side": "sell",
-    "excess": -0.6159
+    "excess": -0.5622
    }
   },
   {
@@ -654,17 +654,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 11,
-   "avg_excess": -0.1509,
+   "avg_excess": -0.1647,
    "win_rate": 0.0,
    "best": {
     "ticker": "AVGO",
     "side": "sell",
-    "excess": -0.0159
+    "excess": -0.0039
    },
    "worst": {
     "ticker": "NVDA",
     "side": "buy",
-    "excess": -0.334
+    "excess": -0.3601
    }
   },
   {
@@ -673,17 +673,17 @@
    "chamber": "house",
    "state": "",
    "trades_scored": 7,
-   "avg_excess": -0.3451,
+   "avg_excess": -0.3439,
    "win_rate": 0.0,
    "best": {
     "ticker": "MBGL",
     "side": "sell",
-    "excess": -0.2479
+    "excess": -0.2959
    },
    "worst": {
     "ticker": "ACN",
     "side": "sell",
-    "excess": -0.439
+    "excess": -0.3932
    }
   }
  ]

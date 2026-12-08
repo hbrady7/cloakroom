@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-07",
  "candidates": [
   {
    "ticker": "ETN",
-   "score": 22.8,
+   "score": 18.7,
    "signals": {
     "cluster": {
      "fired": false,
@@ -18,7 +18,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 22.8,
+     "points": 18.7,
      "insider_buyers": [
       "Foster David B",
       "Johnson Gerald",
@@ -82,7 +82,7 @@
   },
   {
    "ticker": "TSM",
-   "score": 17.9,
+   "score": 14.7,
    "signals": {
     "cluster": {
      "fired": false,
@@ -100,7 +100,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 17.9,
+     "points": 14.7,
      "insider_buyers": [
       "Burns Ursula M",
       "Fang Shu-Hua",
@@ -248,7 +248,7 @@
   },
   {
    "ticker": "CAT",
-   "score": 10.0,
+   "score": 8.2,
    "signals": {
     "cluster": {
      "fired": false,
@@ -265,7 +265,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 9.9,
+     "points": 8.1,
      "insider_buyers": [
       "Fish James C Jr",
       "MacLennan David"
@@ -309,7 +309,7 @@
   },
   {
    "ticker": "LRCX",
-   "score": 9.1,
+   "score": 7.5,
    "signals": {
     "cluster": {
      "fired": false,
@@ -318,7 +318,7 @@
     },
     "committee": {
      "fired": true,
-     "points": 7.7,
+     "points": 6.3,
      "aligned_buyers": [
       "David J. Taylor"
      ],
@@ -338,7 +338,7 @@
     },
     "size": {
      "fired": true,
-     "points": 1.4,
+     "points": 1.2,
      "max_band_mid": 8000
     }
    },
@@ -370,78 +370,266 @@
    "sectors": [
     "industrial"
    ]
-  },
-  {
-   "ticker": "IBP",
-   "score": 3.2,
-   "signals": {
-    "cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_buyers": 1
-    },
-    "committee": {
-     "fired": true,
-     "points": 2.7,
-     "aligned_buyers": [
-      "David J. Taylor"
-     ],
-     "sectors": [
-      "industrial",
-      "real_estate"
-     ]
-    },
-    "convergence": {
-     "fired": false,
-     "points": 0.0,
-     "insider_buyers": []
-    },
-    "options": {
-     "fired": false,
-     "points": 0.0,
-     "count": 0
-    },
-    "size": {
-     "fired": false,
-     "points": 0.5,
-     "max_band_mid": 8000
-    }
-   },
-   "evidence": [
-    {
-     "id": "C-74c2f89264d5",
-     "signal": "committee"
-    },
-    {
-     "id": "C-64eac32e5321",
-     "signal": "committee"
-    },
-    {
-     "id": "C-0399f7763bcc",
-     "signal": "committee"
-    },
-    {
-     "id": "C-3e061b6aa658",
-     "signal": "committee"
-    }
-   ],
-   "stats": {
-    "congress_buys": 4,
-    "distinct_buyers": 1,
-    "insider_open_market_buys": 0,
-    "options_positions": 0
-   },
-   "name": "Installed Building Products, Inc.",
-   "sectors": [
-    "industrial",
-    "real_estate"
-   ]
   }
  ],
  "caution": [
   {
+   "ticker": "CRWD",
+   "score": 29.5,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 29.5,
+     "distinct_sellers": 9,
+     "weighted_sellers": 7.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-feb10e15475b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ee17c80d1836",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-da48927b12d4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-cc907e84722b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ba67d580f070",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-abadbbdd8d38",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a3f7c2ca9e3b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9b282f646e2d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8af6f46e5de4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-882fa7f3aea4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7be2c280f7a1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6af4fbc6f535",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6a2ea4b4986d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-1182512cbb8f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f3d0337c4a04",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ec152dad62c6",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d7e78b3077df",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b7feaa552883",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-968c59377cdc",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8c69afdf28d2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-89e4335a8dca",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7ab3dbfd92d3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-67c8f8624689",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-64155e5ab732",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 2,
+    "insider_sells": 894
+   },
+   "name": "CrowdStrike Holdings, Inc.",
+   "sectors": [
+    "tech"
+   ]
+  },
+  {
+   "ticker": "DDOG",
+   "score": 29.5,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 29.5,
+     "distinct_sellers": 9,
+     "weighted_sellers": 8.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-bea485eccc87",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-afd6f83861c2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8c2b1332c4e4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6bc91b25b12c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-646b2b3a88de",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-508ee261cdf7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2d6f237f14b2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-1cd1a650ecb3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-18ed29921442",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0474c0e83610",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c2c2cc652731",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9e1f473359a8",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7832a10380a5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-537f84faf59d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-518d85d20bd0",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-482dd95ee208",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4595d13ba854",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-08b84569fd9a",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a5e5ad5bc216",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a3e8325148fb",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2b4768b84def",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-259b9ef56eb0",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-24f6c926a580",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-1c21e8753661",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 1,
+    "insider_sells": 140
+   },
+   "name": "Datadog, Inc.",
+   "sectors": [
+    "tech"
+   ]
+  },
+  {
    "ticker": "SNEJF",
-   "score": 36.0,
+   "score": 29.5,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -450,7 +638,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 36.0,
+     "points": 29.5,
      "distinct_sellers": 8,
      "weighted_sellers": 8.0
     },
@@ -515,8 +703,8 @@
    ]
   },
   {
-   "ticker": "EL",
-   "score": 34.3,
+   "ticker": "VSAT",
+   "score": 29.5,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -525,7 +713,134 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 34.3,
+     "points": 29.5,
+     "distinct_sellers": 7,
+     "weighted_sellers": 5.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-84c1ab961c11",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e5ab62cb352c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e1be58140224",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dce151ae1497",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-06bd664f7201",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dcf9d04fda51",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b237d17fd5a4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8d708f86df0f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-50a32aba98d2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-52d8ca4eaa38",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-11f4b268adb3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c415d4ea8f94",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-37a6a575a152",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d89adb408e98",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d7747f8bc2e4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-82098803b5f7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ed909a35e2a4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-92555bf2db69",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0c6a07a865c6",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-71425c5c3d85",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-74ad61986685",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-35058a2b4dd2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dedfdc108bda",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-146001e19a75",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 2,
+    "insider_sells": 24
+   },
+   "name": "VIASAT INC",
+   "sectors": [
+    "telecom"
+   ]
+  },
+  {
+   "ticker": "EL",
+   "score": 28.1,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 28.1,
      "distinct_sellers": 7,
      "weighted_sellers": 7.0
     },
@@ -638,333 +953,8 @@
    },
    "name": "ESTEE LAUDER COMPANIES INC",
    "sectors": []
-  },
-  {
-   "ticker": "GH",
-   "score": 34.3,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 0
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 34.3,
-     "distinct_sellers": 8,
-     "weighted_sellers": 6.5
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-3c1fa322d8b2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f965de2c5ec1",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f9326abf3bdc",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-803e4a40bc8f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3c55d318e12b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-50fb004dfc86",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f74987799e2b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-abb383f75295",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-30d903a4461d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0a92115ad2b6",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-07859973fb18",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4a32cd981f19",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3bca893a4274",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f9f707be4e41",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b547eb0ade57",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fb06f05637cf",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d949186ed2e8",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-6ed3d1759951",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-042f13d6f38a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9f6b9e07f9a1",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 0,
-    "insider_sells": 20
-   },
-   "name": "Guardant Health, Inc.",
-   "sectors": [
-    "healthcare"
-   ]
-  },
-  {
-   "ticker": "SNOW",
-   "score": 34.3,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 2
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 34.3,
-     "distinct_sellers": 8,
-     "weighted_sellers": 5.5
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-00ac77f640a2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e8fd28758df9",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8e8d3ffad511",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f6f3fc7eef7e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d5fe5fde688d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c72009ab0cec",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b602d296d81a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9530a1599aa5",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-7b96dcfd8a78",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-34c9ce981c5c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-124dfef1403f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f98bb6a1b506",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f1353c42cb12",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-df738baae46f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d033ef74d407",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cdd1bbe2de35",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9c9d5a74371a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-863d36864f58",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-7782cbb18584",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-73aff4723a9e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-59d43c8dfac4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-43c15dcc88a1",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-208d58746367",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fb97f7aa10f3",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 2,
-    "insider_sells": 119
-   },
-   "name": "Snowflake Inc.",
-   "sectors": [
-    "tech"
-   ]
-  },
-  {
-   "ticker": "MRSH",
-   "score": 32.9,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 32.6,
-     "distinct_sellers": 7,
-     "weighted_sellers": 5.0
-    },
-    "committee_sell": {
-     "fired": true,
-     "points": 0.3
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-c3d6b05d128c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-44ad4c4bfb63",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0931bb84151f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-219f9cb20100",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-259a45f214ad",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-05f64966d2ba",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e8cc9fd6cba5",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-91b17c52a318",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "C-941790ae5931",
-     "signal": "committee_sell"
-    },
-    {
-     "id": "C-7280d8650a30",
-     "signal": "committee_sell"
-    },
-    {
-     "id": "C-b6fbe35a8b2c",
-     "signal": "committee_sell"
-    },
-    {
-     "id": "C-431a4e1d2715",
-     "signal": "committee_sell"
-    },
-    {
-     "id": "C-2cecf339882b",
-     "signal": "committee_sell"
-    },
-    {
-     "id": "C-940d3d7f30e2",
-     "signal": "committee_sell"
-    }
-   ],
-   "stats": {
-    "congress_sells": 7,
-    "insider_sells": 8
-   },
-   "name": "MARSH & MCLENNAN COMPANIES, INC.",
-   "sectors": [
-    "insurance"
-   ]
   }
  ],
- "universe": 715,
- "generated_at": "2026-12-04T19:54:11Z"
+ "universe": 699,
+ "generated_at": "2026-12-08T00:43:52Z"
 }

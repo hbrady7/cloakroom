@@ -4,55 +4,55 @@
    "ok": true,
    "detail": "congress-legislators",
    "count": 549,
-   "at": "2026-12-04T19:50:09Z"
+   "at": "2026-12-08T00:40:00Z"
   },
   "senate": {
    "ok": true,
    "detail": "mode=efd",
-   "count": 735,
-   "at": "2026-12-04T19:51:55Z"
+   "count": 734,
+   "at": "2026-12-08T00:41:54Z"
   },
   "house": {
    "ok": true,
-   "detail": "parsed=6 no_text=0 errors=0",
-   "count": 2071,
-   "at": "2026-12-04T19:51:59Z"
+   "detail": "parsed=3 no_text=0 errors=0",
+   "count": 2000,
+   "at": "2026-12-08T00:41:57Z"
   },
   "insider": {
    "ok": true,
-   "detail": "tickers=250 new_filings=114",
-   "count": 4910,
-   "at": "2026-12-04T19:53:31Z"
+   "detail": "tickers=250 new_filings=72",
+   "count": 4841,
+   "at": "2026-12-08T00:43:11Z"
   },
   "merge": {
    "ok": true,
-   "detail": "congress=2389 insider=4910",
-   "count": 7299,
-   "at": "2026-12-04T19:53:32Z"
+   "detail": "congress=2273 insider=4841",
+   "count": 7114,
+   "at": "2026-12-08T00:43:12Z"
   },
   "prices": {
    "ok": true,
    "detail": "stooq=0 yf=495 cached=1 missing=6",
    "count": 495,
-   "at": "2026-12-04T19:54:10Z"
+   "at": "2026-12-08T00:43:51Z"
   },
   "score": {
    "ok": true,
-   "detail": "as_of=2026-12-03 universe=715",
-   "count": 5,
-   "at": "2026-12-04T19:54:11Z"
+   "detail": "as_of=2026-12-07 universe=699",
+   "count": 4,
+   "at": "2026-12-08T00:43:52Z"
   },
   "leaderboard": {
    "ok": true,
    "detail": "min_trades=5",
    "count": 36,
-   "at": "2026-12-04T19:54:11Z"
+   "at": "2026-12-08T00:43:52Z"
   },
   "brief": {
    "ok": false,
    "detail": "engine_only fallback",
    "count": 0,
-   "at": "2026-12-04T19:54:22Z"
+   "at": "2026-12-08T00:44:04Z"
   }
  }
 }
