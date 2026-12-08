@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "candidates": [
   {
    "ticker": "ETN",
-   "score": 18.7,
+   "score": 17.8,
    "signals": {
     "cluster": {
      "fired": false,
@@ -18,7 +18,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 18.7,
+     "points": 17.8,
      "insider_buyers": [
       "Foster David B",
       "Johnson Gerald",
@@ -82,7 +82,7 @@
   },
   {
    "ticker": "TSM",
-   "score": 14.7,
+   "score": 14.0,
    "signals": {
     "cluster": {
      "fired": false,
@@ -100,7 +100,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 14.7,
+     "points": 14.0,
      "insider_buyers": [
       "Burns Ursula M",
       "Fang Shu-Hua",
@@ -248,7 +248,7 @@
   },
   {
    "ticker": "CAT",
-   "score": 8.2,
+   "score": 7.8,
    "signals": {
     "cluster": {
      "fired": false,
@@ -265,7 +265,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 8.1,
+     "points": 7.7,
      "insider_buyers": [
       "Fish James C Jr",
       "MacLennan David"
@@ -309,7 +309,7 @@
   },
   {
    "ticker": "LRCX",
-   "score": 7.5,
+   "score": 7.1,
    "signals": {
     "cluster": {
      "fired": false,
@@ -318,7 +318,7 @@
     },
     "committee": {
      "fired": true,
-     "points": 6.3,
+     "points": 6.0,
      "aligned_buyers": [
       "David J. Taylor"
      ],
@@ -338,7 +338,7 @@
     },
     "size": {
      "fired": true,
-     "points": 1.2,
+     "points": 1.1,
      "max_band_mid": 8000
     }
    },
@@ -374,8 +374,222 @@
  ],
  "caution": [
   {
-   "ticker": "CRWD",
-   "score": 29.5,
+   "ticker": "CB",
+   "score": 34.5,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 2
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 34.3,
+     "distinct_sellers": 6,
+     "weighted_sellers": 6.0
+    },
+    "committee_sell": {
+     "fired": true,
+     "points": 0.2
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-e8337a50ada6",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-77c782ca67e0",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0e7e6eb7119e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-596b067f9613",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9eeed162e1cc",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0a7bb1c4dcc3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8d68c6011a8a",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-37f285d3fb2b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-67bdf19b2d89",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-07a8e53e2d5b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4347f2a04575",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "C-024055adbabf",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-dd97430f3c60",
+     "signal": "committee_sell"
+    },
+    {
+     "id": "C-73eb8a02ce97",
+     "signal": "committee_sell"
+    }
+   ],
+   "stats": {
+    "congress_sells": 3,
+    "insider_sells": 11
+   },
+   "name": "Chubb Ltd",
+   "sectors": [
+    "insurance"
+   ]
+  },
+  {
+   "ticker": "SNOW",
+   "score": 34.3,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 2
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 34.3,
+     "distinct_sellers": 8,
+     "weighted_sellers": 5.5
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-86e7640dc83b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ee268a76a110",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e9a5f0368c27",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dd51b32089f5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9c3147fa5582",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-65c7a659435f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5e5283738258",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4000aaffba4a",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0f497fc3778c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-00ac77f640a2",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e8fd28758df9",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8e8d3ffad511",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f6f3fc7eef7e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d5fe5fde688d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c72009ab0cec",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b602d296d81a",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-9530a1599aa5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7b96dcfd8a78",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-34c9ce981c5c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-124dfef1403f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f98bb6a1b506",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f1353c42cb12",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-df738baae46f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d033ef74d407",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 2,
+    "insider_sells": 128
+   },
+   "name": "Snowflake Inc.",
+   "sectors": [
+    "tech"
+   ]
+  },
+  {
+   "ticker": "KR",
+   "score": 30.5,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -384,7 +598,70 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 29.5,
+     "points": 30.5,
+     "distinct_sellers": 4,
+     "weighted_sellers": 4.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-dfdaa3e9855f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-3d5bd637d490",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-36c105fdb171",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e1672ecccc97",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-109253e03852",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8d9e8c5ec44d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4fda5c0f65c1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-1b4b083443c0",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 3,
+    "insider_sells": 8
+   },
+   "name": "KROGER CO",
+   "sectors": [
+    "retail"
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "score": 28.1,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 28.1,
      "distinct_sellers": 9,
      "weighted_sellers": 7.0
     },
@@ -502,7 +779,7 @@
   },
   {
    "ticker": "DDOG",
-   "score": 29.5,
+   "score": 28.1,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -511,7 +788,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 29.5,
+     "points": 28.1,
      "distinct_sellers": 9,
      "weighted_sellers": 8.0
     },
@@ -626,335 +903,8 @@
    "sectors": [
     "tech"
    ]
-  },
-  {
-   "ticker": "SNEJF",
-   "score": 29.5,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 0
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 29.5,
-     "distinct_sellers": 8,
-     "weighted_sellers": 8.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-76b5c7f52078",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fdfb58722578",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fbc44c7754d1",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-941a9b8e2f0e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-83e69c87690f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-41c8c00d93e0",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3784ba6821ae",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-2beb664710ee",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-20d6186e8187",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0ad4ad387e8e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-30dcf21c9d56",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 0,
-    "insider_sells": 11
-   },
-   "name": "Sony Group Corp",
-   "sectors": [
-    "industrial"
-   ]
-  },
-  {
-   "ticker": "VSAT",
-   "score": 29.5,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 29.5,
-     "distinct_sellers": 7,
-     "weighted_sellers": 5.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-84c1ab961c11",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e5ab62cb352c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e1be58140224",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-dce151ae1497",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-06bd664f7201",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-dcf9d04fda51",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b237d17fd5a4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8d708f86df0f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-50a32aba98d2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-52d8ca4eaa38",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-11f4b268adb3",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c415d4ea8f94",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-37a6a575a152",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d89adb408e98",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d7747f8bc2e4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-82098803b5f7",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ed909a35e2a4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-92555bf2db69",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0c6a07a865c6",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-71425c5c3d85",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-74ad61986685",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-35058a2b4dd2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-dedfdc108bda",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-146001e19a75",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 2,
-    "insider_sells": 24
-   },
-   "name": "VIASAT INC",
-   "sectors": [
-    "telecom"
-   ]
-  },
-  {
-   "ticker": "EL",
-   "score": 28.1,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 28.1,
-     "distinct_sellers": 7,
-     "weighted_sellers": 7.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-ba9386fa36dc",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-6361bfe058dd",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e87b2efd76e3",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9eb84f904c7b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-76c23657c881",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-7001fc40ac12",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-a6face853aa5",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-839fbaf7b906",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-eae217010103",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c944bbd4848b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-91862133bd31",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-edefce729656",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-45986380ec18",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0b3ce47cebda",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-5b9182fd9e2e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fdc125e23668",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-cccbcf36bdde",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c1b1540b2352",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-70606e77dce5",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-398fd25e0656",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-03f3cf9c331e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-414e71a80915",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ae7aef043121",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4bbbbe56210c",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 1,
-    "insider_sells": 29
-   },
-   "name": "ESTEE LAUDER COMPANIES INC",
-   "sectors": []
   }
  ],
- "universe": 699,
- "generated_at": "2026-12-08T00:43:52Z"
+ "universe": 701,
+ "generated_at": "2026-12-08T22:35:47Z"
 }

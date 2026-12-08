@@ -1,6 +1,103 @@
 {
- "generated_at": "2026-12-08T00:41:56Z",
+ "generated_at": "2026-12-08T22:33:54Z",
  "transactions": [
+  {
+   "id": "C-a1a3ea7e8261",
+   "source": "congress",
+   "person": "Daniel Goldman",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Homeland Security",
+     "House Committee on the Judiciary"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "TBLA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-12-07",
+   "lag_days": 21,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+  },
+  {
+   "id": "C-e9063e94bbad",
+   "source": "congress",
+   "person": "Carol Devine Miller",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Ways and Means"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "EOG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+  },
+  {
+   "id": "C-b0c7dd7a5f21",
+   "source": "congress",
+   "person": "Carol Devine Miller",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Ways and Means"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SPGI",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+  },
+  {
+   "id": "C-771710d207b7",
+   "source": "congress",
+   "person": "Carol Devine Miller",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Ways and Means"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "CVX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-11-02",
+   "filed_date": "2026-12-07",
+   "lag_days": 35,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf"
+  },
   {
    "id": "C-202a2f03d6f0",
    "source": "congress",
