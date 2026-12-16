@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-12-15T08:52:17Z",
+ "generated_at": "2026-12-16T05:10:54Z",
  "mode": "efd",
  "transactions": [
+  {
+   "id": "C-9e6659153ff9",
+   "source": "congress",
+   "person": "A. Mitchell Mcconnell, Jr.",
+   "role": {
+    "chamber": "senate",
+    "party": "Republican",
+    "committees": [
+     "Joint Committee of Congress on the Library",
+     "Joint Committee on Printing",
+     "Senate Committee on Agriculture, Nutrition, and Forestry",
+     "Senate Committee on Appropriations",
+     "Senate Committee on Rules and Administration"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "WFC",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 15001,
+   "amount_high": 50000,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-15",
+   "lag_days": 14,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+  },
   {
    "id": "C-4c871020decb",
    "source": "congress",

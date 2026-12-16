@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:50:36Z",
+ "generated_at": "2026-12-16T05:09:00Z",
  "members": [
   {
    "bioguide": "A000370",
@@ -12966,6 +12966,20 @@
    ]
   },
   {
+   "bioguide": "B000944",
+   "former": false,
+   "name": "Sherrod Brown",
+   "first": "Sherrod",
+   "last": "Brown",
+   "nickname": "",
+   "chamber": "senate",
+   "party": "Democrat",
+   "state": "OH",
+   "district": null,
+   "committees": [],
+   "sectors": []
+  },
+  {
    "bioguide": "B001305",
    "former": false,
    "name": "Ted Budd",
@@ -14258,7 +14272,7 @@
   },
   {
    "bioguide": "H001104",
-   "former": false,
+   "former": true,
    "name": "Jon Husted",
    "first": "Jon",
    "last": "Husted",
@@ -14267,38 +14281,8 @@
    "party": "Republican",
    "state": "OH",
    "district": null,
-   "committees": [
-    {
-     "id": "SPAG",
-     "name": "Senate Special Committee on Aging"
-    },
-    {
-     "id": "SSAP",
-     "name": "Senate Committee on Appropriations"
-    },
-    {
-     "id": "SSEV",
-     "name": "Senate Committee on Environment and Public Works"
-    },
-    {
-     "id": "SSHR",
-     "name": "Senate Committee on Health, Education, Labor, and Pensions"
-    },
-    {
-     "id": "SSSB",
-     "name": "Senate Committee on Small Business and Entrepreneurship"
-    }
-   ],
-   "sectors": [
-    "defense",
-    "energy",
-    "utilities",
-    "transport",
-    "healthcare",
-    "pharma",
-    "biotech",
-    "banks"
-   ]
+   "committees": [],
+   "sectors": []
   },
   {
    "bioguide": "H001079",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:54:21Z",
+ "generated_at": "2026-12-16T05:12:48Z",
  "min_trades": 5,
  "members": [
   {
@@ -102,9 +102,9 @@
    "party": "Republican",
    "chamber": "senate",
    "state": "OK",
-   "trades_scored": 213,
-   "avg_excess": 0.0317,
-   "win_rate": 0.592,
+   "trades_scored": 212,
+   "avg_excess": 0.0308,
+   "win_rate": 0.59,
    "best": {
     "ticker": "ACN",
     "side": "buy",
@@ -155,25 +155,6 @@
    }
   },
   {
-   "person": "Thomas H. Kean",
-   "party": "Republican",
-   "chamber": "house",
-   "state": "",
-   "trades_scored": 37,
-   "avg_excess": 0.0144,
-   "win_rate": 0.514,
-   "best": {
-    "ticker": "WPM",
-    "side": "buy",
-    "excess": 0.2709
-   },
-   "worst": {
-    "ticker": "MTZ",
-    "side": "buy",
-    "excess": -0.1815
-   }
-  },
-  {
    "person": "Dan Newhouse",
    "party": "Republican",
    "chamber": "house",
@@ -190,6 +171,25 @@
     "ticker": "FIS",
     "side": "buy",
     "excess": -0.3746
+   }
+  },
+  {
+   "person": "Thomas H. Kean",
+   "party": "Republican",
+   "chamber": "house",
+   "state": "",
+   "trades_scored": 35,
+   "avg_excess": 0.011,
+   "win_rate": 0.486,
+   "best": {
+    "ticker": "WPM",
+    "side": "buy",
+    "excess": 0.2709
+   },
+   "worst": {
+    "ticker": "MTZ",
+    "side": "buy",
+    "excess": -0.1815
    }
   },
   {
@@ -501,9 +501,9 @@
    "party": "Republican",
    "chamber": "senate",
    "state": "",
-   "trades_scored": 127,
+   "trades_scored": 128,
    "avg_excess": -0.0608,
-   "win_rate": 0.346,
+   "win_rate": 0.344,
    "best": {
     "ticker": "PARA",
     "side": "sell",
