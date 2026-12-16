@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-16T05:12:11Z",
+ "generated_at": "2026-12-16T20:26:14Z",
  "window_days": 180,
  "trades": [
+  {
+   "id": "I-d74557efc661",
+   "source": "insider",
+   "person": "Smith LeAnn B",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & Chief HR Officer",
+   "ticker": "MCK",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1240605,
+   "amount_high": 1240605,
+   "tx_date": "2026-12-15",
+   "filed_date": "2026-12-16",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000297/"
+  },
+  {
+   "id": "I-7ef774b80639",
+   "source": "insider",
+   "person": "Smith Gary B",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President & CEO",
+   "ticker": "CIEN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 743187,
+   "amount_high": 743187,
+   "tx_date": "2026-12-15",
+   "filed_date": "2026-12-16",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000103255326000054/"
+  },
   {
    "id": "I-9df8be72df5c",
    "source": "insider",

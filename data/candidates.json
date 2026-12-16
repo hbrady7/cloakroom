@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "candidates": [
   {
    "ticker": "ETN",
-   "score": 12.6,
+   "score": 12.0,
    "signals": {
     "cluster": {
      "fired": false,
@@ -18,7 +18,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 12.6,
+     "points": 12.0,
      "insider_buyers": [
       "Foster David B",
       "Johnson Gerald",
@@ -82,7 +82,7 @@
   },
   {
    "ticker": "TSM",
-   "score": 9.9,
+   "score": 9.4,
    "signals": {
     "cluster": {
      "fired": false,
@@ -100,7 +100,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 9.9,
+     "points": 9.4,
      "insider_buyers": [
       "Burns Ursula M",
       "Fang Shu-Hua",
@@ -248,7 +248,7 @@
   },
   {
    "ticker": "CAT",
-   "score": 5.5,
+   "score": 5.2,
    "signals": {
     "cluster": {
      "fired": false,
@@ -265,7 +265,7 @@
     },
     "convergence": {
      "fired": true,
-     "points": 5.4,
+     "points": 5.2,
      "insider_buyers": [
       "Fish James C Jr",
       "MacLennan David"
@@ -309,7 +309,7 @@
   },
   {
    "ticker": "LRCX",
-   "score": 5.0,
+   "score": 4.8,
    "signals": {
     "cluster": {
      "fired": false,
@@ -318,7 +318,7 @@
     },
     "committee": {
      "fired": true,
-     "points": 4.2,
+     "points": 4.0,
      "aligned_buyers": [
       "David J. Taylor"
      ],
@@ -370,8 +370,8 @@
  ],
  "caution": [
   {
-   "ticker": "MRSH",
-   "score": 34.4,
+   "ticker": "CIEN",
+   "score": 34.3,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -381,6 +381,109 @@
     "insider_distribution": {
      "fired": true,
      "points": 34.3,
+     "distinct_sellers": 10,
+     "weighted_sellers": 6.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-7ef774b80639",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-df6e10413de3",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-729121db6902",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4c950f4b94c9",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0699d9a37781",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-4ac73965a625",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e5679edd8681",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e23b61adfcf1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c6009da18ff5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8747d27fd2e8",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-0d082acba073",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5257a0fae29e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d4a35f0641f8",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-555c99aef483",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-2c08aba6b403",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-3b930a0dfdb8",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-3c5643673a54",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-051351732623",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 1,
+    "insider_sells": 18
+   },
+   "name": "CIENA CORP",
+   "sectors": [
+    "industrial"
+   ]
+  },
+  {
+   "ticker": "MRSH",
+   "score": 32.8,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 32.6,
      "distinct_sellers": 8,
      "weighted_sellers": 6.0
     },
@@ -462,7 +565,7 @@
   },
   {
    "ticker": "CME",
-   "score": 34.3,
+   "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -471,7 +574,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 34.3,
+     "points": 32.6,
      "distinct_sellers": 11,
      "weighted_sellers": 11.0
     },
@@ -542,7 +645,7 @@
   },
   {
    "ticker": "CRWD",
-   "score": 34.3,
+   "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -551,7 +654,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 34.3,
+     "points": 32.6,
      "distinct_sellers": 9,
      "weighted_sellers": 7.0
     },
@@ -669,7 +772,7 @@
   },
   {
    "ticker": "GH",
-   "score": 34.3,
+   "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -678,7 +781,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 34.3,
+     "points": 32.6,
      "distinct_sellers": 9,
      "weighted_sellers": 7.5
     },
@@ -785,135 +888,8 @@
    "sectors": [
     "healthcare"
    ]
-  },
-  {
-   "ticker": "STX",
-   "score": 32.4,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 2
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 32.4,
-     "distinct_sellers": 5,
-     "weighted_sellers": 4.5
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-9cc933f25eb7",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-80395199c1ba",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-625147b5ac17",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e0ac0b41b6b8",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-89bec1d33996",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-83a633550cf2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-355e785f8b91",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fdd0dbd84c10",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f312c6db3faa",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f0dbfbcad107",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f0c13b12edf4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-efd87b46cc00",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ef62b9d21f94",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ed7f53d02db2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-e7e82ae0fc6a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-deaafe8fae24",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c6e02cd14f20",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c05e65744d65",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-bb74434eee4e",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b661ae7cc21b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ae567a46de88",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9df27dc46e23",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9c9eccb91c6c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-81c2838031ae",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 4,
-    "insider_sells": 254
-   },
-   "name": "Seagate Technology Holdings plc",
-   "sectors": [
-    "tech"
-   ]
   }
  ],
  "universe": 694,
- "generated_at": "2026-12-16T05:12:48Z"
+ "generated_at": "2026-12-16T20:27:04Z"
 }
