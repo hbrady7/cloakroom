@@ -247,6 +247,114 @@
    ]
   },
   {
+   "ticker": "MSFT",
+   "score": 7.8,
+   "signals": {
+    "cluster": {
+     "fired": true,
+     "points": 3.9,
+     "distinct_buyers": 4
+    },
+    "committee": {
+     "fired": true,
+     "points": 0.0,
+     "aligned_buyers": [
+      "Jared Moskowitz"
+     ],
+     "sectors": [
+      "tech"
+     ]
+    },
+    "convergence": {
+     "fired": false,
+     "points": 0.0,
+     "insider_buyers": []
+    },
+    "options": {
+     "fired": true,
+     "points": 2.7,
+     "count": 5
+    },
+    "size": {
+     "fired": true,
+     "points": 1.3,
+     "max_band_mid": 750000
+    }
+   },
+   "evidence": [
+    {
+     "id": "C-fb7b810774e2",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-23812bb80af2",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-c265839d1b9d",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-b401ef54d9c9",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-4538159f4f13",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-025d594e4e5f",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-18a08ccff9c5",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-92ee09528a5a",
+     "signal": "committee"
+    },
+    {
+     "id": "C-3837ff943ade",
+     "signal": "committee"
+    },
+    {
+     "id": "C-b401ef54d9c9",
+     "signal": "options"
+    },
+    {
+     "id": "C-4538159f4f13",
+     "signal": "options"
+    },
+    {
+     "id": "C-025d594e4e5f",
+     "signal": "options"
+    },
+    {
+     "id": "C-55bb7b31c679",
+     "signal": "options"
+    },
+    {
+     "id": "C-08c7556b9c4e",
+     "signal": "options"
+    },
+    {
+     "id": "C-025d594e4e5f",
+     "signal": "size"
+    }
+   ],
+   "stats": {
+    "congress_buys": 26,
+    "distinct_buyers": 12,
+    "insider_open_market_buys": 0,
+    "options_positions": 5
+   },
+   "name": "MICROSOFT CORP",
+   "sectors": [
+    "tech"
+   ]
+  },
+  {
    "ticker": "CAT",
    "score": 5.2,
    "signals": {
@@ -369,6 +477,133 @@
   }
  ],
  "caution": [
+  {
+   "ticker": "QSR",
+   "score": 36.0,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 1
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 36.0,
+     "distinct_sellers": 11,
+     "weighted_sellers": 11.0
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-26148d0c0579",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f2dc050057fe",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f21a84aba914",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-f1834cf41132",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e82c86b04664",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-c9e581a38864",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b4f59a52dcd8",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b3156f658b49",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b168face926b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a277b445d13e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-967cddf91357",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-8c2b59bd014c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-89d823cabec7",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-891891f43bd5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7facb4ea12f5",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-7d03b41f4428",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-78eb500d8dcb",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6f8fb200590c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-688b286a45a1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-65c3c836ca39",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6288b74adfa0",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-5a2239e247ef",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-57492a0d6f97",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-56a64075991b",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 1,
+    "insider_sells": 39
+   },
+   "name": "Restaurant Brands International Inc.",
+   "sectors": [
+    "retail"
+   ]
+  },
   {
    "ticker": "CIEN",
    "score": 34.3,
@@ -644,19 +879,19 @@
    ]
   },
   {
-   "ticker": "CRWD",
+   "ticker": "COST",
    "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
      "points": 0.0,
-     "distinct_sellers": 1
+     "distinct_sellers": 2
     },
     "insider_distribution": {
      "fired": true,
      "points": 32.6,
-     "distinct_sellers": 9,
-     "weighted_sellers": 7.0
+     "distinct_sellers": 8,
+     "weighted_sellers": 8.0
     },
     "committee_sell": {
      "fired": false,
@@ -665,231 +900,48 @@
    },
    "evidence": [
     {
-     "id": "I-f7ef86127b1f",
+     "id": "I-3c06e7c14c3a",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f6f8e0deec9e",
+     "id": "I-2a5db9706f46",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-cfa9aa242bd7",
+     "id": "I-0ec43df39da2",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-baf4ec486de9",
+     "id": "I-fcb709b77d72",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-b613cf088657",
+     "id": "I-8a6941100661",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-9a64579c447c",
+     "id": "I-c80bf66abd9e",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-7990a460ab7a",
+     "id": "I-27347089ff0f",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-548b37c2dfd8",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3a2c6bf42da4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-1c329b84fa7f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-1172185cd1e5",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-00cbd5542e80",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c9eb33815d37",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-80d34293e2fd",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-7f2eb0c9878f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-750bf5ce99a9",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-740406802e92",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-68869ed58599",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-57bd5a5ee3b8",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-333f0a360341",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-04dbd1968dde",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f323b90478ed",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f17c45202794",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-df77bf35db79",
+     "id": "I-18c01f060ef2",
      "signal": "insider_distribution"
     }
    ],
    "stats": {
-    "congress_sells": 2,
-    "insider_sells": 907
+    "congress_sells": 5,
+    "insider_sells": 8
    },
-   "name": "CrowdStrike Holdings, Inc.",
+   "name": "COSTCO WHOLESALE CORP /NEW",
    "sectors": [
-    "tech"
-   ]
-  },
-  {
-   "ticker": "GH",
-   "score": 32.6,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 32.6,
-     "distinct_sellers": 9,
-     "weighted_sellers": 7.5
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-ce8a0e9a2574",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-c6caa4e4c343",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3c1fa322d8b2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f965de2c5ec1",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f9326abf3bdc",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-803e4a40bc8f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3c55d318e12b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-50fb004dfc86",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f74987799e2b",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-abb383f75295",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-30d903a4461d",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-0a92115ad2b6",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-07859973fb18",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-4a32cd981f19",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-3bca893a4274",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-f9f707be4e41",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-b547eb0ade57",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-fb06f05637cf",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d949186ed2e8",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-6ed3d1759951",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-042f13d6f38a",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-9f6b9e07f9a1",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 1,
-    "insider_sells": 22
-   },
-   "name": "Guardant Health, Inc.",
-   "sectors": [
-    "healthcare"
+    "retail"
    ]
   }
  ],
- "universe": 694,
- "generated_at": "2026-12-16T20:27:04Z"
+ "universe": 704,
+ "generated_at": "2026-12-17T17:23:09Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:27:04Z",
+ "generated_at": "2026-12-17T17:23:09Z",
  "min_trades": 5,
  "members": [
   {
@@ -121,9 +121,9 @@
    "party": "Democrat",
    "chamber": "house",
    "state": "",
-   "trades_scored": 266,
-   "avg_excess": 0.0285,
-   "win_rate": 0.523,
+   "trades_scored": 318,
+   "avg_excess": 0.0232,
+   "win_rate": 0.516,
    "best": {
     "ticker": "MICR",
     "side": "sell",
@@ -292,9 +292,9 @@
    "party": "Democrat",
    "chamber": "house",
    "state": "NJ",
-   "trades_scored": 21,
-   "avg_excess": -0.0021,
-   "win_rate": 0.524,
+   "trades_scored": 23,
+   "avg_excess": -0.0019,
+   "win_rate": 0.522,
    "best": {
     "ticker": "SAIL",
     "side": "buy",
@@ -323,25 +323,6 @@
     "ticker": "NFLX",
     "side": "buy",
     "excess": -0.1571
-   }
-  },
-  {
-   "person": "Jared Moskowitz",
-   "party": "Democrat",
-   "chamber": "house",
-   "state": "FL",
-   "trades_scored": 19,
-   "avg_excess": -0.0098,
-   "win_rate": 0.421,
-   "best": {
-    "ticker": "SPCX",
-    "side": "buy",
-    "excess": 0.3621
-   },
-   "worst": {
-    "ticker": "AMAT",
-    "side": "buy",
-    "excess": -0.3503
    }
   },
   {
@@ -456,6 +437,25 @@
     "ticker": "DGX",
     "side": "sell",
     "excess": -0.2439
+   }
+  },
+  {
+   "person": "Jared Moskowitz",
+   "party": "Democrat",
+   "chamber": "house",
+   "state": "FL",
+   "trades_scored": 17,
+   "avg_excess": -0.0482,
+   "win_rate": 0.353,
+   "best": {
+    "ticker": "SPCX",
+    "side": "buy",
+    "excess": 0.3621
+   },
+   "worst": {
+    "ticker": "AMAT",
+    "side": "buy",
+    "excess": -0.3503
    }
   },
   {
