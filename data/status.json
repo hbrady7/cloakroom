@@ -4,55 +4,55 @@
    "ok": true,
    "detail": "congress-legislators",
    "count": 550,
-   "at": "2026-12-17T17:17:18Z"
+   "at": "2026-12-18T16:52:33Z"
   },
   "senate": {
    "ok": true,
    "detail": "mode=efd",
    "count": 686,
-   "at": "2026-12-17T17:19:16Z"
+   "at": "2026-12-18T16:54:21Z"
   },
   "house": {
    "ok": true,
    "detail": "parsed=3 no_text=0 errors=0",
-   "count": 1986,
-   "at": "2026-12-17T17:19:19Z"
+   "count": 1989,
+   "at": "2026-12-18T16:54:24Z"
   },
   "insider": {
    "ok": true,
-   "detail": "tickers=250 new_filings=272",
-   "count": 5124,
-   "at": "2026-12-17T17:21:38Z"
+   "detail": "tickers=250 new_filings=135",
+   "count": 5149,
+   "at": "2026-12-18T16:55:52Z"
   },
   "merge": {
    "ok": true,
-   "detail": "congress=2319 insider=5124",
-   "count": 7443,
-   "at": "2026-12-17T17:21:39Z"
+   "detail": "congress=2323 insider=5149",
+   "count": 7472,
+   "at": "2026-12-18T16:55:53Z"
   },
   "prices": {
-   "ok": false,
-   "detail": "ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=spy.us&d1=20260531&d2=20261217&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7aa300836c60>, 'Connection to stooq.com timed out. (connect timeout=10)'))",
-   "count": null,
-   "at": "2026-12-17T17:23:09Z"
+   "ok": true,
+   "detail": "stooq=0 yf=496 cached=2 missing=5",
+   "count": 496,
+   "at": "2026-12-18T16:56:40Z"
   },
   "score": {
    "ok": true,
-   "detail": "as_of=2026-12-16 universe=704",
+   "detail": "as_of=2026-12-18 universe=705",
    "count": 5,
-   "at": "2026-12-17T17:23:09Z"
+   "at": "2026-12-18T16:56:40Z"
   },
   "leaderboard": {
    "ok": true,
    "detail": "min_trades=5",
    "count": 35,
-   "at": "2026-12-17T17:23:09Z"
+   "at": "2026-12-18T16:56:41Z"
   },
   "brief": {
    "ok": false,
    "detail": "engine_only fallback",
    "count": 0,
-   "at": "2026-12-17T17:23:20Z"
+   "at": "2026-12-18T16:56:50Z"
   }
  }
 }

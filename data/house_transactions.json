@@ -1,6 +1,104 @@
 {
- "generated_at": "2026-12-17T17:19:19Z",
+ "generated_at": "2026-12-18T16:54:24Z",
  "transactions": [
+  {
+   "id": "C-ff918117c7ad",
+   "source": "congress",
+   "person": "Mark Messmer",
+   "role": {
+    "chamber": "house",
+    "party": "Republican",
+    "committees": [
+     "House Committee on Agriculture",
+     "House Committee on Armed Services",
+     "House Committee on Education and Workforce"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "SVBT",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-20",
+   "filed_date": "2026-12-16",
+   "lag_days": 26,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+  },
+  {
+   "id": "C-ef6a587712b8",
+   "source": "congress",
+   "person": "Grace Meng",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Appropriations"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GOOGL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-20",
+   "filed_date": "2026-12-16",
+   "lag_days": 26,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
+   "id": "C-4c53cb234093",
+   "source": "congress",
+   "person": "Grace Meng",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Appropriations"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "GOOGL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-20",
+   "filed_date": "2026-12-16",
+   "lag_days": 26,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
+  {
+   "id": "C-9b5f4c5e2e98",
+   "source": "congress",
+   "person": "Grace Meng",
+   "role": {
+    "chamber": "house",
+    "party": "Democrat",
+    "committees": [
+     "House Committee on Appropriations"
+    ]
+   },
+   "insider_title": "",
+   "ticker": "LHX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1001,
+   "amount_high": 15000,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-12-16",
+   "lag_days": 30,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+  },
   {
    "id": "C-f22447054d5d",
    "source": "congress",
@@ -49814,32 +49912,6 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034542.pdf"
-  },
-  {
-   "id": "C-75664e219af8",
-   "source": "congress",
-   "person": "Chip Roy",
-   "role": {
-    "chamber": "house",
-    "party": "Republican",
-    "committees": [
-     "House Committee on the Budget",
-     "House Committee on the Judiciary",
-     "House Committee on Rules"
-    ]
-   },
-   "insider_title": "",
-   "ticker": "AESI",
-   "asset_type": "other",
-   "side": "buy",
-   "amount_low": 100001,
-   "amount_high": 250000,
-   "tx_date": "2026-03-30",
-   "filed_date": "2026-05-11",
-   "lag_days": 42,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034528.pdf"
   }
  ]
 }
