@@ -103,7 +103,6 @@
      "points": 8.5,
      "insider_buyers": [
       "Burns Ursula M",
-      "Fang Shu-Hua",
       "Hwang Yuan-Ko",
       "Jang Syun-Ming",
       "Ku Yao-Ching",
@@ -218,10 +217,6 @@
      "signal": "convergence"
     },
     {
-     "id": "I-e6f5a1542508",
-     "signal": "convergence"
-    },
-    {
      "id": "C-e1a1013c3838",
      "signal": "convergence"
     },
@@ -232,12 +227,16 @@
     {
      "id": "C-fa771c622950",
      "signal": "convergence"
+    },
+    {
+     "id": "C-fe12703564c7",
+     "signal": "convergence"
     }
    ],
    "stats": {
     "congress_buys": 6,
     "distinct_buyers": 4,
-    "insider_open_market_buys": 75,
+    "insider_open_market_buys": 73,
     "options_positions": 0
    },
    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -724,7 +723,7 @@
    ],
    "stats": {
     "congress_sells": 2,
-    "insider_sells": 887
+    "insider_sells": 865
    },
    "name": "CrowdStrike Holdings, Inc.",
    "sectors": [
@@ -1065,6 +1064,6 @@
    ]
   }
  ],
- "universe": 705,
- "generated_at": "2026-12-18T16:56:40Z"
+ "universe": 707,
+ "generated_at": "2026-12-21T20:26:54Z"
 }
