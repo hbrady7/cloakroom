@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:26:20Z",
+ "generated_at": "2026-12-22T18:10:03Z",
  "tickers": {
   "ZTS": {
    "name": "Zoetis Inc.",
@@ -6527,6 +6527,44 @@
    "cik": 1086222,
    "sic": "7389",
    "sic_desc": "Services-Business Services, NEC",
+   "sectors": [
+    "tech"
+   ]
+  },
+  "VMRK": {
+   "name": "VIVMARK RESIDENTIAL",
+   "cik": 906107,
+   "sic": "6798",
+   "sic_desc": "Real Estate Investment Trusts",
+   "sectors": [
+    "real_estate",
+    "banks"
+   ]
+  },
+  "EVRG": {
+   "name": "Evergy, Inc.",
+   "cik": 1711269,
+   "sic": "4931",
+   "sic_desc": "Electric & Other Services Combined",
+   "sectors": [
+    "utilities",
+    "energy"
+   ]
+  },
+  "BKR": {
+   "name": "Baker Hughes Co",
+   "cik": 1701605,
+   "sic": "3533",
+   "sic_desc": "Oil & Gas Field Machinery & Equipment",
+   "sectors": [
+    "industrial"
+   ]
+  },
+  "ANT": {
+   "name": "Anthropic, PBC",
+   "cik": 2130357,
+   "sic": "7372",
+   "sic_desc": "Services-Prepackaged Software",
    "sectors": [
     "tech"
    ]
