@@ -1,6 +1,336 @@
 {
- "generated_at": "2026-12-22T18:10:03Z",
+ "generated_at": "2026-12-23T18:06:44Z",
  "transactions": [
+  {
+   "id": "I-9052cd38757a",
+   "source": "insider",
+   "person": "Yuan Lipen",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "VP",
+   "ticker": "TSM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 62850,
+   "amount_high": 62850,
+   "tx_date": "2026-12-22",
+   "filed_date": "2026-12-23",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/"
+  },
+  {
+   "id": "I-9085166219ba",
+   "source": "insider",
+   "person": "Hsu Kuo-Chin",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "VP",
+   "ticker": "TSM",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 107700,
+   "amount_high": 107700,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/"
+  },
+  {
+   "id": "I-73034c49fc9a",
+   "source": "insider",
+   "person": "Leitzell Jeffrey R.",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & COO",
+   "ticker": "EOG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 340620,
+   "amount_high": 340620,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000234/"
+  },
+  {
+   "id": "I-ea9187dd9690",
+   "source": "insider",
+   "person": "Webb Maynard G Jr",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "APP",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6887492,
+   "amount_high": 6887492,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/"
+  },
+  {
+   "id": "I-88b5d3639c40",
+   "source": "insider",
+   "person": "Webb Maynard G Jr",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "APP",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 808581,
+   "amount_high": 808581,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/"
+  },
+  {
+   "id": "I-3726bbf61c83",
+   "source": "insider",
+   "person": "Morris John Christopher",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & CTO",
+   "ticker": "STX",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2249217,
+   "amount_high": 2249217,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000358/"
+  },
+  {
+   "id": "I-1b7172dc24b8",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 30525,
+   "amount_high": 30525,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-0b8e7c70a977",
+   "source": "insider",
+   "person": "Van't Hof Matthew Kaes",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Executive Officer",
+   "ticker": "FANG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 860450,
+   "amount_high": 860450,
+   "tx_date": "2026-12-21",
+   "filed_date": "2026-12-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000193/"
+  },
+  {
+   "id": "I-fac370218add",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 625409,
+   "amount_high": 625409,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-f3b4e733c514",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1303339,
+   "amount_high": 1303339,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-e6e333a5611b",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 251365,
+   "amount_high": 251365,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-c84d4ca873c6",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 756062,
+   "amount_high": 756062,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-c7fe3fa12a49",
+   "source": "insider",
+   "person": "Addison Jonathan James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Revenue Officer",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 133664,
+   "amount_high": 133664,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000201003326000010/"
+  },
+  {
+   "id": "I-c48590b8b1b7",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 222630,
+   "amount_high": 222630,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-b9fde6f194e2",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 336630,
+   "amount_high": 336630,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
   {
    "id": "I-b944df2143c2",
    "source": "insider",
@@ -22,6 +352,336 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000002953426000102/"
+  },
+  {
+   "id": "I-ab1c95e25bb7",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 21805,
+   "amount_high": 21805,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-9a13108eca5c",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 45454,
+   "amount_high": 45454,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-8eb94575ac4f",
+   "source": "insider",
+   "person": "Elliott Anita C",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP & Chief Accounting Officer",
+   "ticker": "DG",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 642639,
+   "amount_high": 642639,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000002953426000104/"
+  },
+  {
+   "id": "I-8e43b85ff277",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1098501,
+   "amount_high": 1098501,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-8b1bd91cae88",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 209238,
+   "amount_high": 209238,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-86203112c233",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 743921,
+   "amount_high": 743921,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-829c0c517536",
+   "source": "insider",
+   "person": "Addison Jonathan James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Revenue Officer",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 825310,
+   "amount_high": 825310,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000201003326000010/"
+  },
+  {
+   "id": "I-7b2707ceb4aa",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 22805,
+   "amount_high": 22805,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-4358e6148d21",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1220614,
+   "amount_high": 1220614,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-3c2286903191",
+   "source": "insider",
+   "person": "Addison Jonathan James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Revenue Officer",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 67988,
+   "amount_high": 67988,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000201003326000010/"
+  },
+  {
+   "id": "I-3ae33acfc8d6",
+   "source": "insider",
+   "person": "Addison Jonathan James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Revenue Officer",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 214356,
+   "amount_high": 214356,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000201003326000010/"
+  },
+  {
+   "id": "I-3549a098d200",
+   "source": "insider",
+   "person": "Wright Andrew M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Administrative Officer",
+   "ticker": "TLN",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 475672,
+   "amount_high": 475672,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026080867/"
+  },
+  {
+   "id": "I-305d9ac0e163",
+   "source": "insider",
+   "person": "Addison Jonathan James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Revenue Officer",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 112269,
+   "amount_high": 112269,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000201003326000010/"
+  },
+  {
+   "id": "I-2c98fc62232d",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 22074,
+   "amount_high": 22074,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
+  },
+  {
+   "id": "I-189f5028c529",
+   "source": "insider",
+   "person": "Kelleher Eric Robert",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "See Remarks",
+   "ticker": "OKTA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 135792,
+   "amount_high": 135792,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-22",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000205365226000012/"
   },
   {
    "id": "I-f2791f39921e",
@@ -288,6 +948,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/"
   },
   {
+   "id": "I-e4680f6ffc47",
+   "source": "insider",
+   "person": "Brennan Thomas P JR",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Merch. Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 907525,
+   "amount_high": 907525,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000100/"
+  },
+  {
    "id": "I-d43d8b47fca3",
    "source": "insider",
    "person": "Oleary Denis",
@@ -464,6 +1146,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/"
   },
   {
+   "id": "I-ad5ff95f267b",
+   "source": "insider",
+   "person": "Frazell Chad Michael",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief HR Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1534951,
+   "amount_high": 1534951,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000102/"
+  },
+  {
+   "id": "I-a53ebefd8302",
+   "source": "insider",
+   "person": "Lenhardt David K",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 254280,
+   "amount_high": 254280,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000098/"
+  },
+  {
    "id": "I-9a4144a34abe",
    "source": "insider",
    "person": "Palkhiwala Akash J.",
@@ -530,6 +1256,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/"
   },
   {
+   "id": "I-879b8de03e4d",
+   "source": "insider",
+   "person": "Frazell Chad Michael",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief HR Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 37568,
+   "amount_high": 37568,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000102/"
+  },
+  {
    "id": "I-83af2b5ce199",
    "source": "insider",
    "person": "Palkhiwala Akash J.",
@@ -550,6 +1298,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/"
+  },
+  {
+   "id": "I-839a924b0371",
+   "source": "insider",
+   "person": "Rebelez Darren M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President and CEO",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 119433,
+   "amount_high": 119433,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000148469726000011/"
   },
   {
    "id": "I-7ceb257762e8",
@@ -596,6 +1366,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/"
   },
   {
+   "id": "I-5a00d2f318e0",
+   "source": "insider",
+   "person": "Rebelez Darren M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President and CEO",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 287889,
+   "amount_high": 287889,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000148469726000011/"
+  },
+  {
    "id": "I-568739d4a91c",
    "source": "insider",
    "person": "Kurtz George",
@@ -616,6 +1408,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/"
+  },
+  {
+   "id": "I-447633d06c12",
+   "source": "insider",
+   "person": "Rebelez Darren M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President and CEO",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2329702,
+   "amount_high": 2329702,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000148469726000011/"
   },
   {
    "id": "I-405c7809fb24",
@@ -660,6 +1474,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000148/"
+  },
+  {
+   "id": "I-3956243a5a1e",
+   "source": "insider",
+   "person": "Rebelez Darren M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President and CEO",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 840456,
+   "amount_high": 840456,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000148469726000011/"
   },
   {
    "id": "I-2e7a8a536123",
@@ -726,6 +1562,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/"
+  },
+  {
+   "id": "I-26fd5f0aa554",
+   "source": "insider",
+   "person": "Rebelez Darren M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "President and CEO",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1707900,
+   "amount_high": 1707900,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-21",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000148469726000011/"
   },
   {
    "id": "I-18be5090c384",
@@ -1212,6 +2070,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000237/"
   },
   {
+   "id": "I-f9ed82cf5a18",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 160086116,
+   "amount_high": 160086116,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-18",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "id": "I-8ca83d3cff92",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 22490354,
+   "amount_high": 22490354,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-18",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
    "id": "I-6a89f71b15b7",
    "source": "insider",
    "person": "Blumofe Robert",
@@ -1232,6 +2134,72 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1086222/000157690526000017/"
+  },
+  {
+   "id": "I-69bcadd6cd1e",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 13989158,
+   "amount_high": 13989158,
+   "tx_date": "2026-12-18",
+   "filed_date": "2026-12-18",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "id": "I-f5ac931783bf",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 30177660,
+   "amount_high": 30177660,
+   "tx_date": "2026-12-17",
+   "filed_date": "2026-12-18",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
+   "id": "I-ca7ca0b1e48e",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 22897720,
+   "amount_high": 22897720,
+   "tx_date": "2026-12-17",
+   "filed_date": "2026-12-18",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
   },
   {
    "id": "I-54e6058af416",
@@ -1320,6 +2288,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000186508426000011/"
+  },
+  {
+   "id": "I-ff4fba359353",
+   "source": "insider",
+   "person": "Lindsey Katrina S",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Legal Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 229240,
+   "amount_high": 229240,
+   "tx_date": "2026-12-16",
+   "filed_date": "2026-12-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000096/"
   },
   {
    "id": "I-e6e7f73fafd5",
@@ -1454,6 +2444,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000186508426000011/"
   },
   {
+   "id": "I-956583610f85",
+   "source": "insider",
+   "person": "Berkshire Hathaway Inc",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "BRK.B",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 58775547,
+   "amount_high": 58775547,
+   "tx_date": "2026-12-16",
+   "filed_date": "2026-12-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/"
+  },
+  {
    "id": "I-908fc5f8ae18",
    "source": "insider",
    "person": "Giancarlo Charles H",
@@ -1518,6 +2530,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000336/"
+  },
+  {
+   "id": "I-74f6a8c0db31",
+   "source": "insider",
+   "person": "Ki Atlantic Holdings Limited",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "10% owner",
+   "ticker": "SYY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5049090814,
+   "amount_high": 5049090814,
+   "tx_date": "2026-12-16",
+   "filed_date": "2026-12-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2134688/000114036126048884/"
   },
   {
    "id": "I-6169153fd053",
@@ -1892,6 +2926,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1660134/000186508426000011/"
+  },
+  {
+   "id": "I-0ccc44060ca7",
+   "source": "insider",
+   "person": "Lindsey Katrina S",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Legal Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 267333,
+   "amount_high": 267333,
+   "tx_date": "2026-12-16",
+   "filed_date": "2026-12-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000096/"
   },
   {
    "id": "I-0bec49e0dd5d",
@@ -5040,6 +6096,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1618756/000209696126000021/"
   },
   {
+   "id": "I-fdc65547c25a",
+   "source": "insider",
+   "person": "Dean Lia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Banking & Prem. Products",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 439375,
+   "amount_high": 439375,
+   "tx_date": "2026-12-15",
+   "filed_date": "2026-12-16",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174127326000027/"
+  },
+  {
    "id": "I-f2dc050057fe",
    "source": "insider",
    "person": "Housman Jeffrey",
@@ -5258,6 +6336,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1618756/000209696126000021/"
+  },
+  {
+   "id": "I-b11e7f327510",
+   "source": "insider",
+   "person": "Karam Celia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Retail Bank",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 315655,
+   "amount_high": 315655,
+   "tx_date": "2026-12-15",
+   "filed_date": "2026-12-16",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174134426000030/"
   },
   {
    "id": "I-ac7230cf66b2",
@@ -13532,6 +14632,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/"
   },
   {
+   "id": "I-8323f758795e",
+   "source": "insider",
+   "person": "Johnson Kathleen E",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Executive Officer",
+   "ticker": "LUMN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 201210,
+   "amount_high": 201210,
+   "tx_date": "2026-12-08",
+   "filed_date": "2026-12-09",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000183126926000005/"
+  },
+  {
    "id": "I-64f8160c6604",
    "source": "insider",
    "person": "Harris Parker",
@@ -16722,6 +17844,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/"
   },
   {
+   "id": "I-c209a4721286",
+   "source": "insider",
+   "person": "Fowler James",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP, Chief Tech & Product Off.",
+   "ticker": "LUMN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 99972,
+   "amount_high": 99972,
+   "tx_date": "2026-12-04",
+   "filed_date": "2026-12-07",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000082/"
+  },
+  {
    "id": "I-c0e48cda5dca",
    "source": "insider",
    "person": "Casper Marc N",
@@ -18526,6 +19670,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/000126230526000007/"
   },
   {
+   "id": "I-e021be344c42",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1813413,
+   "amount_high": 1813413,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-da51ea8fff0a",
    "source": "insider",
    "person": "Smith Michael T",
@@ -19186,6 +20352,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1037868/000126230526000007/"
   },
   {
+   "id": "I-7036e174ae20",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2000337,
+   "amount_high": 2000337,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-6ffd8b6e2be9",
    "source": "insider",
    "person": "Zapico David A",
@@ -19296,6 +20484,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
   },
   {
+   "id": "I-68697c440fd2",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 694520,
+   "amount_high": 694520,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-646b2b3a88de",
    "source": "insider",
    "person": "Blitzer Adam",
@@ -19340,6 +20550,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000224/"
   },
   {
+   "id": "I-607bc2f8bc96",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 942096,
+   "amount_high": 942096,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-5ee82ca4e9a5",
    "source": "insider",
    "person": "Hoge Stephen",
@@ -19362,6 +20594,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000224/"
   },
   {
+   "id": "I-589ce8465f50",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1079139,
+   "amount_high": 1079139,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
+   "id": "I-55f0a6a3ae20",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 673574,
+   "amount_high": 673574,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-508ee261cdf7",
    "source": "insider",
    "person": "Blitzer Adam",
@@ -19382,6 +20658,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000360/"
+  },
+  {
+   "id": "I-35a3cef55af6",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 156091,
+   "amount_high": 156091,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
   },
   {
    "id": "I-3511679cc76f",
@@ -19448,6 +20746,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000360/"
+  },
+  {
+   "id": "I-29b7f8854120",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 447319,
+   "amount_high": 447319,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
+   "id": "I-2634b5eac304",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5508761,
+   "amount_high": 5508761,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
   },
   {
    "id": "I-243e0e94cd16",
@@ -19604,6 +20946,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000224/"
   },
   {
+   "id": "I-0622a99c8c7a",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3598880,
+   "amount_high": 3598880,
+   "tx_date": "2026-12-03",
+   "filed_date": "2026-12-04",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000037/"
+  },
+  {
    "id": "I-0501bbc1aa66",
    "source": "insider",
    "person": "Hoge Stephen",
@@ -19692,6 +21056,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
   },
   {
+   "id": "I-f2ece906f2fe",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2031369,
+   "amount_high": 2031369,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
+   "id": "I-ec4c6974d97d",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3012672,
+   "amount_high": 3012672,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
    "id": "I-ec152dad62c6",
    "source": "insider",
    "person": "Kurtz George",
@@ -19712,6 +21120,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
+  },
+  {
+   "id": "I-e8ec30a16351",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2722237,
+   "amount_high": 2722237,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
+   "id": "I-d810ee8e1bee",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 465460,
+   "amount_high": 465460,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
   },
   {
    "id": "I-d7e78b3077df",
@@ -19758,6 +21210,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000360/"
   },
   {
+   "id": "I-c19e83d0eb28",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 87609,
+   "amount_high": 87609,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
    "id": "I-b7feaa552883",
    "source": "insider",
    "person": "Kurtz George",
@@ -19778,6 +21252,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
+  },
+  {
+   "id": "I-b65cfd085b68",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 860067,
+   "amount_high": 860067,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
   },
   {
    "id": "I-9fd60a6944cd",
@@ -19932,6 +21428,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
+  },
+  {
+   "id": "I-7e34af6c0691",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3118749,
+   "amount_high": 3118749,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
+   "id": "I-7b904f1b2526",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 924926,
+   "amount_high": 924926,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
   },
   {
    "id": "I-7ab3dbfd92d3",
@@ -20286,6 +21826,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
   },
   {
+   "id": "I-34524d4a500b",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1201498,
+   "amount_high": 1201498,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
    "id": "I-341e56d906ba",
    "source": "insider",
    "person": "Fulton Duncan",
@@ -20328,6 +21890,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000222/"
+  },
+  {
+   "id": "I-2bcd4868cf42",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1400613,
+   "amount_high": 1400613,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
   },
   {
    "id": "I-2ae3f572a777",
@@ -20396,6 +21980,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026077410/"
   },
   {
+   "id": "I-20bbc3fed397",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 132028,
+   "amount_high": 132028,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
+   "id": "I-159176093a94",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 598540,
+   "amount_high": 598540,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
+  },
+  {
    "id": "I-14a3a8189262",
    "source": "insider",
    "person": "Fulton Duncan",
@@ -20416,6 +22044,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1618756/000190810226000021/"
+  },
+  {
+   "id": "I-0ac630b1e8d4",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2900426,
+   "amount_high": 2900426,
+   "tx_date": "2026-12-02",
+   "filed_date": "2026-12-04",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000035/"
   },
   {
    "id": "I-08b84569fd9a",
@@ -21122,6 +22772,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000334/"
   },
   {
+   "id": "I-f45f25fb2d3a",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 261189,
+   "amount_high": 261189,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
+  },
+  {
    "id": "I-f312c6db3faa",
    "source": "insider",
    "person": "Mosley William D",
@@ -21340,6 +23012,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000314/"
+  },
+  {
+   "id": "I-eaba56d9fc3d",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 921665,
+   "amount_high": 921665,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
   },
   {
    "id": "I-e8fd28758df9",
@@ -21650,6 +23344,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000334/"
   },
   {
+   "id": "I-c5f32bf9bd01",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 621448,
+   "amount_high": 621448,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
+  },
+  {
    "id": "I-c07d84b41eba",
    "source": "insider",
    "person": "Leckman Patricia",
@@ -21958,6 +23674,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000314/"
   },
   {
+   "id": "I-97a9870a7846",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1953968,
+   "amount_high": 1953968,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
+  },
+  {
    "id": "I-95cc96b7dc53",
    "source": "insider",
    "person": "Chesky Brian",
@@ -22022,6 +23760,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000197908826000024/"
+  },
+  {
+   "id": "I-867764f2d971",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5794846,
+   "amount_high": 5794846,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
   },
   {
    "id": "I-81c2838031ae",
@@ -22332,6 +24092,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000313/"
   },
   {
+   "id": "I-553ab7533426",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 354907,
+   "amount_high": 354907,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000014/"
+  },
+  {
    "id": "I-5488b45be4b4",
    "source": "insider",
    "person": "BANK OF AMERICA CORP /DE/ et al.",
@@ -22396,6 +24178,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000334/"
+  },
+  {
+   "id": "I-489bce5c39ec",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5220789,
+   "amount_high": 5220789,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
   },
   {
    "id": "I-477e1e014110",
@@ -22508,6 +24312,72 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526487451/"
   },
   {
+   "id": "I-3e6085c83d10",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 206390,
+   "amount_high": 206390,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000014/"
+  },
+  {
+   "id": "I-38a74a8ca3fb",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2991718,
+   "amount_high": 2991718,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
+  },
+  {
+   "id": "I-317f39f7f349",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 108609,
+   "amount_high": 108609,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
+  },
+  {
    "id": "I-30954730c341",
    "source": "insider",
    "person": "BANK OF AMERICA CORP /DE/ et al.",
@@ -22594,6 +24464,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000334/"
+  },
+  {
+   "id": "I-1771bcc44149",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1325107,
+   "amount_high": 1325107,
+   "tx_date": "2026-12-01",
+   "filed_date": "2026-12-03",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000033/"
   },
   {
    "id": "I-0f06ecc7334e",
@@ -24026,6 +25918,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327567/000121923126000010/"
   },
   {
+   "id": "I-fe45c6b8ff33",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3236381,
+   "amount_high": 3236381,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
+   "id": "I-f90a3b166779",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2089152,
+   "amount_high": 2089152,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
    "id": "I-f851ecb3fee0",
    "source": "insider",
    "person": "Kurtz George",
@@ -24136,6 +26072,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000206077426000019/"
   },
   {
+   "id": "I-d20fe8eb44ee",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1865018,
+   "amount_high": 1865018,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
    "id": "I-c2b8879e63ca",
    "source": "insider",
    "person": "Lebsack Dale E Jr.",
@@ -24224,6 +26182,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/"
   },
   {
+   "id": "I-ae1c19c71b5e",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 172285,
+   "amount_high": 172285,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
+   "id": "I-a6644052e95a",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5105868,
+   "amount_high": 5105868,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
    "id": "I-a61dc38978be",
    "source": "insider",
    "person": "Moses Jon J",
@@ -24266,6 +26268,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/"
+  },
+  {
+   "id": "I-802fba3519c9",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1235598,
+   "amount_high": 1235598,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
   },
   {
    "id": "I-7f80f6f0ff57",
@@ -24376,6 +26400,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000206077426000019/"
+  },
+  {
+   "id": "I-6e1a2cc64c6a",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1754611,
+   "amount_high": 1754611,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
   },
   {
    "id": "I-63cb49a1fecc",
@@ -24554,6 +26600,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/"
   },
   {
+   "id": "I-484ec6989ebf",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2888387,
+   "amount_high": 2888387,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
+  },
+  {
    "id": "I-3d2ac816603e",
    "source": "insider",
    "person": "Lebsack Dale E Jr.",
@@ -24642,6 +26710,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1622536/000162828026076746/"
   },
   {
+   "id": "I-128427822d69",
+   "source": "insider",
+   "person": "Winkler Jason J",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and CFO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 9424206,
+   "amount_high": 9424206,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000181651126000012/"
+  },
+  {
    "id": "I-0e7e6eb7119e",
    "source": "insider",
    "person": "Steimer Olivier",
@@ -24684,6 +26774,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000219/"
+  },
+  {
+   "id": "I-0c8ce2fb34a9",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3385026,
+   "amount_high": 3385026,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-02",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000031/"
   },
   {
    "id": "I-09481cd09ad2",
@@ -24926,6 +27038,50 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1001250/000107093826000031/"
+  },
+  {
+   "id": "I-6d9a7e6ec24f",
+   "source": "insider",
+   "person": "Brown Darrell R",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Co-COO - Global Markets",
+   "ticker": "ECL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5322911,
+   "amount_high": 5322911,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-01",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026076508/"
+  },
+  {
+   "id": "I-36ad5bddaad4",
+   "source": "insider",
+   "person": "Brown Darrell R",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Co-COO - Global Markets",
+   "ticker": "ECL",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 35741,
+   "amount_high": 35741,
+   "tx_date": "2026-11-30",
+   "filed_date": "2026-12-01",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026076508/"
   },
   {
    "id": "I-1f2e6ff0f919",
@@ -25214,6 +27370,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/"
   },
   {
+   "id": "I-e0341c67e8ca",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 4308041,
+   "amount_high": 4308041,
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-11-30",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000029/"
+  },
+  {
    "id": "I-d94fa9f52eab",
    "source": "insider",
    "person": "Kurtz George",
@@ -25478,6 +27656,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/"
   },
   {
+   "id": "I-4525377bf403",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1016292,
+   "amount_high": 1016292,
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-11-30",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000029/"
+  },
+  {
+   "id": "I-307f9170b9c2",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 223524,
+   "amount_high": 223524,
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-11-30",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000029/"
+  },
+  {
    "id": "I-2de3fb3cc7e1",
    "source": "insider",
    "person": "Kurtz George",
@@ -25498,6 +27720,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000217/"
+  },
+  {
+   "id": "I-2bc4881e2e16",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5656960,
+   "amount_high": 5656960,
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-11-30",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000029/"
+  },
+  {
+   "id": "I-0ff369bd540c",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2417957,
+   "amount_high": 2417957,
+   "tx_date": "2026-11-27",
+   "filed_date": "2026-11-30",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000029/"
   },
   {
    "id": "I-fd436d06d87f",
@@ -26092,6 +28358,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000119312526482039/"
+  },
+  {
+   "id": "I-591396768136",
+   "source": "insider",
+   "person": "Hinshaw John M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "LUMN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 105000,
+   "amount_high": 105000,
+   "tx_date": "2026-11-25",
+   "filed_date": "2026-11-30",
+   "lag_days": 5,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000080/"
   },
   {
    "id": "I-589c2aa8d896",
@@ -33354,6 +35642,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/"
   },
   {
+   "id": "I-db34bee0cd44",
+   "source": "insider",
+   "person": "Mann Elizabeth",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 503509,
+   "amount_high": 503509,
+   "tx_date": "2026-11-19",
+   "filed_date": "2026-11-23",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000194684226000004/"
+  },
+  {
    "id": "I-d9f7be732a7e",
    "source": "insider",
    "person": "Kurtz George",
@@ -33860,6 +36170,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000213/"
   },
   {
+   "id": "I-61c76ac32f91",
+   "source": "insider",
+   "person": "Naik Rajan",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, Strategy & Ventures",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1648487,
+   "amount_high": 1648487,
+   "tx_date": "2026-11-19",
+   "filed_date": "2026-11-23",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175071426000010/"
+  },
+  {
    "id": "I-5412804669a8",
    "source": "insider",
    "person": "Nicholas Christopher James",
@@ -34056,6 +36388,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000213/"
+  },
+  {
+   "id": "I-373b10451699",
+   "source": "insider",
+   "person": "Naik Rajan",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, Strategy & Ventures",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1346999,
+   "amount_high": 1346999,
+   "tx_date": "2026-11-19",
+   "filed_date": "2026-11-23",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175071426000010/"
   },
   {
    "id": "I-373ad5215c84",
@@ -39690,6 +42044,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1061983/000106198326000116/"
   },
   {
+   "id": "I-e9d1342a64f0",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1470079,
+   "amount_high": 1470079,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000027/"
+  },
+  {
    "id": "I-e8299ad745ad",
    "source": "insider",
    "person": "Shaw Theresa A",
@@ -39732,6 +42108,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/"
+  },
+  {
+   "id": "I-d81518f8061d",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3951594,
+   "amount_high": 3951594,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000027/"
   },
   {
    "id": "I-d6a730316cc5",
@@ -39842,6 +42240,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126044773/"
+  },
+  {
+   "id": "I-b056b4810b33",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 972619,
+   "amount_high": 972619,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000027/"
   },
   {
    "id": "I-af8731cfa269",
@@ -39976,6 +42396,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/"
   },
   {
+   "id": "I-8ef46fa3a2be",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6471919,
+   "amount_high": 6471919,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000027/"
+  },
+  {
    "id": "I-8c27a502b60c",
    "source": "insider",
    "person": "Su Lisa T",
@@ -40018,6 +42460,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/"
+  },
+  {
+   "id": "I-7d2268b7ffa9",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5832849,
+   "amount_high": 5832849,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000027/"
   },
   {
    "id": "I-7ae41a2f176d",
@@ -40128,6 +42592,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/"
+  },
+  {
+   "id": "I-5942d3be35fd",
+   "source": "insider",
+   "person": "Dean Lia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Banking & Prem. Products",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 363012,
+   "amount_high": 363012,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174127326000024/"
   },
   {
    "id": "I-58ee3800bd21",
@@ -40524,6 +43010,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000079/"
+  },
+  {
+   "id": "I-04cb5189363f",
+   "source": "insider",
+   "person": "Karam Celia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Retail Bank",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 367292,
+   "amount_high": 367292,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174134426000028/"
+  },
+  {
+   "id": "I-00f999fa8167",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1668440,
+   "amount_high": 1668440,
+   "tx_date": "2026-11-16",
+   "filed_date": "2026-11-18",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000012/"
   },
   {
    "id": "I-f8b583330fba",
@@ -44200,6 +46730,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000252/"
   },
   {
+   "id": "I-ba61deb65b01",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5987072,
+   "amount_high": 5987072,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
    "id": "I-b8d53c167ee9",
    "source": "insider",
    "person": "Holzer Sunita",
@@ -44222,6 +46774,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1442145/000119312526463794/"
   },
   {
+   "id": "I-b4bda1a08194",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 712747,
+   "amount_high": 712747,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
    "id": "I-b42ba6cac2e8",
    "source": "insider",
    "person": "Hennessy John L.",
@@ -44242,6 +46816,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526463983/"
+  },
+  {
+   "id": "I-a40468049562",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6169466,
+   "amount_high": 6169466,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
   },
   {
    "id": "I-9238be889c93",
@@ -44332,6 +46928,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000162620126000024/"
   },
   {
+   "id": "I-3ecc3d91bb61",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2733544,
+   "amount_high": 2733544,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
    "id": "I-3c9c9d16c909",
    "source": "insider",
    "person": "O'Sullivan Michael J.",
@@ -44376,6 +46994,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000147/"
   },
   {
+   "id": "I-323601eb8215",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 289126,
+   "amount_high": 289126,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
    "id": "I-2ebf7eb76e69",
    "source": "insider",
    "person": "Roth Ambra R.",
@@ -44398,6 +47038,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1493594/000090445426000625/"
   },
   {
+   "id": "I-1ad03b8d45f4",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3399338,
+   "amount_high": 3399338,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
+   "id": "I-0a510fda5e5c",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1415017,
+   "amount_high": 1415017,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
+  },
+  {
    "id": "I-03d88efd4840",
    "source": "insider",
    "person": "Torley Helen",
@@ -44418,6 +47102,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000147/"
+  },
+  {
+   "id": "I-023846890689",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 901562,
+   "amount_high": 901562,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-16",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000025/"
   },
   {
    "id": "I-00d0bf9547ba",
@@ -46356,6 +49062,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1560385/000122520826008894/"
   },
   {
+   "id": "I-083421b6968a",
+   "source": "insider",
+   "person": "MacLennan David",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "ECL",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 184875,
+   "amount_high": 184875,
+   "tx_date": "2026-11-12",
+   "filed_date": "2026-11-12",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/31462/000162828026073457/"
+  },
+  {
    "id": "I-ff033b82e632",
    "source": "insider",
    "person": "Horgan Kathryn M",
@@ -46906,6 +49634,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1110803/000101143826000683/"
   },
   {
+   "id": "I-ff8040c1970d",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1908176,
+   "amount_high": 1908176,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
    "id": "I-fba164d713df",
    "source": "insider",
    "person": "Carey Chase",
@@ -47082,6 +49832,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026073442/"
   },
   {
+   "id": "I-ecaa4c6dd0c2",
+   "source": "insider",
+   "person": "Moore Kathryn A",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, HUMAN RESOURCES",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 71509,
+   "amount_high": 71509,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000204751826000014/"
+  },
+  {
    "id": "I-e679216be760",
    "source": "insider",
    "person": "Roe Scott A.",
@@ -47102,6 +49874,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1116132/000122520826008908/"
+  },
+  {
+   "id": "I-e3a466026d78",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2132555,
+   "amount_high": 2132555,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
   },
   {
    "id": "I-dc4ae2600b86",
@@ -47192,6 +49986,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026073442/"
   },
   {
+   "id": "I-ba211b17bd45",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1129246,
+   "amount_high": 1129246,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
+   "id": "I-b56af7b3ba35",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 250531,
+   "amount_high": 250531,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
    "id": "I-a46f6e140437",
    "source": "insider",
    "person": "de Mesa Graziano Cheryl",
@@ -47234,6 +50072,50 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1110803/000101143826000683/"
+  },
+  {
+   "id": "I-a0d9e0110ada",
+   "source": "insider",
+   "person": "Moore Kathryn A",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, HUMAN RESOURCES",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 500316,
+   "amount_high": 500316,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000204751826000014/"
+  },
+  {
+   "id": "I-9f2921834a03",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2175558,
+   "amount_high": 2175558,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
   },
   {
    "id": "I-9dc6c58c9e74",
@@ -47388,6 +50270,72 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1110803/000101143826000683/"
+  },
+  {
+   "id": "I-7479ab5f4ddf",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 83408,
+   "amount_high": 83408,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
+   "id": "I-6a61766337ff",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1947827,
+   "amount_high": 1947827,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
+   "id": "I-63407d7be039",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1022716,
+   "amount_high": 1022716,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
   },
   {
    "id": "I-5d9f50aa5ac9",
@@ -47566,6 +50514,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000127/"
   },
   {
+   "id": "I-3b17a04dcdcc",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1674978,
+   "amount_high": 1674978,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
+  },
+  {
    "id": "I-34a2e389edfb",
    "source": "insider",
    "person": "Tobin James R",
@@ -47630,6 +50600,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1116132/000122520826008908/"
+  },
+  {
+   "id": "I-28e12dfbcbda",
+   "source": "insider",
+   "person": "Brown Gregory Q",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 828505,
+   "amount_high": 828505,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-12",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000120123226000023/"
   },
   {
    "id": "I-221e82e838d0",
@@ -47808,6 +50800,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1035267/000156173326000018/"
   },
   {
+   "id": "I-f985e0f457d9",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2101179,
+   "amount_high": 2101179,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000010/"
+  },
+  {
    "id": "I-f8f207a9622e",
    "source": "insider",
    "person": "Meister Keith A.",
@@ -47916,6 +50930,50 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1560385/000122520826008894/"
+  },
+  {
+   "id": "I-d0e54d830aec",
+   "source": "insider",
+   "person": "Raskind Peter E",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 255780,
+   "amount_high": 255780,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000118166926000009/"
+  },
+  {
+   "id": "I-cee9a40b39f0",
+   "source": "insider",
+   "person": "Saptharishi Mahesh",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and CTO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1504108,
+   "amount_high": 1504108,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000186461226000008/"
   },
   {
    "id": "I-bd2db37db902",
@@ -48160,6 +51218,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1562401/000122745426000018/"
   },
   {
+   "id": "I-6c87c19281b2",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 87302,
+   "amount_high": 87302,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000010/"
+  },
+  {
    "id": "I-6a135d85665c",
    "source": "insider",
    "person": "Lord Rachel",
@@ -48180,6 +51260,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003982/"
+  },
+  {
+   "id": "I-626da5cbc244",
+   "source": "insider",
+   "person": "Saptharishi Mahesh",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and CTO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 28338,
+   "amount_high": 28338,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000186461226000008/"
   },
   {
    "id": "I-5c7e87106f7c",
@@ -48446,6 +51548,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1110803/000101143826000683/"
   },
   {
+   "id": "I-258f0286b24c",
+   "source": "insider",
+   "person": "Saptharishi Mahesh",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and CTO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 898,
+   "amount_high": 898,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000186461226000008/"
+  },
+  {
    "id": "I-200eb47aa92b",
    "source": "insider",
    "person": "Le-Quoc Alexis",
@@ -48556,6 +51680,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326017398/"
   },
   {
+   "id": "I-034a242f2ccc",
+   "source": "insider",
+   "person": "Yazdi Cynthia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP, COS to the Chairman & CEO",
+   "ticker": "MSI",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 29208,
+   "amount_high": 29208,
+   "tx_date": "2026-11-09",
+   "filed_date": "2026-11-12",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/68505/000175079326000010/"
+  },
+  {
    "id": "I-c12143bb0e10",
    "source": "insider",
    "person": "Russ Claude F",
@@ -48576,6 +51722,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000158/"
+  },
+  {
+   "id": "I-aa950a07d5e9",
+   "source": "insider",
+   "person": "Rossitto Erica",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "SVP & Chief Nurse Executive",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1770335,
+   "amount_high": 1770335,
+   "tx_date": "2026-11-10",
+   "filed_date": "2026-11-10",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526455721/"
   },
   {
    "id": "I-916e2ff3b250",
@@ -51856,6 +55024,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1493594/000090445426000595/"
   },
   {
+   "id": "I-a5feafaa6245",
+   "source": "insider",
+   "person": "Johnson Kathleen E",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Executive Officer",
+   "ticker": "LUMN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 396890,
+   "amount_high": 396890,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-09",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000076/"
+  },
+  {
    "id": "I-9bc1a56afe36",
    "source": "insider",
    "person": "Kober John",
@@ -51942,6 +55132,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/310764/000124291426000012/"
+  },
+  {
+   "id": "I-75ef1a37a7f1",
+   "source": "insider",
+   "person": "Raskind Peter E",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 339209,
+   "amount_high": 339209,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-09",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000118166926000005/"
   },
   {
    "id": "I-72994deb09a8",
@@ -52184,6 +55396,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1493594/000090445426000595/"
+  },
+  {
+   "id": "I-0bfc35c72143",
+   "source": "insider",
+   "person": "Goldberg Michelle J",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Director",
+   "ticker": "LUMN",
+   "asset_type": "stock",
+   "side": "buy",
+   "amount_low": 97715,
+   "amount_high": 97715,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-09",
+   "lag_days": 3,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000074/"
   },
   {
    "id": "I-039e57ac99e1",
@@ -53242,6 +56476,116 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000112/"
   },
   {
+   "id": "I-ecc14fe21f6c",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3758876,
+   "amount_high": 3758876,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
+   "id": "I-dbad26d96aab",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1334839,
+   "amount_high": 1334839,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
+   "id": "I-d04bb4e30899",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 730101,
+   "amount_high": 730101,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
+   "id": "I-baee53d3b6a6",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 529717,
+   "amount_high": 529717,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
+   "id": "I-8d9190cf44d8",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3110538,
+   "amount_high": 3110538,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
    "id": "I-8b0d24b6a6b4",
    "source": "insider",
    "person": "Chaplin Ann C",
@@ -53262,6 +56606,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000130/"
+  },
+  {
+   "id": "I-8906124e8b0e",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 838629,
+   "amount_high": 838629,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
   },
   {
    "id": "I-5a7820fd8a65",
@@ -53306,6 +56672,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1001250/000103465726000014/"
+  },
+  {
+   "id": "I-2aaa9f7c0406",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 444084,
+   "amount_high": 444084,
+   "tx_date": "2026-11-06",
+   "filed_date": "2026-11-06",
+   "lag_days": 0,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
   },
   {
    "id": "I-f00400b552ab",
@@ -54056,6 +57444,72 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017094/"
   },
   {
+   "id": "I-ee6a58b9d0fe",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 432197,
+   "amount_high": 432197,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
+   "id": "I-eacda2d85530",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1088346,
+   "amount_high": 1088346,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
+   "id": "I-e721689754cc",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5008499,
+   "amount_high": 5008499,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-e59e0fc98fc1",
    "source": "insider",
    "person": "Kurtz George",
@@ -54120,6 +57574,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526451813/"
+  },
+  {
+   "id": "I-db47f4dcbcbb",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 522868,
+   "amount_high": 522868,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
   },
   {
    "id": "I-da1a3b996309",
@@ -54188,6 +57664,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000090072926000021/"
   },
   {
+   "id": "I-ce89bd1701b8",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 81668,
+   "amount_high": 81668,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-cc836e4a2813",
    "source": "insider",
    "person": "Stata Ray",
@@ -54208,6 +57706,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000090072926000021/"
+  },
+  {
+   "id": "I-c64b7b44b8a3",
+   "source": "insider",
+   "person": "Schlosser Michael J",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and Chief Clinical Officer",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 593583,
+   "amount_high": 593583,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452044/"
   },
   {
    "id": "I-c5473badbfe6",
@@ -54540,6 +58060,72 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1413447/000183191426000009/"
   },
   {
+   "id": "I-9b2d3578ecf5",
+   "source": "insider",
+   "person": "Foster Jon M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and COO",
+   "ticker": "HCA",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5140698,
+   "amount_high": 5140698,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526452037/"
+  },
+  {
+   "id": "I-97d17daf6e3f",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2013156,
+   "amount_high": 2013156,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
+   "id": "I-9618342440bb",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1673529,
+   "amount_high": 1673529,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-9313af95fa30",
    "source": "insider",
    "person": "Kurtz George",
@@ -54582,6 +58168,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/866787/000122520826008760/"
+  },
+  {
+   "id": "I-8ca9ba2e3c71",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3793494,
+   "amount_high": 3793494,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
   },
   {
    "id": "I-8a240c2e35a2",
@@ -55376,6 +58984,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017094/"
   },
   {
+   "id": "I-32a92ea38b68",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 599952,
+   "amount_high": 599952,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-318be4684493",
    "source": "insider",
    "person": "Santi Ernest Scott",
@@ -55440,6 +59070,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312526451822/"
+  },
+  {
+   "id": "I-2b09c9a0bc35",
+   "source": "insider",
+   "person": "Olivo Maria",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP, ERM & Chief Risk Officer",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6104942,
+   "amount_high": 6104942,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000197/"
   },
   {
    "id": "I-29a714d83e08",
@@ -55530,6 +59182,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/6281/000090072926000021/"
   },
   {
+   "id": "I-1dfb932ca190",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1066189,
+   "amount_high": 1066189,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-1ade4023379f",
    "source": "insider",
    "person": "Kurtz George",
@@ -55552,6 +59226,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000095010326017094/"
   },
   {
+   "id": "I-17eb02821a8a",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1053130,
+   "amount_high": 1053130,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
+   "id": "I-16563b6fe273",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 145593,
+   "amount_high": 145593,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
+  },
+  {
    "id": "I-1485d4d0ec8b",
    "source": "insider",
    "person": "Van de Put Dirk",
@@ -55572,6 +59290,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026071820/"
+  },
+  {
+   "id": "I-130eaf7549d8",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 316890,
+   "amount_high": 316890,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
   },
   {
    "id": "I-115b6bddeacb",
@@ -55748,6 +59488,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000429/"
+  },
+  {
+   "id": "I-0526adb6f9bb",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 793915,
+   "amount_high": 793915,
+   "tx_date": "2026-11-04",
+   "filed_date": "2026-11-06",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/"
   },
   {
    "id": "I-b3528f29619b",
@@ -60236,6 +63998,50 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000202/"
+  },
+  {
+   "id": "I-ab2cd25dcf1c",
+   "source": "insider",
+   "person": "Brennan Thomas P JR",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Merch. Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1559760,
+   "amount_high": 1559760,
+   "tx_date": "2026-06-29",
+   "filed_date": "2026-11-04",
+   "lag_days": 128,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000087/"
+  },
+  {
+   "id": "I-78cb6cdb3d87",
+   "source": "insider",
+   "person": "Brennan Thomas P JR",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chief Merch. Officer",
+   "ticker": "CASY",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 799830,
+   "amount_high": 799830,
+   "tx_date": "2026-06-29",
+   "filed_date": "2026-11-04",
+   "lag_days": 128,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000087/"
   },
   {
    "id": "I-e8398fe38960",
@@ -65584,6 +69390,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000195/"
   },
   {
+   "id": "I-42ec5262f8dc",
+   "source": "insider",
+   "person": "Bessette Andy F",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP and Chief Admin Officer",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1197934,
+   "amount_high": 1197934,
+   "tx_date": "2026-10-28",
+   "filed_date": "2026-10-29",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000194/"
+  },
+  {
    "id": "I-402f829d82a5",
    "source": "insider",
    "person": "Kurtz George",
@@ -65826,6 +69654,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000543/"
   },
   {
+   "id": "I-8dd3559c09e8",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1403398,
+   "amount_high": 1403398,
+   "tx_date": "2026-10-27",
+   "filed_date": "2026-10-29",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000010/"
+  },
+  {
    "id": "I-89b2ff74ff18",
    "source": "insider",
    "person": "Kurtz George",
@@ -65892,6 +69742,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1438133/000143813326000136/"
   },
   {
+   "id": "I-6c73f12606f7",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 7526812,
+   "amount_high": 7526812,
+   "tx_date": "2026-10-27",
+   "filed_date": "2026-10-29",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000010/"
+  },
+  {
    "id": "I-6acd34dcb064",
    "source": "insider",
    "person": "Kurtz George",
@@ -65934,6 +69806,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000195/"
+  },
+  {
+   "id": "I-5fc93ae36fce",
+   "source": "insider",
+   "person": "Fairbank Richard D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 9477680,
+   "amount_high": 9477680,
+   "tx_date": "2026-10-27",
+   "filed_date": "2026-10-29",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000123803226000010/"
   },
   {
    "id": "I-53b252f5768d",
@@ -66264,6 +70158,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/85961/000121693126000014/"
+  },
+  {
+   "id": "I-b4f26bd11789",
+   "source": "insider",
+   "person": "Lefebvre Mojgan M",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & Chief Tech & Ops Officer",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 4332284,
+   "amount_high": 4332284,
+   "tx_date": "2026-10-27",
+   "filed_date": "2026-10-28",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000192/"
   },
   {
    "id": "I-a7af7362bf94",
@@ -68730,6 +72646,50 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000191/"
   },
   {
+   "id": "I-c6e9ac4fc5f8",
+   "source": "insider",
+   "person": "Toczydlowski Gregory C",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & President, Business Ins.",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 849307,
+   "amount_high": 849307,
+   "tx_date": "2026-10-22",
+   "filed_date": "2026-10-23",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000189/"
+  },
+  {
+   "id": "I-bff2abd8efe2",
+   "source": "insider",
+   "person": "Toczydlowski Gregory C",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & President, Business Ins.",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 13194481,
+   "amount_high": 13194481,
+   "tx_date": "2026-10-22",
+   "filed_date": "2026-10-23",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000189/"
+  },
+  {
    "id": "I-b3a5477296f9",
    "source": "insider",
    "person": "Kurtz George",
@@ -68772,6 +72732,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1439222/000143922226000122/"
+  },
+  {
+   "id": "I-a2dca019a6c7",
+   "source": "insider",
+   "person": "Klenk Jeffrey P.",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & Pres., Bond & Spec. Ins.",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 3656619,
+   "amount_high": 3656619,
+   "tx_date": "2026-10-22",
+   "filed_date": "2026-10-23",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000186/"
   },
   {
    "id": "I-9bf142ebc54c",
@@ -68950,6 +72932,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000191/"
   },
   {
+   "id": "I-11e2c1514cdb",
+   "source": "insider",
+   "person": "Rowland David Donnay",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & Co-Chief Invest. Officer",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2028103,
+   "amount_high": 2028103,
+   "tx_date": "2026-10-22",
+   "filed_date": "2026-10-23",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000187/"
+  },
+  {
    "id": "I-fef8b258aecd",
    "source": "insider",
    "person": "BANK OF AMERICA CORP /DE/ et al.",
@@ -69058,6 +73062,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000191/"
+  },
+  {
+   "id": "I-dfe8a3816a78",
+   "source": "insider",
+   "person": "Schnitzer Alan D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 1191429,
+   "amount_high": 1191429,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000190/"
   },
   {
    "id": "I-dc71f6f56bf0",
@@ -69278,6 +73304,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/"
+  },
+  {
+   "id": "I-acf99aa3aa2a",
+   "source": "insider",
+   "person": "Schnitzer Alan D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6250822,
+   "amount_high": 6250822,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000190/"
   },
   {
    "id": "I-9aa372733c1e",
@@ -69808,6 +73856,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/"
   },
   {
+   "id": "I-2ffe0dabb6fb",
+   "source": "insider",
+   "person": "Schnitzer Alan D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 17844514,
+   "amount_high": 17844514,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000190/"
+  },
+  {
    "id": "I-2eb876886ee9",
    "source": "insider",
    "person": "BANK OF AMERICA CORP /DE/ et al.",
@@ -69828,6 +73898,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/"
+  },
+  {
+   "id": "I-29fe25e7ecc7",
+   "source": "insider",
+   "person": "Schnitzer Alan D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 5093270,
+   "amount_high": 5093270,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000190/"
   },
   {
    "id": "I-245294cef43d",
@@ -69960,6 +74052,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000508/"
+  },
+  {
+   "id": "I-027ae6b37a3d",
+   "source": "insider",
+   "person": "Schnitzer Alan D",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Chairman and CEO",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 4893137,
+   "amount_high": 4893137,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-23",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000190/"
   },
   {
    "id": "I-02100f903aa8",
@@ -70114,6 +74228,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000131/"
+  },
+  {
+   "id": "I-00e7046238d6",
+   "source": "insider",
+   "person": "Olivo Maria",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP, ERM & Chief Risk Officer",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 6016506,
+   "amount_high": 6016506,
+   "tx_date": "2026-10-21",
+   "filed_date": "2026-10-22",
+   "lag_days": 1,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000184/"
   },
   {
    "id": "I-e661e0090e55",
@@ -70380,6 +74516,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526428940/"
   },
   {
+   "id": "I-81b9fb841dcb",
+   "source": "insider",
+   "person": "Klein Michael Frederick",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & President, Personal Ins.",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 2411493,
+   "amount_high": 2411493,
+   "tx_date": "2026-10-20",
+   "filed_date": "2026-10-22",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000183/"
+  },
+  {
    "id": "I-7df7b8f4191c",
    "source": "insider",
    "person": "Newstead Jennifer",
@@ -70554,6 +74712,28 @@
    "option_detail": null,
    "planned_10b5_1": false,
    "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000497/"
+  },
+  {
+   "id": "I-444ab549853d",
+   "source": "insider",
+   "person": "Klein Michael Frederick",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "EVP & President, Personal Ins.",
+   "ticker": "TRV",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 534439,
+   "amount_high": 534439,
+   "tx_date": "2026-10-20",
+   "filed_date": "2026-10-22",
+   "lag_days": 2,
+   "option_detail": null,
+   "planned_10b5_1": false,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000183/"
   },
   {
    "id": "I-336b3648df39",
@@ -73086,6 +77266,28 @@
    "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000187/"
   },
   {
+   "id": "I-d8082dcff503",
+   "source": "insider",
+   "person": "Karam Celia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Retail Bank",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 377422,
+   "amount_high": 377422,
+   "tx_date": "2026-10-15",
+   "filed_date": "2026-10-19",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174134426000026/"
+  },
+  {
    "id": "I-c6009da18ff5",
    "source": "insider",
    "person": "DiPerna Dino",
@@ -73238,6 +77440,28 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000024/"
+  },
+  {
+   "id": "I-918b28ee5423",
+   "source": "insider",
+   "person": "Dean Lia",
+   "role": {
+    "chamber": "",
+    "party": "",
+    "committees": []
+   },
+   "insider_title": "Pres, Banking & Prem. Products",
+   "ticker": "COF",
+   "asset_type": "stock",
+   "side": "sell",
+   "amount_low": 369588,
+   "amount_high": 369588,
+   "tx_date": "2026-10-15",
+   "filed_date": "2026-10-19",
+   "lag_days": 4,
+   "option_detail": null,
+   "planned_10b5_1": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000174127326000022/"
   },
   {
    "id": "I-8ca4212fbed1",
@@ -114026,1568 +118250,6 @@
    "option_detail": null,
    "planned_10b5_1": true,
    "source_url": "https://www.sec.gov/Archives/edgar/data/849399/000084939926000050/"
-  },
-  {
-   "id": "I-c6d12f0c1479",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 4166339,
-   "amount_high": 4166339,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-a6ec14fa83e7",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 466638,
-   "amount_high": 466638,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-931e2a1b86e4",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 604207,
-   "amount_high": 604207,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-48d795fd2be4",
-   "source": "insider",
-   "person": "Malik Fady Ibraham",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "EVP Research & Development",
-   "ticker": "CYTK",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 264110,
-   "amount_high": 264110,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1061983/000106198326000092/"
-  },
-  {
-   "id": "I-1d9d0acf246b",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1338527,
-   "amount_high": 1338527,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-1618b99062f3",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 663063,
-   "amount_high": 663063,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-0e2c834c6929",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1533681,
-   "amount_high": 1533681,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-0175f3cf1fe2",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 383616,
-   "amount_high": 383616,
-   "tx_date": "2026-09-08",
-   "filed_date": "2026-09-08",
-   "lag_days": 0,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-f7e29e28b1f2",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 42636607,
-   "amount_high": 42636607,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-e28568954651",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1078994,
-   "amount_high": 1078994,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-dd95be28d300",
-   "source": "insider",
-   "person": "Chow Thomas C.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "EVP & General Counsel",
-   "ticker": "MSTR",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 14708,
-   "amount_high": 14708,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526385183/"
-  },
-  {
-   "id": "I-d21886faab2d",
-   "source": "insider",
-   "person": "Gubbi Vidyadhara K",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief of Global Operations",
-   "ticker": "WDC",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 825472,
-   "amount_high": 825472,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000198/"
-  },
-  {
-   "id": "I-c5459741d5cb",
-   "source": "insider",
-   "person": "Gullo Michelle L",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Senior Vice President & CHRO",
-   "ticker": "GLW",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1503713,
-   "amount_high": 1503713,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000259/"
-  },
-  {
-   "id": "I-bfca2d5ab1c3",
-   "source": "insider",
-   "person": "Tregillis Cynthia L",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Legal Officer & Corp Sec",
-   "ticker": "WDC",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 194918,
-   "amount_high": 194918,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/106040/000126682426000199/"
-  },
-  {
-   "id": "I-b0a1d30bd94e",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 4962814,
-   "amount_high": 4962814,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-adfc7dc728f6",
-   "source": "insider",
-   "person": "Paladin Michael Shane",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Customer & Rev Officer",
-   "ticker": "EQIX",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 317748,
-   "amount_high": 317748,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000153/"
-  },
-  {
-   "id": "I-a188f355c42e",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 45431041,
-   "amount_high": 45431041,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-a0eb9bb8d192",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 2204040,
-   "amount_high": 2204040,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-94ba7f0d42a7",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 770097,
-   "amount_high": 770097,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-837677d246af",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 54976302,
-   "amount_high": 54976302,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-72a9e1ef2777",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 21492785,
-   "amount_high": 21492785,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-6f459d5af164",
-   "source": "insider",
-   "person": "Macdonald Andrew",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "See Remarks",
-   "ticker": "UBER",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 4109827,
-   "amount_high": 4109827,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/"
-  },
-  {
-   "id": "I-6a3eac74fd24",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 59792541,
-   "amount_high": 59792541,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-67c22f595ef6",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1358907,
-   "amount_high": 1358907,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-4306a9bebdf6",
-   "source": "insider",
-   "person": "Macdonald Andrew",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "See Remarks",
-   "ticker": "UBER",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 1198236,
-   "amount_high": 1198236,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000207176126000011/"
-  },
-  {
-   "id": "I-3133056cc3fe",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 176883,
-   "amount_high": 176883,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-2103999c0eb6",
-   "source": "insider",
-   "person": "Lantheus Alpha Therapy, LLC et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "LNTH",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 526051,
-   "amount_high": 526051,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1521036/000206483226000318/"
-  },
-  {
-   "id": "I-13bf4e48f5bb",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 234122,
-   "amount_high": 234122,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-0f790338ab6a",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1501629,
-   "amount_high": 1501629,
-   "tx_date": "2026-09-04",
-   "filed_date": "2026-09-08",
-   "lag_days": 4,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-fc54744c9496",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 17706978,
-   "amount_high": 17706978,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-fa2ccfea5573",
-   "source": "insider",
-   "person": "Kereere Suzan",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "President, Global Markets",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 55512,
-   "amount_high": 55512,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000016/"
-  },
-  {
-   "id": "I-f6594de1abd6",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 5062134,
-   "amount_high": 5062134,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-eeb9e988a451",
-   "source": "insider",
-   "person": "Natali Chris",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "SVP, Chief Accounting Officer",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 30250,
-   "amount_high": 30250,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000190527226000016/"
-  },
-  {
-   "id": "I-ee4aa3cd1e0f",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 2020367,
-   "amount_high": 2020367,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-ed623699e3be",
-   "source": "insider",
-   "person": "Carley Donald M",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "General Counsel",
-   "ticker": "HMN",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 107385,
-   "amount_high": 107385,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/850141/000121465926011461/"
-  },
-  {
-   "id": "I-e6d42ba8edb3",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 21780,
-   "amount_high": 21780,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-df999aa21dc8",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 295153,
-   "amount_high": 295153,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-c1df05d78cae",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 622623,
-   "amount_high": 622623,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-c0e8d1df44bc",
-   "source": "insider",
-   "person": "Huizenga Theodore Alan",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "SVP, Chief Accounting Officer",
-   "ticker": "RARE",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 2252,
-   "amount_high": 2252,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526384878/"
-  },
-  {
-   "id": "I-b8c0f66d3d9d",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 45974100,
-   "amount_high": 45974100,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-af978b4c47ea",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 214098,
-   "amount_high": 214098,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-ac2a47d2bb2c",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1327229,
-   "amount_high": 1327229,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-aa0a6387486a",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 63505,
-   "amount_high": 63505,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-a6b2c0391778",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 322720,
-   "amount_high": 322720,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-a44eeeb3e0a1",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1015665,
-   "amount_high": 1015665,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-a343e2d862d9",
-   "source": "insider",
-   "person": "Jackson Janet E.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "IBP",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 257447,
-   "amount_high": 257447,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1580905/000162828026060927/"
-  },
-  {
-   "id": "I-a248ceef0194",
-   "source": "insider",
-   "person": "Keller Frank",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Pres., Checkout Sol. & PayPal",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 132716,
-   "amount_high": 132716,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000017/"
-  },
-  {
-   "id": "I-9e8be37b98ac",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 23238,
-   "amount_high": 23238,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-9e36b483542d",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 3513821,
-   "amount_high": 3513821,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-98b0979fac8e",
-   "source": "insider",
-   "person": "Kereere Suzan",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "President, Global Markets",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 72790,
-   "amount_high": 72790,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000016/"
-  },
-  {
-   "id": "I-95e4bb3fa3de",
-   "source": "insider",
-   "person": "Stevens Mark A",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "NVDA",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 45244670,
-   "amount_high": 45244670,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000014/"
-  },
-  {
-   "id": "I-9027e264eeeb",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 287302,
-   "amount_high": 287302,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-90108dcefe37",
-   "source": "insider",
-   "person": "Keller Frank",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Pres., Checkout Sol. & PayPal",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 67199,
-   "amount_high": 67199,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000017/"
-  },
-  {
-   "id": "I-8eeaea2b2967",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 219126,
-   "amount_high": 219126,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-8a58b9a1960b",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1736169,
-   "amount_high": 1736169,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-85ee4f493f77",
-   "source": "insider",
-   "person": "Hines Perry G.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "HMN",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 169036,
-   "amount_high": 169036,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/850141/000121465926011460/"
-  },
-  {
-   "id": "I-7ca663e12ecc",
-   "source": "insider",
-   "person": "Tether Global Investments Fund, S.I.C.A.F., S.A. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "GOLD",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 3930350,
-   "amount_high": 3930350,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526385264/"
-  },
-  {
-   "id": "I-754608583020",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1070145,
-   "amount_high": 1070145,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-5e2a003951c0",
-   "source": "insider",
-   "person": "Anderson Aaron",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Accounting Officer",
-   "ticker": "META",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 2002508,
-   "amount_high": 2002508,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326013672/"
-  },
-  {
-   "id": "I-5703c3ca53a7",
-   "source": "insider",
-   "person": "Keller Frank",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Pres., Checkout Sol. & PayPal",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 55741,
-   "amount_high": 55741,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000200641626000017/"
-  },
-  {
-   "id": "I-509ffd2e6372",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 793396,
-   "amount_high": 793396,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-464d0f340509",
-   "source": "insider",
-   "person": "Kereere Suzan",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "President, Global Markets",
-   "ticker": "PYPL",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 59981,
-   "amount_high": 59981,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1633917/000189608626000016/"
-  },
-  {
-   "id": "I-3c86a6d34f06",
-   "source": "insider",
-   "person": "Singh Ritadhwaja Jebens",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "EVP & CHIEF DIGITAL OFFICER",
-   "ticker": "LTH",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 249304,
-   "amount_high": 249304,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1869198/000188499626000020/"
-  },
-  {
-   "id": "I-2c1042b03de4",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 22015,
-   "amount_high": 22015,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-2a5e83787f6f",
-   "source": "insider",
-   "person": "Lantheus Alpha Therapy, LLC et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "LNTH",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 250896,
-   "amount_high": 250896,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1521036/000206483226000318/"
-  },
-  {
-   "id": "I-29f2f9eae9ff",
-   "source": "insider",
-   "person": "CASCADE INVESTMENT, L.L.C. et al.",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "RSG",
-   "asset_type": "stock",
-   "side": "buy",
-   "amount_low": 56956524,
-   "amount_high": 56956524,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": false,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1060391/000110465926105908/"
-  },
-  {
-   "id": "I-2367b86acffb",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1505052,
-   "amount_high": 1505052,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-22e140c6d7a8",
-   "source": "insider",
-   "person": "Blitzer Adam",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Chief Operating Officer",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 148929,
-   "amount_high": 148929,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000303/"
-  },
-  {
-   "id": "I-225ed9c0f6bc",
-   "source": "insider",
-   "person": "Zatlyn Michelle",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "PRESIDENT & BOARD CO-CHAIR",
-   "ticker": "NET",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1993718,
-   "amount_high": 1993718,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000178695126000023/"
-  },
-  {
-   "id": "I-1fe6a20d4fc4",
-   "source": "insider",
-   "person": "Hershey Trust Co Trustee In Trust For Milton Hershey School",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "10% owner",
-   "ticker": "HSY",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 122961,
-   "amount_high": 122961,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/47111/000095014226002512/"
-  },
-  {
-   "id": "I-19e39afe20bb",
-   "source": "insider",
-   "person": "Richardson Julie",
-   "role": {
-    "chamber": "",
-    "party": "",
-    "committees": []
-   },
-   "insider_title": "Director",
-   "ticker": "DDOG",
-   "asset_type": "stock",
-   "side": "sell",
-   "amount_low": 1237500,
-   "amount_high": 1237500,
-   "tx_date": "2026-09-03",
-   "filed_date": "2026-09-08",
-   "lag_days": 5,
-   "option_detail": null,
-   "planned_10b5_1": true,
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155026000304/"
   }
  ]
 }
