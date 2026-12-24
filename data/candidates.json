@@ -37,7 +37,7 @@
     "size": {
      "fired": false,
      "points": 0.0,
-     "max_band_mid": 32500
+     "max_band_mid": 75000
     }
    },
    "evidence": [
@@ -66,31 +66,118 @@
      "signal": "convergence"
     },
     {
-     "id": "C-d0910ec6f4af",
+     "id": "C-14686e3a7849",
      "signal": "convergence"
     },
     {
-     "id": "C-b65605ab6d36",
+     "id": "C-75cb01341fcb",
      "signal": "convergence"
     },
     {
-     "id": "C-6305da21ee23",
+     "id": "C-262fa5e6a5a9",
      "signal": "convergence"
     },
     {
-     "id": "C-a74fdbf9658e",
+     "id": "C-fb19d00774b0",
      "signal": "convergence"
     }
    ],
    "stats": {
-    "congress_buys": 6,
-    "distinct_buyers": 3,
+    "congress_buys": 16,
+    "distinct_buyers": 6,
     "insider_open_market_buys": 56,
     "options_positions": 0
    },
    "name": "BERKSHIRE HATHAWAY INC",
    "sectors": [
     "insurance"
+   ]
+  },
+  {
+   "ticker": "ANT",
+   "score": 11.0,
+   "signals": {
+    "cluster": {
+     "fired": true,
+     "points": 4.7,
+     "distinct_buyers": 3
+    },
+    "committee": {
+     "fired": true,
+     "points": 5.5,
+     "aligned_buyers": [
+      "Jared Moskowitz",
+      "John James"
+     ],
+     "sectors": [
+      "tech"
+     ]
+    },
+    "convergence": {
+     "fired": false,
+     "points": 0.0,
+     "insider_buyers": [
+      "Liddell Christopher P"
+     ]
+    },
+    "options": {
+     "fired": false,
+     "points": 0.0,
+     "count": 0
+    },
+    "size": {
+     "fired": false,
+     "points": 0.7,
+     "max_band_mid": 8000
+    }
+   },
+   "evidence": [
+    {
+     "id": "C-a4d679049399",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-626d1d7517ff",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-1b01d6f42e7f",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-14c36fb68740",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-cbbb9d76e236",
+     "signal": "cluster"
+    },
+    {
+     "id": "C-1b01d6f42e7f",
+     "signal": "committee"
+    },
+    {
+     "id": "C-14c36fb68740",
+     "signal": "committee"
+    },
+    {
+     "id": "C-626d1d7517ff",
+     "signal": "committee"
+    },
+    {
+     "id": "C-a4d679049399",
+     "signal": "committee"
+    }
+   ],
+   "stats": {
+    "congress_buys": 5,
+    "distinct_buyers": 3,
+    "insider_open_market_buys": 3,
+    "options_positions": 0
+   },
+   "name": "Anthropic, PBC",
+   "sectors": [
+    "tech"
    ]
   },
   {
@@ -147,25 +234,25 @@
      "signal": "convergence"
     },
     {
+     "id": "C-b0ddbae161cf",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-3d421af1e772",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-ee4b28e85a31",
+     "signal": "convergence"
+    },
+    {
      "id": "C-d22a6bc0c9fe",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-e35a5f7b83fb",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-515264cf4ee9",
-     "signal": "convergence"
-    },
-    {
-     "id": "C-06bb155950c2",
      "signal": "convergence"
     }
    ],
    "stats": {
-    "congress_buys": 4,
-    "distinct_buyers": 3,
+    "congress_buys": 8,
+    "distinct_buyers": 5,
     "insider_open_market_buys": 5,
     "options_positions": 0
    },
@@ -309,26 +396,26 @@
      "signal": "convergence"
     },
     {
-     "id": "C-e1a1013c3838",
+     "id": "C-3238c085361f",
      "signal": "convergence"
     },
     {
-     "id": "C-095ad2b4d1d5",
+     "id": "C-3b96b2aaa47a",
      "signal": "convergence"
     },
     {
-     "id": "C-fa771c622950",
+     "id": "C-a35dfd3a904b",
      "signal": "convergence"
     },
     {
-     "id": "C-fe12703564c7",
+     "id": "C-feb0b9d39168",
      "signal": "convergence"
     }
    ],
    "stats": {
-    "congress_buys": 6,
-    "distinct_buyers": 4,
-    "insider_open_market_buys": 75,
+    "congress_buys": 16,
+    "distinct_buyers": 5,
+    "insider_open_market_buys": 58,
     "options_positions": 0
    },
    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -338,80 +425,13 @@
    ]
   },
   {
-   "ticker": "ANT",
-   "score": 6.1,
-   "signals": {
-    "cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_buyers": 2
-    },
-    "committee": {
-     "fired": true,
-     "points": 5.5,
-     "aligned_buyers": [
-      "Jared Moskowitz",
-      "John James"
-     ],
-     "sectors": [
-      "tech"
-     ]
-    },
-    "convergence": {
-     "fired": false,
-     "points": 0.0,
-     "insider_buyers": [
-      "Liddell Christopher P"
-     ]
-    },
-    "options": {
-     "fired": false,
-     "points": 0.0,
-     "count": 0
-    },
-    "size": {
-     "fired": false,
-     "points": 0.6,
-     "max_band_mid": 8000
-    }
-   },
-   "evidence": [
-    {
-     "id": "C-1b01d6f42e7f",
-     "signal": "committee"
-    },
-    {
-     "id": "C-14c36fb68740",
-     "signal": "committee"
-    },
-    {
-     "id": "C-626d1d7517ff",
-     "signal": "committee"
-    },
-    {
-     "id": "C-a4d679049399",
-     "signal": "committee"
-    }
-   ],
-   "stats": {
-    "congress_buys": 4,
-    "distinct_buyers": 2,
-    "insider_open_market_buys": 3,
-    "options_positions": 0
-   },
-   "name": "Anthropic, PBC",
-   "sectors": [
-    "tech"
-   ]
-  },
-  {
    "ticker": "MSFT",
-   "score": 5.5,
+   "score": 6.0,
    "signals": {
     "cluster": {
      "fired": true,
-     "points": 2.8,
-     "distinct_buyers": 4
+     "points": 3.3,
+     "distinct_buyers": 5
     },
     "committee": {
      "fired": true,
@@ -465,6 +485,10 @@
      "signal": "cluster"
     },
     {
+     "id": "C-09cc368cc588",
+     "signal": "cluster"
+    },
+    {
      "id": "C-18a08ccff9c5",
      "signal": "cluster"
     },
@@ -498,8 +522,8 @@
     }
    ],
    "stats": {
-    "congress_buys": 24,
-    "distinct_buyers": 11,
+    "congress_buys": 49,
+    "distinct_buyers": 13,
     "insider_open_market_buys": 0,
     "options_positions": 5
    },
@@ -509,28 +533,32 @@
    ]
   },
   {
-   "ticker": "CAT",
-   "score": 4.9,
+   "ticker": "BA",
+   "score": 5.4,
    "signals": {
     "cluster": {
      "fired": false,
      "points": 0.0,
-     "distinct_buyers": 1
+     "distinct_buyers": 2
     },
     "committee": {
-     "fired": false,
+     "fired": true,
      "points": 0.0,
-     "aligned_buyers": [],
+     "aligned_buyers": [
+      "Julie Johnson"
+     ],
      "sectors": [
-      "industrial"
+      "aerospace",
+      "defense"
      ]
     },
     "convergence": {
      "fired": true,
-     "points": 3.7,
+     "points": 5.3,
      "insider_buyers": [
-      "Fish James C Jr",
-      "MacLennan David"
+      "Buckley Mortimer J",
+      "Johri Akhil",
+      "Mollenkopf Steven M"
      ]
     },
     "options": {
@@ -539,42 +567,55 @@
      "count": 0
     },
     "size": {
-     "fired": true,
-     "points": 1.2,
+     "fired": false,
+     "points": 0.1,
      "max_band_mid": 8000
     }
    },
    "evidence": [
     {
-     "id": "I-a5b5cf7709d8",
+     "id": "C-bc432043d84f",
+     "signal": "committee"
+    },
+    {
+     "id": "I-843ec4253af3",
      "signal": "convergence"
     },
     {
-     "id": "I-9312814d438b",
+     "id": "I-8dac118776e9",
      "signal": "convergence"
     },
     {
-     "id": "C-386ce7869402",
+     "id": "I-854357ba2222",
      "signal": "convergence"
     },
     {
-     "id": "C-149f75b0f9be",
+     "id": "C-63b7cef7cc07",
      "signal": "convergence"
     },
     {
-     "id": "C-386ce7869402",
-     "signal": "size"
+     "id": "C-792cc1304d21",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-1b10d48a9815",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-85320a6821df",
+     "signal": "convergence"
     }
    ],
    "stats": {
-    "congress_buys": 2,
-    "distinct_buyers": 2,
-    "insider_open_market_buys": 2,
+    "congress_buys": 16,
+    "distinct_buyers": 3,
+    "insider_open_market_buys": 3,
     "options_positions": 0
    },
-   "name": "CATERPILLAR INC",
+   "name": "BOEING CO",
    "sectors": [
-    "industrial"
+    "aerospace",
+    "defense"
    ]
   },
   {
@@ -623,8 +664,8 @@
     }
    ],
    "stats": {
-    "congress_buys": 5,
-    "distinct_buyers": 3,
+    "congress_buys": 14,
+    "distinct_buyers": 5,
     "insider_open_market_buys": 0,
     "options_positions": 0
    },
@@ -634,8 +675,8 @@
    ]
   },
   {
-   "ticker": "LRCX",
-   "score": 3.4,
+   "ticker": "CAT",
+   "score": 3.7,
    "signals": {
     "cluster": {
      "fired": false,
@@ -643,19 +684,20 @@
      "distinct_buyers": 1
     },
     "committee": {
-     "fired": true,
-     "points": 2.9,
-     "aligned_buyers": [
-      "David J. Taylor"
-     ],
+     "fired": false,
+     "points": 0.0,
+     "aligned_buyers": [],
      "sectors": [
       "industrial"
      ]
     },
     "convergence": {
-     "fired": false,
-     "points": 0.0,
-     "insider_buyers": []
+     "fired": true,
+     "points": 3.7,
+     "insider_buyers": [
+      "Fish James C Jr",
+      "MacLennan David"
+     ]
     },
     "options": {
      "fired": false,
@@ -664,31 +706,43 @@
     },
     "size": {
      "fired": false,
-     "points": 0.5,
+     "points": 0.0,
      "max_band_mid": 8000
     }
    },
    "evidence": [
     {
-     "id": "C-2e69fb82a1a6",
-     "signal": "committee"
+     "id": "I-a5b5cf7709d8",
+     "signal": "convergence"
     },
     {
-     "id": "C-ad4b60eba085",
-     "signal": "committee"
+     "id": "I-9312814d438b",
+     "signal": "convergence"
     },
     {
-     "id": "C-602164fcd25e",
-     "signal": "committee"
+     "id": "C-a10b2bfffa5d",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-a84c3c9a8a43",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-e49031ab0c42",
+     "signal": "convergence"
+    },
+    {
+     "id": "C-4522e8ee9844",
+     "signal": "convergence"
     }
    ],
    "stats": {
-    "congress_buys": 3,
-    "distinct_buyers": 1,
-    "insider_open_market_buys": 0,
+    "congress_buys": 6,
+    "distinct_buyers": 3,
+    "insider_open_market_buys": 2,
     "options_positions": 0
    },
-   "name": "LAM RESEARCH CORP",
+   "name": "CATERPILLAR INC",
    "sectors": [
     "industrial"
    ]
@@ -763,8 +817,8 @@
     }
    ],
    "stats": {
-    "congress_buys": 9,
-    "distinct_buyers": 5,
+    "congress_buys": 13,
+    "distinct_buyers": 6,
     "insider_open_market_buys": 0,
     "options_positions": 0
    },
@@ -775,6 +829,133 @@
   }
  ],
  "caution": [
+  {
+   "ticker": "SNOW",
+   "score": 34.3,
+   "signals": {
+    "sell_cluster": {
+     "fired": false,
+     "points": 0.0,
+     "distinct_sellers": 2
+    },
+    "insider_distribution": {
+     "fired": true,
+     "points": 34.3,
+     "distinct_sellers": 10,
+     "weighted_sellers": 7.5
+    },
+    "committee_sell": {
+     "fired": false,
+     "points": 0.0
+    }
+   },
+   "evidence": [
+    {
+     "id": "I-9e01abf0bc2e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ec85ed5e9f2d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-90b5da80ca10",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-1f9174b47722",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a1d90fc9455c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-a0405c732ffb",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-69bb4dab4331",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-09e064ddb60e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-085b78ed8e5e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-fc7da7c9da86",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-eedbab11058e",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-ee78642bb932",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-dc2ffc77bd16",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-d0ff09d0c07f",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-b93ee9fc9e12",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6dd8bf36ff0c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-6a11f7c78611",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-48ee51c9219d",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-405302b63d4b",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-27bc612f143c",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-02095f97dca1",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e3bf57a22a96",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e1fb676ad5e4",
+     "signal": "insider_distribution"
+    },
+    {
+     "id": "I-e0796587b245",
+     "signal": "insider_distribution"
+    }
+   ],
+   "stats": {
+    "congress_sells": 3,
+    "insider_sells": 161
+   },
+   "name": "Snowflake Inc.",
+   "sectors": [
+    "tech"
+   ]
+  },
   {
    "ticker": "CRWD",
    "score": 32.6,
@@ -894,8 +1075,8 @@
     }
    ],
    "stats": {
-    "congress_sells": 1,
-    "insider_sells": 895
+    "congress_sells": 2,
+    "insider_sells": 884
    },
    "name": "CrowdStrike Holdings, Inc.",
    "sectors": [
@@ -965,7 +1146,7 @@
     }
    ],
    "stats": {
-    "congress_sells": 1,
+    "congress_sells": 3,
     "insider_sells": 10
    },
    "name": "Diamondback Energy, Inc.",
@@ -974,8 +1155,8 @@
    ]
   },
   {
-   "ticker": "STX",
-   "score": 30.8,
+   "ticker": "META",
+   "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -984,9 +1165,9 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 30.8,
-     "distinct_sellers": 5,
-     "weighted_sellers": 4.5
+     "points": 32.6,
+     "distinct_sellers": 8,
+     "weighted_sellers": 5.0
     },
     "committee_sell": {
      "fired": false,
@@ -995,114 +1176,114 @@
    },
    "evidence": [
     {
-     "id": "I-3726bbf61c83",
+     "id": "I-f3c753354032",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-9cc933f25eb7",
+     "id": "I-9263328984c1",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-80395199c1ba",
+     "id": "I-6dd3a2216ada",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-625147b5ac17",
+     "id": "I-26d184d9024d",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-e0ac0b41b6b8",
+     "id": "I-1493be48429c",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-89bec1d33996",
+     "id": "I-dbe48ce352c3",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-83a633550cf2",
+     "id": "I-b809c8e33196",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-355e785f8b91",
+     "id": "I-a61fc33bd372",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-fdd0dbd84c10",
+     "id": "I-9d4af6753c7b",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f312c6db3faa",
+     "id": "I-3093cb95567e",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f0dbfbcad107",
+     "id": "I-ef004c0eb3f7",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-f0c13b12edf4",
+     "id": "I-cc45ae2aac56",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-efd87b46cc00",
+     "id": "I-95a3c9f72ee7",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ef62b9d21f94",
+     "id": "I-1543157a679e",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ed7f53d02db2",
+     "id": "I-0209936200f9",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-e7e82ae0fc6a",
+     "id": "I-dd2b0b4c13d5",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-deaafe8fae24",
+     "id": "I-7f80f6f0ff57",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-c6e02cd14f20",
+     "id": "I-55555e0bb5af",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-c05e65744d65",
+     "id": "I-52768075322a",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-bb74434eee4e",
+     "id": "I-05411038386a",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-b661ae7cc21b",
+     "id": "I-e12b6156fd05",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ae567a46de88",
+     "id": "I-d02d1429ee06",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-9df27dc46e23",
+     "id": "I-ca432e679c22",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-9c9eccb91c6c",
+     "id": "I-aab5eaf8cf1f",
      "signal": "insider_distribution"
     }
    ],
    "stats": {
-    "congress_sells": 4,
-    "insider_sells": 255
+    "congress_sells": 22,
+    "insider_sells": 130
    },
-   "name": "Seagate Technology Holdings plc",
+   "name": "Meta Platforms, Inc.",
    "sectors": [
     "tech"
    ]
   },
   {
-   "ticker": "CASY",
-   "score": 28.1,
+   "ticker": "NUE",
+   "score": 32.6,
    "signals": {
     "sell_cluster": {
      "fired": false,
@@ -1111,7 +1292,7 @@
     },
     "insider_distribution": {
      "fired": true,
-     "points": 28.1,
+     "points": 32.6,
      "distinct_sellers": 5,
      "weighted_sellers": 5.0
     },
@@ -1122,123 +1303,58 @@
    },
    "evidence": [
     {
-     "id": "I-e4680f6ffc47",
+     "id": "I-a9f359f4c83a",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ad5ff95f267b",
+     "id": "I-9c8ce19cfde0",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-a53ebefd8302",
+     "id": "I-67712d55761a",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-879b8de03e4d",
+     "id": "I-b94aac90b0d0",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-839a924b0371",
+     "id": "I-7445f63fb115",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-5a00d2f318e0",
+     "id": "I-6e09197f70ce",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-447633d06c12",
+     "id": "I-6cd9041a5162",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-3956243a5a1e",
+     "id": "I-dcf0ab19fe36",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-26fd5f0aa554",
+     "id": "I-ad9cebd0d1a4",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-ff4fba359353",
+     "id": "I-8888d84dbbff",
      "signal": "insider_distribution"
     },
     {
-     "id": "I-0ccc44060ca7",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ab2cd25dcf1c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-78cb6cdb3d87",
+     "id": "I-2de53a67ffc8",
      "signal": "insider_distribution"
     }
    ],
    "stats": {
     "congress_sells": 0,
-    "insider_sells": 13
+    "insider_sells": 11
    },
-   "name": "CASEYS GENERAL STORES INC",
-   "sectors": [
-    "retail"
-   ]
-  },
-  {
-   "ticker": "DG",
-   "score": 28.1,
-   "signals": {
-    "sell_cluster": {
-     "fired": false,
-     "points": 0.0,
-     "distinct_sellers": 1
-    },
-    "insider_distribution": {
-     "fired": true,
-     "points": 28.1,
-     "distinct_sellers": 5,
-     "weighted_sellers": 5.0
-    },
-    "committee_sell": {
-     "fired": false,
-     "points": 0.0
-    }
-   },
-   "evidence": [
-    {
-     "id": "I-b944df2143c2",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-8eb94575ac4f",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-ae615e06d3e3",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-5f7025dc287c",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-578af734ffe4",
-     "signal": "insider_distribution"
-    },
-    {
-     "id": "I-d3897b1fa0d6",
-     "signal": "insider_distribution"
-    }
-   ],
-   "stats": {
-    "congress_sells": 3,
-    "insider_sells": 6
-   },
-   "name": "DOLLAR GENERAL CORP",
-   "sectors": [
-    "retail"
-   ]
+   "name": "NUCOR CORP",
+   "sectors": []
   }
  ],
- "universe": 570,
- "generated_at": "2026-12-23T18:07:36Z"
+ "universe": 935,
+ "generated_at": "2026-12-24T18:02:13Z"
 }
